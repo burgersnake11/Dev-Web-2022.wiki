@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 Guiot Louis | burgersnake11 | [Lien US] | [Lien US] 
 Carlier Logan | zCargan | [Lien US] | [Lien US] 
 Hacquin Sebastian | SebastianHac | [Lien US] | [Lien US] 
-Leclercq Mathieu | Ma-Leclercq | [Lien US] | [Lien US] 
+Leclercq Mathieu | Ma-Leclercq | https://github.com/burgersnake11/Dev-Web-2022/wiki/US04-:-En-tant-que-tr%C3%A9sorier,-j'aimerais-pouvoir-valider-le-compte-d'un-enfant-si-le-payement-a-%C3%A9t%C3%A9-effectu%C3%A9-afin-que-ce-dernier-puisse-participer-aux-samedis | [Lien US] 
 
 
 ## Description du projet
