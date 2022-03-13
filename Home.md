@@ -16,8 +16,8 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : Fastapi, MySQL
+* Frontend : React ou vue
 * ... 
 
 ## Site du projet
