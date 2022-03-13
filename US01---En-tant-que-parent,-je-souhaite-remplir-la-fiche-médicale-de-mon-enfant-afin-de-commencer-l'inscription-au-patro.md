@@ -2,7 +2,7 @@ US01 - En tant que parent, je souhaite remplir la fiche médicale de mon enfant 
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+Cette fonctionnalité est importante afin d'inscrire son enfant au mouvement de jeunesse
 
 
 # Critères d'acceptation
