@@ -18,6 +18,29 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que nous avions envie d'apprendre cette technologique "
 - "parce que c'est une technologie très utilisée sur Internet ]
 
+
+Pourquoi Python?
+
+- Facile à lire
+- Puissant
+- hautement évolutif et polyvalant 
+- langage interpreté
+- orienté objet (code concis et logique) 
+- beaucoup de bibliothèque
+- beaucoup de framework
+- facile a apprendre
+- 
+
+
+Avantage de FastAPI:
+- Single page application
+
+- Documentation autogénérer
+- validation automitique 
+- api ultra rapide
+
+
+
 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
