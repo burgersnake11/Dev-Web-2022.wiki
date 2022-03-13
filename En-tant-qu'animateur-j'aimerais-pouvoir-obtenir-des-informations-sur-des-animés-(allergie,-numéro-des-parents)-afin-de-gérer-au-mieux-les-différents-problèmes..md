@@ -4,12 +4,13 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
-
+Cette fonctionnalité permet aux animateurs d’avoir accès à des informations sur les enfants via une pages annexes. La page sera accessible grâce à un menu qui permettra de se diriger dans le site. Une fois sur la page l’animateur pourra trier les informations des animés en fonction du groupe dans lequel ils se trouvent. Les information sont affichées sous forme de liste.
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+L’animateur a accès à la page.
+L’animateur peut filtrer la page selon les groupes d’animés.
+Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la page.
 
 ## Validations fonctionnelles spécifiques à la US
 
