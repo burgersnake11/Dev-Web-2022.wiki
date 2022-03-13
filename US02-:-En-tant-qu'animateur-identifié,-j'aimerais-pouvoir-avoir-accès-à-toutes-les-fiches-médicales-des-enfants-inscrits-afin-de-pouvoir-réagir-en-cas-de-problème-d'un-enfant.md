@@ -13,7 +13,6 @@ L'animateur identifié par les administrateurs peut, grâce à un bouton nommé 
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
 * Lorsqu'un visiteur accède au site, le bouton "Fiches médicales" n'apparaît pas  
 
 * Lorsqu'un membre du staff du patro accède au site, le bouton "Fiches médicales" apparaît et il peut cliquer dessus
