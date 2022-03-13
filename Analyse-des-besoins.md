@@ -17,6 +17,7 @@ Dans le cadre de la gestion de leur mouvement de jeunesse, les présidentes avai
 Le site permettra au client de faire l'état des lieu pour savoir quel enfant est inscris, quel enfant a bien envoyé sa fiche médicale.
 
 5. Contraintes
+
 Le projet doit être fini pour mai.
 
 # Contacts avec le client
