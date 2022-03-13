@@ -25,6 +25,7 @@ Scénario 1 :
 * Trier les informations par rapport à un groupe d’animés
 
 
+
 Scénario 2 :
 
 * Étant que je suis un visiteur 
@@ -32,6 +33,7 @@ Scénario 2 :
 * 	Lorsque me rend sur le site
 
 * 	Alors je n’ai pas accès aux informations importantes sur les animés
+
 
 
 Scénario 3:
@@ -43,6 +45,7 @@ Scénario 3:
 * 	Alors je peux avoir accès aux informations importantes sur les animés
 
 * 	Trier les informations par rapport à un groupe d’animés
+
 
 
 Scénario 4:
