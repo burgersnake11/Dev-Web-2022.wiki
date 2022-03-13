@@ -14,22 +14,21 @@
 
 Pourquoi Python?
 
-- Facile à lire
-- Puissant
+- [Facile à lire](https://www.affdu.com/fr/python-for-web-development.html)
+- [Puissant](https://www.affdu.com/fr/python-for-web-development.html)
 - [hautement évolutif et polyvalant](https://www.affdu.com/fr/python-for-web-development.html)
 - [langage interprété](https://www.affdu.com/fr/python-for-web-development.html)
 - [orienté objet (code concis et logique)](https://www.affdu.com/fr/python-for-web-development.html)
 - [beaucoup de bibliothèque](https://www.affdu.com/fr/python-for-web-development.html)
 - [beaucoup de framework](https://www.affdu.com/fr/python-for-web-development.html)
-- facile à apprendre
+- [facile à apprendre](https://www.affdu.com/fr/python-for-web-development.html)
 
 
 Avantage de FastAPI:
-- Single page application
-
-- Documentation autogénérée
-- validation automatique 
-- api ultra rapide
+- [Single page application](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
+- [Documentation autogénérée](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
+- [validation automatique](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
+- [api ultra rapide](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
 
 
 source:
