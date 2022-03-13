@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Guiot Louis | burgersnake11 | [Lien US] | [Lien US] 
+Guiot Louis | burgersnake11 | [US03 - En tant que parent, je souhaite remplir la fiche médicale de mon enfant afin de commencer l'inscription au patro](https://github.com/burgersnake11/Dev-Web-2022/wiki/En-tant-qu'animateur-j'aimerais-pouvoir-obtenir-des-informations-sur-des-animés-(allergie,-numéro-des-parents)-afin-de-gérer-au-mieux-les-différents-problèmes.) | [Lien US] 
 Carlier Logan | zCargan |  [US01 - En tant que parent, je souhaite remplir la fiche médicale de mon enfant afin de commencer l'inscription au patro](https://github.com/burgersnake11/Dev-Web-2022/wiki/US01---En-tant-que-parent,-je-souhaite-remplir-la-fiche-médicale-de-mon-enfant-afin-de-commencer-l'inscription-au-patro) | [Lien US] 
 Hacquin Sebastian | SebastianHac | [Lien US] | [Lien US] 
 Leclercq Mathieu | Ma-Leclercq | [US02 : En tant qu'animateur identifié, j'aimerais pouvoir avoir accès à toutes les fiches médicales des enfants inscrits afin de pouvoir réagir en cas de problème d'un enfant](https://github.com/burgersnake11/Dev-Web-2022/wiki/US04-:-En-tant-que-tr%C3%A9sorier,-j'aimerais-pouvoir-valider-le-compte-d'un-enfant-si-le-payement-a-%C3%A9t%C3%A9-effectu%C3%A9-afin-que-ce-dernier-puisse-participer-aux-samedis) | [Lien US] 
