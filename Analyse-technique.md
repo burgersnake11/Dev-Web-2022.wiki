@@ -38,6 +38,7 @@ Source:
 2. Organisation du code
 
 ![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
+
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
