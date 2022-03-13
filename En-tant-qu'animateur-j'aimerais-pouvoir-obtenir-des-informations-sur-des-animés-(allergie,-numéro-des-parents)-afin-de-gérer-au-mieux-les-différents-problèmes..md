@@ -14,12 +14,28 @@ Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+•	Scénario 1 :
+•	Étant donné que je suis un animateur
+•	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+•	Alors je peux avoir accès aux informations importantes sur les animés
+•	Trier les informations par rapport à un groupe d’animés
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
+•	Scénario 2 :
+•	Étant que je suis un visiteur 
+•	Lorsque me rend sur le site
+•	Alors je n’ai pas accès aux informations importantes sur les animés
+
+•	Scénario 3:
+•	Étant donné que je suis un administrateur
+•	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+•	Alors je peux avoir accès aux informations importantes sur les animés
+•	Trier les informations par rapport à un groupe d’animés
+
+•	Scénario 4:
+•	Étant donné que je suis un animé
+•	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+•	Alors je peux avoir accès à mes informations importantes 
+
 ]
 
 ## Validations génériques
