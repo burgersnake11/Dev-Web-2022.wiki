@@ -51,6 +51,7 @@ Source:
 # API
 
 Stalette, on utilise cette API car c'est l'API de fastAPI.
+
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
