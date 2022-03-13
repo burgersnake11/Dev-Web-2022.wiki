@@ -44,7 +44,7 @@ Le fiche médicale sera un formulaire disponible par toute personnes ayant cré�
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+Lien vers la code html du formulaire (https://github.com/burgersnake11/Dev-Web-2022/blob/Logan/formulaire.html)
 
 # Dépendances techniques
 
