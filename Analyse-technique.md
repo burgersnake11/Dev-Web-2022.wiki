@@ -50,7 +50,7 @@ Source:
 
 # API
 
-Stalette, on utilise cette API car c'est l'API de fastAPI.
+Starlette, on utilise cette API car c'est l'API de FastAPI.
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
