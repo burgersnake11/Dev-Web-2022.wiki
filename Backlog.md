@@ -2,6 +2,8 @@
 
 * Administrateur : Personne en charge de la gestion du site
 
+* Trésorier : Personne en charge de la trésorerie du patro
+
 * Animateur : Personnel du staff devant avoir accès aux fiches médicales des enfants
 
 * Parent : Visiteur ayant créé un compte afin de pouvoir inscrire son enfant  
