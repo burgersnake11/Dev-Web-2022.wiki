@@ -68,13 +68,19 @@ Le fiche médicale sera un formulaire disponible par toute personnes ayant crée
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+L'utilisation sur la DB sera en écriture, sur toute les tables couvertes par le formulaire:
+
+
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Tâche 1 : réalisation du formulaire
+- Tâche 2 : réalisation de la base de données
+- Tâche 3 : réalisation des tables de données
+- Tâche 4 : liaison du backend vers la base de données
+- Tâche 5 : liaison du frontend avec le backend, pour l'envoie des données vers la DB
+- Tâche 6 : lors de l'envoie des informations, inscription de ses dernière dans les bonnes tables de la base de données
 
 + Estimation du temps de réalisation
 
+8h
