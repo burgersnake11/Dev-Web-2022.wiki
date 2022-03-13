@@ -1,7 +1,3 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 
 Cette fonctionnalité permet aux animateurs d’avoir accès à des informations sur les enfants via une pages annexes. La page sera accessible grâce à un menu qui permettra de se diriger dans le site. Une fois sur la page l’animateur pourra trier les informations des animés en fonction du groupe dans lequel ils se trouvent. Les information sont affichées sous forme de liste.
