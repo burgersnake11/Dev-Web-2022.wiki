@@ -31,9 +31,8 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-| 15/02/2022   |Prise de contact + fonctionnalités du site  |  même longueur d'onde                  |
-| 06/03/2022   |Demande avis sur certains points            |                    |
-|              |                       |                    |
+| 15/02/2022   |Prise de contact + fonctionnalités du site  |  même longueur d'onde |
+| 06/03/2022   |Demande avis sur certains points            |  plutôt positif |
 
 
 
