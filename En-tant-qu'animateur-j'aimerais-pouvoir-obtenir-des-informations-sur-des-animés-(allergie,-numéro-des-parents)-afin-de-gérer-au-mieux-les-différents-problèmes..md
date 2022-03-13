@@ -16,6 +16,8 @@ Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la
 
 •	Scénario 1 : 
 
+
+***
 •	Étant donné que je suis un animateur
 
 •	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
@@ -104,3 +106,5 @@ Par ex :
 ... 
 
 + Estimation du temps de réalisation
+
+***
