@@ -17,7 +17,7 @@ Pourquoi Python?
 - Facile à lire
 - Puissant
 - [hautement évolutif et polyvalant](https://www.affdu.com/fr/python-for-web-development.html)
-- [langage interpreté](https://www.affdu.com/fr/python-for-web-development.html)
+- [langage interprété](https://www.affdu.com/fr/python-for-web-development.html)
 - [orienté objet (code concis et logique)](https://www.affdu.com/fr/python-for-web-development.html)
 - [beaucoup de bibliothèque](https://www.affdu.com/fr/python-for-web-development.html)
 - [beaucoup de framework](https://www.affdu.com/fr/python-for-web-development.html)
