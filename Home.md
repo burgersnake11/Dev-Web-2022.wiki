@@ -36,6 +36,9 @@ Nom | Pseudo Github | US décrite | US implémentée
 # Organisation du groupe
 
 [Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+Le groupe possède un serveur discord sur lequel il communique sur les technologies qu'il compte utilisé, les documents intéressants,...
+
+Sur ce même discord, nous possédons un canal de discutions avec notre client afin de pouvoir le tenir au courant de l'évolution du projet, ainsi que pouvoir planifier les réunions avec de dernier
 
 
 # Outils utilisés
