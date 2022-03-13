@@ -37,8 +37,7 @@ Source:
 * https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
-
+![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
@@ -75,8 +74,7 @@ Source :
 
 ![image](https://user-images.githubusercontent.com/75644069/158077743-ffdc0555-0839-44e3-ba6a-41abd2d834c2.png)
 
-[Texte expliquant les diagrammes et justifiant les choix de conception]
-
+Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) maladie(s) et problème(s) de santé sont situés dans des tables à part et aussi reliés grâce à leur Id. Les responsables sont reliés à leur enfant grâce à l'Id de ce dernier. Les animateurs ont un groupe attribué grâce à l'Id du groupe. Ils sont eux-mêmes dans un groupe d'animateur.
 
 # Frontend 
 
