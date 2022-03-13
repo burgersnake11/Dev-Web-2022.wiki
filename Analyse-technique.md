@@ -21,14 +21,14 @@ Pourquoi Python?
 - [orienté objet (code concis et logique)](https://www.affdu.com/fr/python-for-web-development.html)
 - [beaucoup de bibliothèque](https://www.affdu.com/fr/python-for-web-development.html)
 - [beaucoup de framework](https://www.affdu.com/fr/python-for-web-development.html)
-- facile a apprendre
+- facile à apprendre
 
 
 Avantage de FastAPI:
 - Single page application
 
 - Documentation autogénérer
-- validation automitique 
+- validation automatique 
 - api ultra rapide
 
 
