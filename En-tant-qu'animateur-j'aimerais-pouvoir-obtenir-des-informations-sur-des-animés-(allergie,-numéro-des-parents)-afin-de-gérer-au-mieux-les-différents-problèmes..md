@@ -44,8 +44,7 @@ Par ex :
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
-
+![image](https://user-images.githubusercontent.com/75644069/158068517-84dfc58a-7b72-47c6-82b3-d35cad5f6cbb.png)
 # Dépendances techniques
 
 ## Prérequis
