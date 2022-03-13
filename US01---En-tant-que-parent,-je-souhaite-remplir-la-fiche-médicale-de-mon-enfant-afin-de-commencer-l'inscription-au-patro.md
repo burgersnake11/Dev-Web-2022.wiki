@@ -2,8 +2,8 @@ US01 - En tant que parent, je souhaite remplir la fiche médicale de mon enfant 
 
 # Description, intérêt et objectif
 
-La fiche médicales regroupent toute les informations médicales de l'enfant, allant des simples allergies à son médecin traitent, avec évidement un moyen de contacter les parents en cas de problème.
-Cette fonctionnalité est importante afin d'inscrire son enfant au mouvement de jeunesse. Grâce à cette dernière, l'enfant sera protéger durant toute la durée de l'animation, rassurant ainsi les parents et les animateurs l'ayant à leurs charges.
+La fiche médicale regroupe toutes les informations médicales de l'enfant, allant des simples allergies à son médecin traitant, avec évidement un moyen de contacter les parents en cas de problème.
+Cette fonctionnalité est importante afin d'inscrire son enfant au mouvement de jeunesse. Grâce à cette dernière, l'enfant sera protégé durant toute la durée de l'animation, rassurant ainsi les parents et les animateurs l'ayant à leur charge.
 
 
 # Critères d'acceptation
