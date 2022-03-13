@@ -17,4 +17,4 @@
 1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/burgersnake11/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
 2. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/burgersnake11/Dev-Web-2022/wiki/ https://github.com/burgersnake11/Dev-Web-2022/wiki/USER_story_logan)
 3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+4. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/burgersnake11/Dev-Web-2022/wiki/US04-:-En-tant-que-tr%C3%A9sorier,-j'aimerais-pouvoir-valider-le-compte-d'un-enfant-si-le-payement-a-%C3%A9t%C3%A9-effectu%C3%A9-afin-que-ce-dernier-puisse-participer-aux-samedis)
