@@ -27,7 +27,7 @@ Pourquoi Python?
 Avantage de FastAPI:
 - Single page application
 
-- Documentation autogénérer
+- Documentation autogénérée
 - validation automatique 
 - api ultra rapide
 
