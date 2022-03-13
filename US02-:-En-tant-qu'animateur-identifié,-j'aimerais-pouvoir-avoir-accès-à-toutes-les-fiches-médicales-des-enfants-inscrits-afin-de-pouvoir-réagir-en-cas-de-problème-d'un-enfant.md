@@ -1,25 +1,26 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
+US02 - En tant qu'animateur identifié, j'aimerais pouvoir avoir accès à toutes les fiches médicales des enfants inscrits afin de pouvoir réagir en cas de problème d'un enfant
 
 # Description, intérêt et objectif
 
-[Explication détaillée de la fonctionnalité]
+L'animateur identifié par les administrateurs peut, grâce à un bouton nommé "Fiches médicales" redirigeant sur une autre page dans le menu affiché uniquement au staff du patro, prendre connaissance des fiches médicales. Sur cette page, le nom des enfants inscrits y figurent sous forme de liste de noms cliquable pour accéder aux fiches médicales de cet enfant. Cette fonctionnalité est très importantes car il est primordial de suivre les directives données par le médecin pour ne pas mettre la vie d'un enfant en danger. Grâce à cette fonctionnalité, les animateurs sauront suivre les régimes spécifiques des différents animés. 
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Affichage du bouton dans le menu uniquement pour le staff
+* Page créée avec le nom et prénom des différents enfants en tant que lien cliquable
+* Nom et prénom cliquable qui renvoie la fiche médicale de l'enfant
 
 ## Validations fonctionnelles spécifiques à la US
 
 [Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+* Lorsqu'un visiteur accède au site, le bouton "Fiches médicales" n'apparaît pas  
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Lorsqu'un membre du staff du patro accède au site, le bouton "Fiches médicales" apparaît et il peut cliquer dessus
+
+* Lorsqu'un membre du staff clique sur le bouton, une page s'affiche avec les noms de tous les enfants sous forme de lien cliquable
+
+* Lorsqu'un membre du staff clique sur le nom d'un enfant, la fiche médicale s'affiche
 
 ## Validations génériques
 
@@ -39,17 +40,32 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Un bouton nommé "Fiches médicales" sera présent uniquement pour les membres du staff du patro dans le menu de navigation.
 
 ## Maquettes
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
+Vision du site en tant que visiteur :
+![image](https://user-images.githubusercontent.com/71380249/158070546-8d3d2e67-ba52-430c-a5bc-fafbb44702e6.png)
+
+Vision du site en tant que membre du staff :
+![image](https://user-images.githubusercontent.com/71380249/158070568-dd375331-0443-4e9f-b00b-99167fca8b16.png)
+
+Page regroupant les enfants et leur fiche médicale : 
+![image](https://user-images.githubusercontent.com/71380249/158070587-cec41ae8-774d-4dc9-bc51-88307341535c.png)
+
+Page des fiches médicale :
+![image](https://user-images.githubusercontent.com/71380249/158070624-07b4f05e-97cc-47af-9aa5-9b98dd715d47.png)
+
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Création de la base de données
+* Création du formulaire
+* Liaison de la base de données avec le code FastAPI
+* Création d'une fiche médicale
+* Envoi des fiches médicales à la base de données
 
 ## Utilisation de l'API
 
@@ -61,13 +77,17 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+Utilisation de la DB uniquement en lecture sur les tables d'informations concernant les enfants
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
+- Création du bouton
+- Création de la page des fiches médicales
+- Affichage des enfants grâce à la DB
+- Création des boutons concernant les enfants pour accéder aux fiches médicales
+- Affichage de la fiche médicale d'un enfant spécifique
 ... 
 
 + Estimation du temps de réalisation
 
+7h
