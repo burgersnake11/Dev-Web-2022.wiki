@@ -14,7 +14,7 @@ Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la
 
 ## Validations fonctionnelles spécifiques à la US
 
-•	Scénario 1 :
+•	Scénario 1 : 
 •	Étant donné que je suis un animateur
 •	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
 •	Alors je peux avoir accès aux informations importantes sur les animés
