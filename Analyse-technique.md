@@ -30,7 +30,7 @@ Avantage de FastAPI:
 -
 
 
-source:
+Source:
 
 * https://www.affdu.com/fr/python-for-web-development.html
 
@@ -60,6 +60,7 @@ source:
 
 * [Une grande évolutivité](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
 * [Haute performance](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
+* [Rapide](https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system)
 * [Une protection des données puissante](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
 
 2. Diagrammes
