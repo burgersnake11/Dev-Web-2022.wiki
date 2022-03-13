@@ -44,6 +44,7 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 1. Présentation des principes de conception UI/UX 
 
 L'utilisateur se rendant sur le site, se trouvera devant un menu avec différents onglets. Ceux-ci lui permettront d'accéder aux différents éléments du site internet. En haut à gauche, ce situe un bouton permettant à l'utilisateur de se connecter. En fonction du compte créer, l'utilisateur aura accès à différentes fonctionnalités en plus, le parent aura la possibilité via son profil de compléter et d'envoyer la fiche médicale de son enfant, l'animateur, lui, pourra consulter toutes les fiches médicales des enfants via un nouvel onglet, l'administrateur et le trésorier auront eux un nouvel onglet d'administration leur permettant de gérer les comptes.
+
 2. Design 
 
 ![image](https://user-images.githubusercontent.com/75644069/158076384-facac631-0fee-46a5-8c8e-1f80b083b8ee.png)
