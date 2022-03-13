@@ -28,8 +28,12 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches] https://app.clockify.me/projects/62019aef8f50bd286917df4c/edit
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de tâches] 
+* [Gestionnaire de temps]
+
+https://app.clockify.me/projects/62019aef8f50bd286917df4c/edit
+
+
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
 
