@@ -58,6 +58,10 @@ source:
 
 1. Justification du choix 
 
+* [Une grande évolutivité](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
+* [Haute performance](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
+* [Une protection des données puissante](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
+
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
