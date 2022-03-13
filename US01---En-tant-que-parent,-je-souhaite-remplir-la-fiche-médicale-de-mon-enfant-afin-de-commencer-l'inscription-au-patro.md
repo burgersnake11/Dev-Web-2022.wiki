@@ -2,22 +2,25 @@ US01 - En tant que parent, je souhaite remplir la fiche médicale de mon enfant 
 
 # Description, intérêt et objectif
 
-Cette fonctionnalité est importante afin d'inscrire son enfant au mouvement de jeunesse
+La fiche médicales regroupent toute les informations médicales de l'enfant, allant des simples allergies à son médecin traitent, avec évidement un moyen de contacter les parents en cas de problème.
+Cette fonctionnalité est importante afin d'inscrire son enfant au mouvement de jeunesse. Grâce à cette dernière, l'enfant sera protéger durant toute la durée de l'animation, rassurant ainsi les parents et les animateurs l'ayant à leurs charges.
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+- La fiche médicale est disponible sur le site, une fois un compte "parent" crée.
+- La fiche médicale est envoyée sur la base de données et chaque champs est bien enregistrés dedans.
+- La fiche médicale est bien accessible par les animateurs
+
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
+* Lorsque le parent clique sur le bouton "inscrire mon enfant", la fiche médicale est proposé au parent afin d'initialiser l'inscription
+* Lorsque le parent encode les informations concernant son enfant, il est informé des champs obligatoire à compléter pour finaliser l'inscription de son enfant
+* Lorsque le parent appuie sur "confirmer l'inscription de mon enfant", on vérifie que tout les champs obligatoire soient bien complétés avant d'envoyer la fiche médicale à la base de données
+* Lorsque des informations ne sont pas valide (adresse email impossible,...), le parent reçoit un pop up d'erreur l'information du soucis rencontré
+* Lorsque le parent valide l'inscription de son enfant, il est renvoyer sur sa page de compte ou il peut gérer ses enfants inscris au mouvement de jeunesse.
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
 
 ## Validations génériques
 
@@ -37,7 +40,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Le fiche médicale sera un formulaire disponible par toute personnes ayant créer un compte afin d'inscrire son enfant. Elle lui sera proposer dans sa partie gestion de compte ou il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaitra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfin si il le souhaite. Le parent aura donc tout ses enfants inscris au mouvement de jeunesse depuis son interface parent
 
 ## Maquettes
 
@@ -47,7 +50,10 @@ Par ex :
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+* Création du formulaire en html
+* Création de la base de données
+* Liaison de la base de données avec le code FastAPI
+* Envoie de la fiche médicale à la base de données
 
 ## Utilisation de l'API
 
@@ -55,7 +61,10 @@ Par ex :
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+* fastapi
+* database
+* sqalchemy
+* starlette
 
 ## Impact sur la DB
 
