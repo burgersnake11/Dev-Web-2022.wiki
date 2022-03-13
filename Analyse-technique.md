@@ -74,7 +74,6 @@ Source :
 
 ![image](https://user-images.githubusercontent.com/75644069/158077743-ffdc0555-0839-44e3-ba6a-41abd2d834c2.png)
 
-[Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
