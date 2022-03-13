@@ -37,7 +37,7 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/burgersnake11/Dev-Web-2022/wiki/Backlog)
 
 # Conception de l'UI
 
