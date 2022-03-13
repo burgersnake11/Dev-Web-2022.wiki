@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[Guiot Louis] | [burgersnake11] | [Lien US] | [Lien US] 
+[Carlier Logan] | [zCargan] | [Lien US] | [Lien US] 
+[Hacquin Sebastian] | [pseudo] | [Lien US] | [Lien US] 
+[Leclercq Mathieu] | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
