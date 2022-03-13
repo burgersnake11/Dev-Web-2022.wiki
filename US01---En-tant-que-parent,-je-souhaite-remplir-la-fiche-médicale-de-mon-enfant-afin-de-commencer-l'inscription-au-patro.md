@@ -57,7 +57,11 @@ Le fiche médicale sera un formulaire disponible par toutes personnes ayant cré
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+
+* starlette
+https://www.starlette.io/requests/
+
+* fastapi
 
 ## Librairies
 
