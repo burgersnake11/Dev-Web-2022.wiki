@@ -14,46 +14,44 @@ Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la
 
 ## Validations fonctionnelles spécifiques à la US
 
-•	Scénario 1 : 
+Scénario 1 : 
+
+* Étant donné que je suis un animateur
+
+* Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+
+* Alors je peux avoir accès aux informations importantes sur les animés
+
+* Trier les informations par rapport à un groupe d’animés
 
 
-***
-•	Étant donné que je suis un animateur
+Scénario 2 :
 
-•	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+* Étant que je suis un visiteur 
 
-•	Alors je peux avoir accès aux informations importantes sur les animés
+* 	Lorsque me rend sur le site
 
-•	Trier les informations par rapport à un groupe d’animés
-
-
-•	Scénario 2 :
-
-•	Étant que je suis un visiteur 
-
-•	Lorsque me rend sur le site
-
-•	Alors je n’ai pas accès aux informations importantes sur les animés
+* 	Alors je n’ai pas accès aux informations importantes sur les animés
 
 
-•	Scénario 3:
+Scénario 3:
 
-•	Étant donné que je suis un administrateur
+* Étant donné que je suis un administrateur
 
-•	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+* 	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
 
-•	Alors je peux avoir accès aux informations importantes sur les animés
+* 	Alors je peux avoir accès aux informations importantes sur les animés
 
-•	Trier les informations par rapport à un groupe d’animés
+* 	Trier les informations par rapport à un groupe d’animés
 
 
-•	Scénario 4:
+Scénario 4:
 
-•	Étant donné que je suis un animé
+* 	Étant donné que je suis un animé
 
-•	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+* 	Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
 
-•	Alors je peux avoir accès à mes informations importantes 
+* 	Alors je peux avoir accès à mes informations importantes 
 
 
 ]
