@@ -40,7 +40,7 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-Le fiche médicale sera un formulaire disponible par toute personnes ayant créer un compte afin d'inscrire son enfant. Elle lui sera proposer dans sa partie gestion de compte ou il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaitra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfin si il le souhaite. Le parent aura donc tout ses enfants inscris au mouvement de jeunesse depuis son interface parent
+Le fiche médicale sera un formulaire disponible par toute personnes ayant créé un compte afin d'inscrire son enfant. Elle lui sera proposer dans sa partie gestion de compte ou il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaitra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfin si il le souhaite. Le parent verra donc tout ses enfants inscris au mouvement de jeunesse depuis son interface parent
 
 ## Maquettes
 
