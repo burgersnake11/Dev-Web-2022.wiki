@@ -63,6 +63,12 @@ Source:
 * [Rapide](https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system)
 * [Protection des données puissante](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
 
+Source : 
+* https://jaxenter.com/mysql-7-best-reasons-175591.html
+* http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.
+* https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system
+* https://dataconomy.com/2017/04/5-reasons-challenges-mysql/
+
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
