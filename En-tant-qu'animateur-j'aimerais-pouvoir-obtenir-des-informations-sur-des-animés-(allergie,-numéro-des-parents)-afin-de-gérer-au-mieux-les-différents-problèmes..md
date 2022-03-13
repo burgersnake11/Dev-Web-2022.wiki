@@ -54,7 +54,7 @@ Scénario 4:
 * 	Alors je peux avoir accès à mes informations importantes 
 
 
-]
+
 
 ## Validations génériques
 
