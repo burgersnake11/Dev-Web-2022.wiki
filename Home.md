@@ -4,15 +4,15 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[Guiot Louis] | [burgersnake11] | [Lien US] | [Lien US] 
-[Carlier Logan] | [zCargan] | [Lien US] | [Lien US] 
-[Hacquin Sebastian] | [SebastianHac] | [Lien US] | [Lien US] 
-[Leclercq Mathieu] | [Ma-Leclercq] | [Lien US] | [Lien US] 
+Guiot Louis | burgersnake11 | [Lien US] | [Lien US] 
+Carlier Logan | zCargan | [Lien US] | [Lien US] 
+Hacquin Sebastian | SebastianHac | [Lien US] | [Lien US] 
+Leclercq Mathieu | Ma-Leclercq]  [Lien US] | [Lien US] 
 
 
 ## Description du projet
 
-[Le projet sera une site internet pour la gestion d’un patro, il servira pour l'inscription des enfants et pour la gestion des fiches médicales. Les clients aimeraient aussi que le site serve à informer les visiteurs du site sur les activités, les moniteurs et le lieu et heure des activités]
+Le projet sera une site internet pour la gestion d’un patro, il servira pour l'inscription des enfants et pour la gestion des fiches médicales. Les clients aimeraient aussi que le site serve à informer les visiteurs du site sur les activités, les moniteurs et le lieu et heure des activités
 
 ## Technologies choisies
 
