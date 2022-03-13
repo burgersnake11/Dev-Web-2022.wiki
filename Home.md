@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 Guiot Louis | burgersnake11 | [Lien US] | [Lien US] 
 Carlier Logan | zCargan | [Lien US] | [Lien US] 
 Hacquin Sebastian | SebastianHac | [Lien US] | [Lien US] 
-Leclercq Mathieu | Ma-Leclercq] | [Lien US] | [Lien US] 
+Leclercq Mathieu | Ma-Leclercq | [Lien US] | [Lien US] 
 
 
 ## Description du projet
