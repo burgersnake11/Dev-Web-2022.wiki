@@ -47,6 +47,6 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 
 2. Design 
 
-![image](https://user-images.githubusercontent.com/75644069/158076329-36301109-a599-43e8-9acc-e736c99f71c9.png)
+![image](https://user-images.githubusercontent.com/75644069/158076359-32eaf93d-dd8e-45e0-8fe2-daeaa698861e.png)
 
 
