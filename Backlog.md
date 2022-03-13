@@ -1,10 +1,12 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : Personne en charge de la gestion du site
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Animateur : Personnel du staff devant avoir accès aux fiches médicales des enfants
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Parent : Visiteur ayant créé un compte afin de pouvoir inscrire son enfant  
+
+* Visiteur : Personne venant juste consulter le site, sans être connecté 
 
 # User Stories
 
