@@ -8,9 +8,9 @@ Cette fonctionnalité permet aux animateurs d’avoir accès à des informations
 
 # Critères d'acceptation
 
-L’animateur a accès à la page.
-L’animateur peut filtrer la page selon les groupes d’animés.
-Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la page.
+* L’animateur a accès à la page.
+* L’animateur peut filtrer la page selon les groupes d’animés.
+* Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la page.
 
 ## Validations fonctionnelles spécifiques à la US
 
