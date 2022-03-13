@@ -54,7 +54,7 @@ Source:
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : MySQL
 
 1. Justification du choix 
 
