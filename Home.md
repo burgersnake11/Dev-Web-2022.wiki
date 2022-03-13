@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [10] - Projet [Gestion Patro]
 
 ## Membres du groupe
 
@@ -12,7 +12,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+[Le projet sera une site internet pour la gestion d’un patro, il servira pour l'inscription des envoies et pour la gestion des fiches médicales. Les clients aimeraient aussi que le site serve aussi à informer les visiteurs du site sur les activités, les moniteurs et le lieu et heure des activités]
 
 ## Technologies choisies
 
