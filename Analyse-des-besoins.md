@@ -6,7 +6,7 @@ Avant la création du site, l'inscription et la gestion des enfants au patro ét
 
 2. Présentation du client et de son domaine d'activité
 
-Les clientes sont les deux présidentes du patro notre dame de Marbaix. 
+Les clientes sont les deux présidentes du patro notre dame de Marbais. 
 
 3. Description du besoin
 
