@@ -35,7 +35,7 @@ source:
 
 * https://www.affdu.com/fr/python-for-web-development.html
 
-* 
+* https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/
 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
