@@ -24,18 +24,12 @@ Cette fonctionnalité est importante afin d'inscrire son enfant au mouvement de 
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
-
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
-* Le client a testé lui-même la US et l'a validée
+* Le taux de couverture de test de la US est de min 95 %
+* Le client a pris connaissance du résultat final et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
-
 
 # Apparence / Layout
 
