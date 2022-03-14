@@ -34,7 +34,7 @@ A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il 
 # Apparence / Layout
 
 ## Emplacement
-Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci sera présent une suite d'onglet (Accueil, staff, En Attente, ...). Il n'aura qu'a cliquer sur l'onglet une fois sur son workboard (donc après connexion).
+Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci sera présent une suite d'onglet (Accueil, staff, En Attente, ...). Il n'aura qu'a cliquer sur l'onglet une fois sur son workboard (donc après connexion) pour accéder à cette page.
 
 ## Maquettes
 ![mockup_us](https://user-images.githubusercontent.com/64152057/158151550-5f20cc62-a88b-4a30-880a-58d88b0af9b9.png)
