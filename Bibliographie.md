@@ -6,3 +6,4 @@ Si URL :
 
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
+* https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/
