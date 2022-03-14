@@ -24,12 +24,11 @@ A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il 
 ## Validations génériques
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min XX %
-* Le client a testé lui-même la US et l'a validée
+* Le taux de couverture de test de la US est de min 95 %
+* Le client a pris connaissance du résultat final et l'a validée
 * Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
-* ... ]
 
 # Apparence / Layout
 
