@@ -39,7 +39,6 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
 
 Le groupe possède un serveur discord sur lequel il communique sur les technologies qu'il compte utilisé, les documents intéressants,...
 
@@ -54,7 +53,7 @@ Sur ce même discord, nous possédons un canal de discutions avec notre client a
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+On a commencé le projet en utilisant Trello pour s'organiser, on avait écrit toutes nos User Stories dedans et nous les avons trier selon les utilisateurs pour qui la User Story était utile. Nous avons ensuite changé de gestionnaire de tâches pour aller sur Github project ou nous avons réencodé nos User Stories selon leur état d'avancement. 
 
 ## Autres outils
 
