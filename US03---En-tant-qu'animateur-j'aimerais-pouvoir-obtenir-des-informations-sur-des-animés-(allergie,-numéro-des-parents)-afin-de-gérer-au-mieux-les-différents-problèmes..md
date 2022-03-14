@@ -59,7 +59,8 @@ Scénario 3:
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+
+L'animateur, une fois connecté, a accès à une page en plus lui permettant d'afficher les fiches médicales de son groupe, sur cette page sera située des filtres lui permettant de trier les fiches médicales en fonction de critères choisis.
 
 ## Maquettes
 
