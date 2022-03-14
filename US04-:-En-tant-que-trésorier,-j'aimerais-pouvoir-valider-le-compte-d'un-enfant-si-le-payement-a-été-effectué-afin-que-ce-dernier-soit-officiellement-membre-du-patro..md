@@ -46,21 +46,21 @@ Par ex :
 # Apparence / Layout
 
 ## Emplacement
-[Expliquer comment atteindre cette fonctionnalité en termes de navigation, de connexion, ...]
+Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci sera présent une suite d'onglet (Accueil, staff, En Attente, ...). Il n'aura qu'a cliquer sur l'onglet une fois sur son workboard (donc après connexion).
 
 ## Maquettes
+![mockup_us](https://user-images.githubusercontent.com/64152057/158151550-5f20cc62-a88b-4a30-880a-58d88b0af9b9.png)
 
-[Mock-ups, dessins, schémas permettant de comprendre l'apparence et l'agencement des pages web implémentant la fonctionnalité]
 
 # Dépendances techniques
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
+Cette US nécessite l'enregistrement des enfants en base de donnée afin de déterminer qui est en ordre et qui ne l'est pas. Elle nécessite donc un accès à la base de donnée.
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+Cette liste n'est pas encore disponible. Nous savons d'ores et déjà qu'il nous faudra 2 endpoints : un pour aller chercher le nom des enfants dont le statut est "non validé", un autre pour changer le statut des enfants (cochés) après avoir cliqué sur le bouton de validation.
 
 ## Librairies
 
@@ -68,7 +68,7 @@ Par ex :
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+On devra lire et écrire sur la DB. Lire le statut des enfants dans la table "Enfants" et on devra le modifier sur cette même table pour le passer de "non-validé" à "validé".
 
 # Découpage en tâches
 
@@ -78,3 +78,4 @@ Par ex :
 
 + Estimation du temps de réalisation
 
+Je pense que 2H00 seront nécessaire pour quelqu'un qui découvre l'utilisation de react. Cette US est parmi les premières, je prend donc en compte le temps d'adaptation.
