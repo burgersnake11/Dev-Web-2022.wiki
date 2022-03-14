@@ -66,6 +66,6 @@ On devra lire et écrire sur la DB. Lire le statut des enfants dans la table "En
 - Ajouter un onglet "En Attente" sur le workboard du Trésorier (y lier la page)
 
 
-+ Estimation du temps de réalisation
+# Estimation du temps de réalisation
 
 Je pense que 2H00 seront nécessaire pour quelqu'un qui découvre l'utilisation de react. Cette US est parmi les premières, je prend donc en compte le temps d'adaptation.
