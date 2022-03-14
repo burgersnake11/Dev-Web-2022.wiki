@@ -80,4 +80,4 @@ L'utilisation sur la DB sera en écriture, sur toutes les tables couvertes par l
 
 + Estimation du temps de réalisation
 
-8h
+20h
