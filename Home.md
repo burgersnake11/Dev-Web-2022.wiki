@@ -43,7 +43,14 @@ Le groupe possède un serveur discord sur lequel il communique sur les technolog
 Sur ce même discord, nous possédons un canal de discutions avec notre client afin de pouvoir le tenir au courant de l'évolution du projet, ainsi que pouvoir planifier les réunions avec de dernier.
 
 Le groupe se met d'accord sur les rendez vous, en fonction des disponibilités de chacun. Il planifie les réunions dans le salon discord.
-Une fois l'heure du rendez vous venu, tous les membres du groupes se réunissent dans le salon vocal 
+Une fois l'heure du rendez vous venu, tous les membres du groupes se réunissent dans le salon vocal afin de travailler ensemble.
+
+Quand une User Story est commencé, le groupe se focus dessus afin d'avancé sur le projet. Le groupe à planifier l'ordres d'importance des User story.
+Les User storys importantes sont travaillé par tous les membres du groupes en même temps, afin d'être le plus efficace possible et être capable de vite valider cette partie importante (connexion à la DB, utilisation du backend, utilisation du frontend,...). Durant toute la réalisation des grosses Users Stories, tous les membres du groupe sont dans l'appel à travailler en même temps sur le code.
+Un membre du groupe streame son écran afin de montrer le travail sur le code en temps réel. Les autres membres regardent le stream et consulte des articles, formations et cours en ligne afin de débugger. Une fois le code fonctionnel, la personne push le code sur le github afin que tous le monde ai accès au code fonctionnel.
+
+Une fois les grosses users stories réalisées, chaque membre du groupe sélectionne une User story qu'il réalise, et qu'il essaye d'implémenter de son coté. une fois le résultat attendu obtenu, le membre du groupe push le code sur sa branche github afin que les autres membres du groupe puissent la tester avant de push dans la branche main.
+
 
 
 # Outils utilisés
