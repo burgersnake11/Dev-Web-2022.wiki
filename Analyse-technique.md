@@ -3,6 +3,7 @@
 ![image](https://user-images.githubusercontent.com/75644069/158079850-ae12c7fb-4a6f-4260-bd22-ad083f691baa.png)
 
 [Source](https://monday.com/blog/project-management/application-software/)
+
 L'utilisateur va interargir avec le site via les technologies frontend suivantes : une page HTML gérées grâce à VueJS et dont le design est géré par CSS. Les Request faites par l'utilisateur sont gérées par les technologies backend suivantes : fastApi va faire le lien entre les requêtes, la DB et l'Api (Starlette). 
 
 # Backend
