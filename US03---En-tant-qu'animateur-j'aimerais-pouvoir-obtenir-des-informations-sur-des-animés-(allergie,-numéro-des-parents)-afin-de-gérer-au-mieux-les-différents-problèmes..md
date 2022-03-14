@@ -46,9 +46,7 @@ Scénario 3:
 
 ## Validations génériques
 
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
 
-Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
 * Le taux de couverture de test de la US est de min 95 %
