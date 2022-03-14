@@ -60,9 +60,11 @@ On devra lire et écrire sur la DB. Lire le statut des enfants dans la table "En
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Mettre en place 2 endpoints dans l'api(décris plus haut)
+- Réaliser une liste HTML
+- Ajouter le bouton de validation
+- Ajouter un onglet "En Attente" sur le workboard du Trésorier (y lier la page)
+
 
 + Estimation du temps de réalisation
 
