@@ -40,7 +40,10 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 Le groupe possède un serveur discord sur lequel il communique sur les technologies qu'il compte utilisé, les documents intéressants,...
 
-Sur ce même discord, nous possédons un canal de discutions avec notre client afin de pouvoir le tenir au courant de l'évolution du projet, ainsi que pouvoir planifier les réunions avec de dernier
+Sur ce même discord, nous possédons un canal de discutions avec notre client afin de pouvoir le tenir au courant de l'évolution du projet, ainsi que pouvoir planifier les réunions avec de dernier.
+
+Le groupe se met d'accord sur les rendez vous, en fonction des disponibilités de chacun. Il planifie les réunions dans le salon discord.
+Une fois l'heure du rendez vous venu, tous les membres du groupes se réunissent dans le salon vocal 
 
 
 # Outils utilisés
