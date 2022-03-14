@@ -29,7 +29,8 @@ Avantage de FastAPI:
 - [Documentation autogénérée](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
 - [validation automatique](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
 - [api ultra rapide](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
--
+
+texte explicatif de la techno
 
 
 Source:
