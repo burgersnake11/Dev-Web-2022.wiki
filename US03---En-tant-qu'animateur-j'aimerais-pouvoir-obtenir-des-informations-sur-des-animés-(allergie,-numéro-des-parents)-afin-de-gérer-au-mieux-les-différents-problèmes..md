@@ -80,7 +80,7 @@ Les User Stories 1 et 2 doivent être réalisées.
 
 ## Impact sur la DB
 
-[Utilisation de la DB en lecture?  En écriture?  Sur quelles tables?]
+La DB est utilisée en lecture car les fiches médicales des enfants sont stockées dessus. Le choix de l'utilisation d'une base de données relationnelle a été largement appuyé par cette User Story.
 
 # Découpage en tâches
 
@@ -88,6 +88,5 @@ Les User Stories 1 et 2 doivent être réalisées.
 - Tâche 2
 ... 
 
-+ Estimation du temps de réalisation
-
+Le temps estimé pour la réalisation de cette User Story est de 1h30.
 ***
