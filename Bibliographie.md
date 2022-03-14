@@ -2,6 +2,7 @@
 
 Si URL : 
 * Auteur, titre, date de publication, URL, date de consultation
+* https://fastapi.tiangolo.com
 
 Si document publié : 
 * Auteur, titre, date de publication, éditeur, collection, #page
