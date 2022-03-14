@@ -24,6 +24,8 @@ Pourquoi Python?
 - [facile à apprendre](https://www.affdu.com/fr/python-for-web-development.html)
 
 
+[FastAPI est un framework web moderne et rapide (haute performance) pour la construction d'API avec Python 3.6+ basé sur les indices de type Python standard.](https://fastapi.tiangolo.com)
+
 Avantage de FastAPI:
 - [Single page application](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
 - [Documentation autogénérée](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
