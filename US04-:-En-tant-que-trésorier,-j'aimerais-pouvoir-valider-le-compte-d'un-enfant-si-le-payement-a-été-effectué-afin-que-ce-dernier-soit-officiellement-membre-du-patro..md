@@ -8,7 +8,7 @@ Le trésorier veut pouvoir valider manuellement l'affiliation d'un enfant. Au mo
 ## Description
 Le trésorier souhaite avoir accès à une liste des enfants qui sont en attente de finalisation de leur inscription. Cette liste sera présente sur une page uniquement accessible par le trésorier.
 
-A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il aura vérifié que le virement dû à l'affiliation est visible sur le compte du patro. Après avoir coché les noms, un bouton de "validation" sera disponible en bas de page et permettra d'enregistrer les enfants qui sont en ordre de paiement et les supprimer de cette liste.
+A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il aura vérifié que le virement pour l'affiliation est juste (la somme correct) et visible sur le compte du patro. Après avoir coché les noms, un bouton de "validation" sera disponible en bas de page et permettra d'enregistrer les enfants qui sont en ordre de paiement et les supprimer de cette liste.
 
 
 # Critères d'acceptation
