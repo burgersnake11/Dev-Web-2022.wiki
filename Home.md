@@ -28,10 +28,8 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches] 
-* [Gestionnaire de temps]
-
-[Clockify](https://app.clockify.me/projects/62019aef8f50bd286917df4c/edit)
+* [Github project](https://github.com/burgersnake11/Dev-Web-2022/projects/1) 
+* [Clockify](https://app.clockify.me/projects/62019aef8f50bd286917df4c/edit)
 
 
 * [Vidéo de présentation du projet final](https://url_to_fill)
