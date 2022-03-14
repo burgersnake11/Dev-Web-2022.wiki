@@ -20,19 +20,12 @@ A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il 
 
 ## Validations fonctionnelles spécifiques à la US
 
-[Par exemple : 
-* Lorsque l'utilisateur non connecté clique sur le bouton "s'enregistrer" sur l'en-tête de n'importe quel page, il est redirigé vers un formulaire de création de compte/profil.  
 
-* Lorsque l'utilisateur encode les informations de son profil et soumet le formulaire : 
-    - Si les informations respectent le format demandé et ne constituent pas un doublon avec la DB : Le profil est créé et l'utilisateur est redirigé vers la page reprenant les informations du profil
-    - Si les informations ne sont pas conformes, un popup d'erreur s'affiche et invite l'utilisateur à corriger les informations en mettant en rouge les informations concernées.  
-]
+* Le trésorier verra continuellement les différents onglets de son workboard en en-tête et pourra donc accéder à tout moment à l'onglet "En Attente".
+
+* Lorsque le trésorier aura cliqué sur le bouton de validation et que l'enregistrement en base de donnée s'est bien passé, un pop-up avec un fond vert apparaitra en bas de page pour lui dire que les enfants ont changé de statut en base de donnée (ex: Vos choix ont été enregistrés !).
 
 ## Validations génériques
-
-[Les critères choisis par votre équipe et applicables à toutes vos US. 
-
-Par ex :
 
 * La US est couverte par plusieurs tests unitaires, et tous les tests passent
 * Le taux de couverture de test de la US est de min XX %
@@ -41,7 +34,6 @@ Par ex :
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
 * ... ]
-
 
 # Apparence / Layout
 
