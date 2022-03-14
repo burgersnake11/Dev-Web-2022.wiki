@@ -5,13 +5,18 @@ Conseil pour la rédaction : Sur base de votre description, deux développeurs t
 # Description, intérêt et objectif
 ## Contexte 
 Le trésorier veut pouvoir valider manuellement l'affiliation d'un enfant. Au moment de l'inscription, le parent complète une fiche médicale et fait un virement bancaire pour valider son appartenance au patro.
+## Description
+Le trésorier souhaite avoir accès à une liste des enfants qui sont en attente de finalisation de leur inscription. Cette liste sera présente sur une page uniquement accessible par le trésorier.
 
-Le trésorier souhaite avoir accès 
+A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il aura vérifié que le virement dû à l'affiliation est visible sur le compte du patro. Après avoir coché les noms, un bouton de "validation" sera disponible en bas de page et permettra d'enregistrer les enfants qui sont en ordre de paiement et les supprimer de cette liste.
 
 
 # Critères d'acceptation
 
-[Les éléments qui doivent être validés pour que la US soit considérée comme "DONE"]
+* Le trésorier à un onglet "En attente" sur son workboard
+* Le trésorier à accès aux noms des enfants (dont l'inscription est en attente)
+* Le trésorier peut cocher chaque "étiquette" (cfr image plus bas)
+* Le trésorier peut valider à l'aide d'un bouton en bas de page pour retirer les noms de ceux qui sont en ordre
 
 ## Validations fonctionnelles spécifiques à la US
 
