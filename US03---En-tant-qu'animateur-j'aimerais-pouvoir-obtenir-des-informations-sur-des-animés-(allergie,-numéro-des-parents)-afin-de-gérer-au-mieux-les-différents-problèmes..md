@@ -69,8 +69,7 @@ L'animateur, une fois connecté, a accès à une page en plus lui permettant d'a
 
 ## Prérequis
 
-[Ce qui doit avoir été réalisé préalablement à l'implémentation de cette US]
-
+Les User Stories 1 et 2 doivent être réalisées.
 ## Utilisation de l'API
 
 [Liste des endpoints de l'API utilisés]
