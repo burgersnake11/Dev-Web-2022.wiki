@@ -1,7 +1,3 @@
-[Objectif de cette description complète : Avoir suffisamment de détails pour que quelqu'un qui débarque dans le projet puisse implémenter la US. 
-
-Conseil pour la rédaction : Sur base de votre description, deux développeurs travaillant indépendamment doivent arriver au même résultat ]
-
 # Description, intérêt et objectif
 ## Contexte 
 Le trésorier veut pouvoir valider manuellement l'affiliation d'un enfant. Au moment de l'inscription, le parent complète une fiche médicale et fait un virement bancaire pour valider son appartenance au patro.
