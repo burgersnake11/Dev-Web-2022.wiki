@@ -1,4 +1,4 @@
-# Dev Web - Groupe [10] - Projet [Gestion Patro]
+# Dev Web - Groupe [V02] - Projet [Gestion Patro]
 
 ## Membres du groupe
 
