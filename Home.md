@@ -49,6 +49,8 @@ Quand une User Story est commencé, le groupe se focus dessus afin d'avancé sur
 Les User storys importantes sont travaillé par tous les membres du groupes en même temps, afin d'être le plus efficace possible et être capable de vite valider cette partie importante (connexion à la DB, utilisation du backend, utilisation du frontend,...). Durant toute la réalisation des grosses Users Stories, tous les membres du groupe sont dans l'appel à travailler en même temps sur le code.
 Un membre du groupe streame son écran afin de montrer le travail sur le code en temps réel. Les autres membres regardent le stream et consulte des articles, formations et cours en ligne afin de débugger. Une fois le code fonctionnel, la personne push le code sur le github afin que tous le monde ai accès au code fonctionnel.
 
+Pour les appels de groupe, ce dernier planifie une heure de travail maximum, afin d'optimiser le temps de travail fournis
+
 Une fois les grosses users stories réalisées, chaque membre du groupe sélectionne une User story qu'il réalise, et qu'il essaye d'implémenter de son coté. une fois le résultat attendu obtenu, le membre du groupe push le code sur sa branche github afin que les autres membres du groupe puissent la tester avant de push dans la branche main.
 
 
