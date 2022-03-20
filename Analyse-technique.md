@@ -88,6 +88,8 @@ Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) mal
 
 1. Justification du choix du framework JS
 
+* 
+
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code
