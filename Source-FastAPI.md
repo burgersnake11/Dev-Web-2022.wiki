@@ -1,4 +1,4 @@
-* Article 1:
+**Article 1:**
 
 [Page](https://www.affdu.com/fr/python-for-web-development.html)
 écrit par : ?
