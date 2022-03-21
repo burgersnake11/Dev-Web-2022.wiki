@@ -133,15 +133,15 @@ Nous avons aussi d'autres fichiers qui ont eux aussi une très grande importance
 
 5.  Fonctionnement
 
-![accueil](https://user-images.githubusercontent.com/64152057/159204562-af53fda8-4011-46fa-ac63-8c1710415998.PNG)
-
 Nous avons tout d'abord une page d'accueil qui sera remplie dans un futur proche, d'informations concernant le patro.
 
-![Menu](https://user-images.githubusercontent.com/64152057/159204789-0e9bd341-d512-4a72-83f1-390a0814856f.PNG)
+![accueil](https://user-images.githubusercontent.com/64152057/159204562-af53fda8-4011-46fa-ac63-8c1710415998.PNG)
 
 Cette page-ci sert à la gestion des fiches médicales. Le patro de Notre Dame de Marbais avait besoin d'une interface depuis laquelle ils seraient capable d'accéder aux fiches médicales des enfants inscrits. Cette interface présente chaque enfant sous forme de carte sur laquelle on trouve un bouton "Fiche" qui va ouvrir la fiche médicale de l'enfant sous dorme de pop-up.
 
-![Fiche](https://user-images.githubusercontent.com/64152057/159204710-664dff1b-e3c1-4870-a4b5-242f6dfcc3db.PNG)
+![Menu](https://user-images.githubusercontent.com/64152057/159204789-0e9bd341-d512-4a72-83f1-390a0814856f.PNG)
 
 Elle est accessible après connexion depuis le menu type "drawer" présent sur la gauche du site.
+
+![Fiche](https://user-images.githubusercontent.com/64152057/159204710-664dff1b-e3c1-4870-a4b5-242f6dfcc3db.PNG)
 
