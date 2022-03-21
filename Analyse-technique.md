@@ -140,6 +140,7 @@ Nous avons aussi d'autres fichiers qui ont eux aussi une très grande importance
 * _main.js_ permet l'importation des librairies et va intégrer le fichier _App.vue_ à _index.html_
 * _babel.config.js_ qui sert à l'installation de plugins via Vue/CLI
 * _package.json_ qui répertorie toutes les dépendances et scripts utiles
+* _yarn.lock_ un fichier autogénéré par notre "package installer"
 
 
 ## 4. Apparence
