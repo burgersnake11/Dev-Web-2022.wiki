@@ -8,8 +8,6 @@ L'utilisateur va interargir avec le site via les technologies frontend suivantes
 
 # Backend
 
-**FastAPI**
-
 1. Justification du choix 
 
 Pourquoi Python?
@@ -49,8 +47,7 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 
 *Qu'est ce que FastAPI?*
 
-
-
+FastAPI est un framework Web moderne et rapide (haute performance) pour la création d'API avec Python 3.6+ basé sur des indices de type Python standard.
 
 Source:
 
