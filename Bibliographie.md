@@ -13,4 +13,5 @@ Si document publié :
 * Shaumik Daityari, _Angular vs React vs Vue: Which Framework to choose_, publié le **27 décembre 2021**, https://www.codeinwp.com/blog/angular-vs-vue-vs-react/ (page unique)
 * Hugo Chahine, _ReactJS vs Angular vs VueJS : Que choisir en 2022 ?_, publié le **19 Novembre 2021**, https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/ (page unique)
 * Jeel Patel, _9 Reasons why Vue.js is Best For a robust Web App Development_, publié le **4 Mai 2021** (mis à jour le 17 Mars 2022), https://www.monocubed.com/blog/why-vuejs-gaining-popularity/ (page unique)
+* Kapil Antala, _Why VueJS is so popular for Front-end Development ?_, publié le **13 Février 2020**, https://www.cmarix.com/blog/why-vuejs-is-so-popular-for-front-end-development/ (page unique)
 
