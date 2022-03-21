@@ -103,11 +103,31 @@ Vue est le plus récent. Vue a connu un gain de popularité au cours des derniè
 Si nous avons choisi Vue c'est parce qu’il nous semblait être un bon point de départ pour comprendre l'utilisation de framework frontend dans le monde du développement Web. Nous avons fais le choix d'utiliser Vue JS 2 et non Vue JS 3 pour Vuetify. Vuetify est un outil basé sur Vue JS qui permet la création de "User Interfaces". Il est pour l'instant disponible que sur Vue JS 2 (il existe une version Alpha : "Vuetify Titan" pour la version 3 mais elle est encore aujourd'hui en cours de développement et donc instable). Nous avons choisi Vuetify (parmi les nombreuses autres alternatives qui existent comme : Wave UI, Bootstrap Vue, ...) car c'est la plus documentée, la plus fournie en terme de composants. Le site de Vuetify est également très claire et permet une compréhension aisée de l'utilisation et de la modification de composants pour une application Vue. 
 
 * Réactif
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+2. Justification du choix pour la mise en oeuvre du CSS
+
+Le CSS sera écrit dans chaque composant Vue. Un composant vue comporte 3 parties : template, script, style. On parle de Single File Component (SFC). Les feuilles de style seront donc réparties dans chaque composant vue (les fichiers .vue).
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+![structure_vue](https://user-images.githubusercontent.com/64152057/159202908-90efb219-9cf1-404d-9a88-67c2fdb0d5e0.PNG)
+
+Le code est réparti en 3 répertoires attachés à la racine du projet : node_modules, public, src.
+
+Le folder "node_modules" est le répertoire qui contient toutes les dépendances pour le projet.
+
+Le folder "public" contient le fichier "index.html" qui sera notre seul et unique fichier HTML sur lequel on va venir 'monter' les balises des templates de caque composant vue.
+
+Le folder src contient les assets (images, icones et autre), les composants, les plugins, le répertoire router avec le fichier index.js qui répertories les routes.
+
+Nous avons aussi d'autres fichiers qui ont eux aussi une très grande importance.
+
+* _App.vue_ permet de venir monter les composants avant de 'monter' le tout dans notre html.
+* _main.js_ permet l'importations des librairies et va intégrer le fichier _App.vue_ à _index.html_
+* _babel.config.js_ qui sert à l'installation de plugins via Vue/CLI
+* _package.json_ qui répertorie toutes les dépendances et scripts utiles
+
+
+
 
 4. Apparence
 
