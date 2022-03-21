@@ -93,14 +93,14 @@ Nous cherchions un framework basé sur le langage Javascript, qui soit relativem
 
 Lorsque nous nous sommes penchés sur les technologies frontend, nous nous intéressions à : React, Vue et Angular.
 
-Pourquoi Angular ?
+Angular est un framework
 
+React est le plus populaire et le plus utilisé des trois. C'est un framework développé et entretenu par facebook qui est utilisé par plus de 2 millions de sites web.
 * Beaucoup de documentation
-Pourquoi React ?
 
-* Réactif
-* Le plus populaire/ Le plus utilisé
-Pourquoi Vue ?
+Vue est le plus récent. Vue a connu un gain de popularité au cours des dernières années et ce notamment pour sa facil
+
+Si nous avons choisi Vue c'est parce qu’il nous semblait être un bon point de départ pour comprendre l'utilisation de framework frontend dans le monde du développement Web. Nous avons fais le choix d'utiliser Vue JS 2 et non Vue JS 3 pour Vuetify. Vuetify est un outil basé sur Vue JS qui permet la création de "User Interfaces". Il est pour l'instant disponible que sur Vue JS 2 (il existe une version Alpha : "Vuetify Titan" pour la version 3 mais elle est encore aujourd'hui en cours de développement et donc instable). Nous avons choisi Vuetify (parmi les nombreuses autres alternatives qui existent comme : Wave UI, Bootstrap Vue, ...) car c'est la plus documentée, la plus fournie en terme de composants. Le site de Vuetify est également très claire et permet une compréhension aisée de l'utilisation et de la modification de composants pour une application Vue. 
 
 * Réactif
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
