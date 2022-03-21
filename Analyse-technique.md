@@ -121,18 +121,27 @@ Le folder src contient les assets (images, icones et autre), les composants, les
 
 Nous avons aussi d'autres fichiers qui ont eux aussi une très grande importance.
 
-* _App.vue_ permet de venir monter les composants avant de 'monter' le tout dans notre html.
-* _main.js_ permet l'importations des librairies et va intégrer le fichier _App.vue_ à _index.html_
+* _App.vue_ permet réunir les composants avant de 'monter' le tout dans notre html.
+* _main.js_ permet l'importation des librairies et va intégrer le fichier _App.vue_ à _index.html_
 * _babel.config.js_ qui sert à l'installation de plugins via Vue/CLI
 * _package.json_ qui répertorie toutes les dépendances et scripts utiles
 
 
-
-
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+
 
 5.  Fonctionnement
 
-[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+![accueil](https://user-images.githubusercontent.com/64152057/159204562-af53fda8-4011-46fa-ac63-8c1710415998.PNG)
+
+Nous avons tout d'abord une page d'accueil qui sera remplie dans un futur proche, d'informations concernant le patro.
+
+![accueil](https://user-images.githubusercontent.com/64152057/159204505-320ddca9-f6a3-4198-a440-9e5472cef877.PNG)
+
+Cette page-ci sert à la gestion des fiches médicales. Le patro de Notre Dame de Marbais avait besoin d'une interface depuis laquelle ils seraient capable d'accéder aux fiches médicales des enfants inscrits. Cette interface présente chaque enfant sous forme de carte sur laquelle on trouve un bouton "Fiche" qui va ouvrir la fiche médicale de l'enfant sous dorme de pop-up.
+
+![Fiche](https://user-images.githubusercontent.com/64152057/159204710-664dff1b-e3c1-4870-a4b5-242f6dfcc3db.PNG)
+
+Elle est accessible après connexion depuis le menu type "drawer" présent sur la gauche du site.
+
