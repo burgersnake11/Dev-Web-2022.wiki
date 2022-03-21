@@ -67,4 +67,4 @@ On devra lire et écrire sur la DB. Lire le statut des enfants dans la table "En
 
 # Estimation du temps de réalisation
 
-Je pense que 2H00 seront nécessaire pour quelqu'un qui découvre l'utilisation de react. Cette US est parmi les premières, je prend donc en compte le temps d'adaptation.
+Je pense que 8h00 seront nécessaire pour quelqu'un qui découvre l'utilisation de react. Cette US est parmi les premières, je prend donc en compte le temps d'adaptation.
