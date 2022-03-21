@@ -84,8 +84,6 @@ Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) mal
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
-
 ## 1. Justification du choix du framework JS
 
 
