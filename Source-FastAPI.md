@@ -1,9 +1,9 @@
 **Article 1:**
 
-[Page](https://www.affdu.com/fr/python-for-web-development.html)
-écrit par : ?
-Titre : "Python pour le développement Web : avantages et inconvénients et meilleurs frameworks"
-consulté le : 27 février 2022
+* [Page](https://www.affdu.com/fr/python-for-web-development.html)
+* écrit par : ?
+* Titre : "Python pour le développement Web : avantages et inconvénients et meilleurs frameworks"
+* consulté le : 27 février 2022
 
 
 
