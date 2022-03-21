@@ -132,7 +132,7 @@ Ancienne Idée conceptuelle de l'UI
 
 ![marbais](https://user-images.githubusercontent.com/64152057/159205189-ac542b69-948a-48ac-b491-018648a69e65.png)
 
-Nouvelle Idée conceptuelle de l'UI (en cours de construction + attente de l'avis de nos clients)
+Nouvelle Idée conceptuelle de l'UI (en cours de construction)
 
 ![accueil](https://user-images.githubusercontent.com/64152057/159205310-7aeadc5a-c8cb-46ff-9da9-f607c30f43b6.PNG)
 
