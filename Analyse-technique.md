@@ -31,11 +31,14 @@ Comparaison des différents frameworks Web Python :
 
 Django| Flask| FastAPI 
 --- | --- | --- 
-idéal pour des gros sites | Faible documentation | V 
-logiciels encombrant => Plus lent| Faible documentation | V 
-Besoin de vérifier la compatibilité des versions des modules| Grosse documentation | V 
-ORM plus vieille que sqlalchemy => plus lent| Documentation correcte | V 
-| petit documentation | V 
+idéal pour des gros sites | Permet de réaliser de petits sites sans trop de code | "évolution" de Flask
+logiciels encombrant => Plus lent| Fonctionnement assez lent | Peu de dépendances externes 
+Besoin de vérifier la compatibilité des versions des modules| Problème au niveau de la sécurité (utilisation de modules tiers) | Hyper facile de créer une API
+ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de rôle => plus lent | Construit en ASGI
+| petit documentation | Aucune validation des données | Utilisation de l'API rapide grâce à pydantic
+| | Documentation autogénérée
+| | Utilise Uvicorn (implémentation ASGI)
+| | Possède un système de validation des données
 
 texte explicatif de la techno
 
