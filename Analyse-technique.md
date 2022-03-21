@@ -102,12 +102,11 @@ Vue est le plus récent. Vue a connu un gain de popularité au cours des derniè
 
 Si nous avons choisi Vue c'est parce qu’il nous semblait être un bon point de départ pour comprendre l'utilisation de framework frontend dans le monde du développement Web. Nous avons fais le choix d'utiliser Vue JS 2 et non Vue JS 3 pour Vuetify. Vuetify est un outil basé sur Vue JS qui permet la création de "User Interfaces". Il est pour l'instant disponible que sur Vue JS 2 (il existe une version Alpha : "Vuetify Titan" pour la version 3 mais elle est encore aujourd'hui en cours de développement et donc instable). Nous avons choisi Vuetify (parmi les nombreuses autres alternatives qui existent comme : Wave UI, Bootstrap Vue, ...) car c'est la plus documentée, la plus fournie en terme de composants. Le site de Vuetify est également très claire et permet une compréhension aisée de l'utilisation et de la modification de composants pour une application Vue. 
 
-* Réactif
-2. Justification du choix pour la mise en oeuvre du CSS
+## 2. Justification du choix pour la mise en oeuvre du CSS
 
 Le CSS sera écrit dans chaque composant Vue. Un composant vue comporte 3 parties : template, script, style. On parle de Single File Component (SFC). Les feuilles de style seront donc réparties dans chaque composant vue (les fichiers .vue).
 
-3. Organisation du code
+## 3. Organisation du code
 
 ![structure_vue](https://user-images.githubusercontent.com/64152057/159202908-90efb219-9cf1-404d-9a88-67c2fdb0d5e0.PNG)
 
@@ -127,7 +126,7 @@ Nous avons aussi d'autres fichiers qui ont eux aussi une très grande importance
 * _package.json_ qui répertorie toutes les dépendances et scripts utiles
 
 
-4. Apparence
+## 4. Apparence
 
 Ancienne Idée conceptuelle de l'UI 
 
@@ -138,11 +137,9 @@ Nouvelle Idée conceptuelle de l'UI (en cours de construction + attente de l'avi
 ![accueil](https://user-images.githubusercontent.com/64152057/159205310-7aeadc5a-c8cb-46ff-9da9-f607c30f43b6.PNG)
 
 
-5.  Fonctionnement
+## 5.  Fonctionnement
 
 Nous avons tout d'abord une page d'accueil qui sera remplie dans un futur proche, d'informations concernant le patro.
-
-![accueil](https://user-images.githubusercontent.com/64152057/159204562-af53fda8-4011-46fa-ac63-8c1710415998.PNG)
 
 Cette page-ci sert à la gestion des fiches médicales. Le patro de Notre Dame de Marbais avait besoin d'une interface depuis laquelle ils seraient capable d'accéder aux fiches médicales des enfants inscrits. Cette interface présente chaque enfant sous forme de carte sur laquelle on trouve un bouton "Fiche" qui va ouvrir la fiche médicale de l'enfant sous forme de pop-up.
 
