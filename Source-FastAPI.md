@@ -7,3 +7,5 @@
 * https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/
 
 * https://www.analyticsvidhya.com/blog/2020/11/fastapi-the-right-replacement-for-flask/
+
+* https://fastapi.tiangolo.com/fr/
