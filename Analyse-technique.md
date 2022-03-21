@@ -40,6 +40,10 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 / | / | Utilise Uvicorn (implémentation ASGI)
 / | / | Possède un système de validation des données
 
+
+ASGI = Asynchronous Server Gateway Interface : permet de travailler en asynchrone
+Vérification des données : Permet de s'assurer que les données son bien dans le forma dans lequel elles doivent être, afin de ne pas poser de problèmes lors de l'excecution
+
 texte explicatif de la techno
 
 
