@@ -10,4 +10,6 @@ Si document publié :
 
 # Frontend
 
-* Shaumik Daityari, _Angular vs React vs Vue: Which Framework to choose_, publié le **27 décembre 2021**
+* Shaumik Daityari, _Angular vs React vs Vue: Which Framework to choose_, publié le **27 décembre 2021**, https://www.codeinwp.com/blog/angular-vs-vue-vs-react/ (page unique)
+* Hugo Chahine, _ReactJS vs Angular vs VueJS : Que choisir en 2022 ?_, publié le **19 Novembre 2021**, https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/ (page unique)
+
