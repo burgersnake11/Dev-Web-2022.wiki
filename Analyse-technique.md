@@ -49,11 +49,18 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 
 FastAPI est un framework Web moderne et rapide (haute performance) pour la création d'API avec Python 3.6+ basé sur des indices de type Python standard.
 
-Source:
+#Source:
 
 * https://www.affdu.com/fr/python-for-web-development.html
 
 * https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/
+
+* https://analyticsindiamag.com/fastapi-vs-flask-comparison-guide-for-data-science-enthusiasts/
+
+* https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/
+
+* https://www.analyticsvidhya.com/blog/2020/11/fastapi-the-right-replacement-for-flask/
+
 2. Organisation du code
 
 ![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
