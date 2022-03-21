@@ -22,9 +22,6 @@ Pourquoi Python?
 - [facile à apprendre](https://www.affdu.com/fr/python-for-web-development.html)
 
 
-[FastAPI est un framework web moderne et rapide (haute performance) pour la construction d'API avec Python 3.6+ basé sur les indices de type Python standard.](https://fastapi.tiangolo.com)
-
-
 Comparaison des différents frameworks Web Python :
 
 Django| Flask| FastAPI 
@@ -47,7 +44,15 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 
 *Qu'est ce que FastAPI?*
 
-FastAPI est un framework Web moderne et rapide (haute performance) pour la création d'API avec Python 3.6+ basé sur des indices de type Python standard.
+[FastAPI est un framework web moderne et rapide (haute performance) pour la construction d'API avec Python 3.6+ basé sur les indices de type Python standard.](https://fastapi.tiangolo.com)
+
+Avantage de FastAPI:
+- [Single page application](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
+- [Documentation autogénérée](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
+- [validation automatique](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
+- [API ultra rapide](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
+- [Peut travailler en asynchrone](https://www.analyticsvidhya.com/blog/2020/11/fastapi-the-right-replacement-for-flask/)
+
 
 
 
