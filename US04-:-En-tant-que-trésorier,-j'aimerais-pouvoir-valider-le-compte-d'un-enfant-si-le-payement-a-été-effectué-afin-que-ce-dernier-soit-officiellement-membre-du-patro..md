@@ -6,6 +6,10 @@ Le trésorier souhaite avoir accès à une liste des enfants qui sont en attente
 
 A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il aura vérifié que le virement pour l'affiliation est juste (la somme correct) et visible sur le compte du patro. Après avoir coché les noms, un bouton de "validation" sera disponible en bas de page et permettra d'enregistrer les enfants qui sont en ordre de paiement et les supprimer de cette liste.
 
+# Valeur pour le client
+
+Cette US est relativement importante pour notre client. Ce projet est avant tout un outil pour gérer l'inscription et les fiches médicales.
+
 
 # Critères d'acceptation
 
