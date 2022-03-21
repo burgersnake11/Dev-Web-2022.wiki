@@ -88,8 +88,21 @@ Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) mal
 
 1. Justification du choix du framework JS
 
-* 
 
+Nous cherchions un framework basé sur le langage Javascript, qui soit relativement simple à comprendre et qui nous permette de faire une single page application dans le cadre de notre projet.
+
+Lorsque nous nous sommes penchés sur les technologies frontend, nous nous intéressions à : React, Vue et Angular.
+
+Pourquoi Angular ?
+
+* Beaucoup de documentation
+Pourquoi React ?
+
+* Réactif
+* Le plus populaire/ Le plus utilisé
+Pourquoi Vue ?
+
+* Réactif
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
 3. Organisation du code
