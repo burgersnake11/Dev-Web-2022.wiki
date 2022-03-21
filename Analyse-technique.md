@@ -86,7 +86,7 @@ Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) mal
 
 **[Technologie(s) choisie(s)]**
 
-1. Justification du choix du framework JS
+## 1. Justification du choix du framework JS
 
 
 Nous cherchions un framework basé sur le langage Javascript, qui soit relativement simple à comprendre et qui nous permette de faire une single page application dans le cadre de notre projet.
