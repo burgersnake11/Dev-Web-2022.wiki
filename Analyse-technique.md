@@ -62,6 +62,8 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 
 ![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
 
+!!!documentation, explication!!!
+
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
