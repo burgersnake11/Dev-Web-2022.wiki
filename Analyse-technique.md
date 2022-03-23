@@ -10,6 +10,13 @@ L'utilisateur va interargir avec le site via les technologies frontend suivantes
 
 1. Justification du choix 
 
+**Pour la réalisation de ce projet, nous avons choisis FastAPI comme technologie Backend**
+
+*Qu'est ce que FastAPI?*
+
+[FastAPI est un framework web moderne et rapide (haute performance) pour la construction d'API avec Python 3.6+ basé sur les indices de type Python standard.](https://fastapi.tiangolo.com)
+
+
 Pourquoi Python?
 
 - [Facile à lire](https://www.affdu.com/fr/python-for-web-development.html)
@@ -39,12 +46,6 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 * ASGI = Asynchronous Server Gateway Interface : permet de travailler en asynchrone
 * Vérification des données = Permet de s'assurer que les données son bien dans le forma dans lequel elles doivent être, afin de ne pas poser de problèmes lors de l'excecution
 
-
-**Pour la réalisation de ce projet, nous avons choisis FastAPI comme technologie Backend**
-
-*Qu'est ce que FastAPI?*
-
-[FastAPI est un framework web moderne et rapide (haute performance) pour la construction d'API avec Python 3.6+ basé sur les indices de type Python standard.](https://fastapi.tiangolo.com)
 
 
 
