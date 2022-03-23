@@ -66,7 +66,33 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 
 ![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
 
-!!!documentation, explication!!!
+Explication d'organisation du code : 
+
+Nous retrouvons 2 dossiers et pas mal de fichier .py:  
+
+- le dossier static:
+
+contient les fichiers finaux qui sont prêt à être envoyé au navigateur sans modification (image, css, ...)
+
+- le dossier template:
+
+Contient les pages html nécessaire pour la redirection vers les pages html. Plus nécessaire pour la suite du développement. FastAPI renverra du JSON que VueJS interprètera ==> était utile pour tester et comprendre FastAPI
+
+- le fichier main.py :  
+
+contient le code principale du code FastAPI, ainsi que le code nécessaire au fonctionnement du site.
+
+- le fichier database.py :  
+
+contient la liaison avec la base de données, ainsi que les permissions sur cette dernière.
+
+- le fichier model.py :  
+
+Précise la structure interne des tables dans la base de données.
+
+- le fichier schema.py :  
+
+précise le variable ainsi que le type de retour des informations de la db. 
 
 3. Diagramme de classes UML
 
