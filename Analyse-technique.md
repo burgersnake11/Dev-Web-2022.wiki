@@ -57,7 +57,9 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 
 
 
-
+source django
+source flask
+source fastapi
 
 [Source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Source-FastAPI) backend
 
