@@ -14,6 +14,14 @@ Si document publié :
 * Jeel Patel, _9 Reasons why Vue.js is Best For a robust Web App Development_, publié le **4 Mai 2021** (mis à jour le 17 Mars 2022), https://www.monocubed.com/blog/why-vuejs-gaining-popularity/ (page unique)
 * Kapil Antala, _Why VueJS is so popular for Front-end Development ?_, publié le **13 Février 2020**, https://www.cmarix.com/blog/why-vuejs-is-so-popular-for-front-end-development/ (page unique)
 
+# Pourquoi Python?
+
+### Article 1:
+
+* [https://www.affdu.com/fr/python-for-web-development.html](https://www.affdu.com/fr/python-for-web-development.html)
+* écrit par : ?
+* Titre : "Python pour le développement Web : avantages et inconvénients et meilleurs frameworks"
+* publié le : 05 Juillet 2021
 
 # BACKEND : FastAPI
 
