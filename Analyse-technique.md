@@ -8,7 +8,7 @@ L'utilisateur va interargir avec le site via les technologies frontend suivantes
 
 # Backend
 
-1. Justification du choix 
+## 1. Justification du choix 
 
 Lors de l'annonce des projets, ainsi que les différents framework disponible, nous avons cherché une technologie qui nous tenterait bien. 
 
@@ -62,7 +62,7 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 [Source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Source-FastAPI)
 
 
-2. Organisation du code
+## 2. Organisation du code
 
 ![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
 
@@ -94,12 +94,12 @@ Précise la structure interne des tables dans la base de données.
 
 précise le variable ainsi que le type de retour des informations de la db. 
 
-3. Diagramme de classes UML
+## 3. Diagramme de classes UML
 
 [Diagramme de classes] 
 [Explication textuelle du diagramme de classes]
 
-4. Fonctionnement
+## 4. Fonctionnement
 
 [Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
 
@@ -113,7 +113,7 @@ Starlette, on utilise cette API car c'est l'API de FastAPI.
 
 # Base de données : MySQL
 
-1. Justification du choix 
+## 1. Justification du choix 
 
 * [Grande évolutivité](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
 * [Haute performance](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
@@ -126,7 +126,7 @@ Source :
 * https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system
 * https://dataconomy.com/2017/04/5-reasons-challenges-mysql/
 
-2. Diagrammes
+## 2. Diagrammes
 
 ![image](https://user-images.githubusercontent.com/75644069/158077743-ffdc0555-0839-44e3-ba6a-41abd2d834c2.png)
 
@@ -203,4 +203,6 @@ Elle est accessible après connexion depuis le menu type "drawer" présent sur l
 Les éléments qui composent la fiche seront chargés depuis la base de donnée.
 
 (Cette partie compose une US inachevée. Cette page sera mise à jour une fois le tout fonctionnel)
+
+
 
