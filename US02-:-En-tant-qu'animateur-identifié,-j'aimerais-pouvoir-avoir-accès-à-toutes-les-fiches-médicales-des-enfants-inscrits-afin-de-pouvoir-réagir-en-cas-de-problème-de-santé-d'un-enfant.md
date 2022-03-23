@@ -50,7 +50,8 @@ Page regroupant les enfants et leur fiche médicale :
 Page des fiches médicale :
 ![image](https://user-images.githubusercontent.com/71380249/158070624-07b4f05e-97cc-47af-9aa5-9b98dd715d47.png)
 
-Schéma d'une fiche médicale : 
+Schéma d'une fiche médicale :
+
 ![image](https://user-images.githubusercontent.com/71380249/159657826-4aba8728-5311-4355-a897-39957c872267.png)
 ![image](https://user-images.githubusercontent.com/71380249/159657954-fb1f1d10-fb2d-4183-94a8-e136b0940252.png)
 
