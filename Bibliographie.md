@@ -71,3 +71,41 @@ Si document publié :
 * Titre : "FastAPI"
 * consulté le : 21 mars 2022
 
+# Frontend
+
+**Article 1:**
+
+* [https://www.codeinwp.com/blog/angular-vs-vue-vs-react/](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
+* écrit par : Shaumik Daityari
+* Titre : "Angular vs React vs Vue: Which Framework to choose"
+* publié le : 27 décembre 2021
+
+
+
+**Article 2:**
+
+* [https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/](https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/)
+* écrit par : Hugo Chahine
+* Titre : "ReactJS vs Angular vs VueJS : Que choisir en 2022 ?"
+* publié le : 19 Novembre 2021
+
+
+
+
+**Article 3:**
+
+* [https://www.monocubed.com/blog/why-vuejs-gaining-popularity/](https://www.monocubed.com/blog/why-vuejs-gaining-popularity/)
+* écrit par : Jeel Patel
+* Titre : "9 Reasons why Vue.js is Best For a robust Web App Development"
+* publié le : 4 Mai 2021 (mis à jour le 17 Mars 2022)
+
+
+
+
+
+**Article 4:**
+
+* [https://www.cmarix.com/blog/why-vuejs-is-so-popular-for-front-end-development/](https://www.cmarix.com/blog/why-vuejs-is-so-popular-for-front-end-development/)
+* écrit par : Kapil Antala
+* Titre : "Why VueJS is so popular for Front-end Development ?"
+* publié le : 13 Février 2020
