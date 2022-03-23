@@ -35,7 +35,7 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 | 15/02/2022   |Prise de contact + fonctionnalités du site  |  même longueur d'onde | Attente des clientes par rapport au projet
 | 06/03/2022   |Demande avis sur certains points            |  plutôt positif | Attente par rapport à la fiche médicale
 
-
+Date sujet et feedback
 
 # [Backlog](https://github.com/burgersnake11/Dev-Web-2022/wiki/Backlog)
 
