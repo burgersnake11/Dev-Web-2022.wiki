@@ -30,9 +30,10 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 3. Compte-rendu des contacts avec le client
 
 
-| Date         | Eléments discutés     | Feedback du client | Sujet de discussion
-|--------------|-----------------------|--------------------| --------------------
-| 15/02/2022   |Prise de contact + fonctionnalités du site  |  même longueur d'onde | Attente des clientes par rapport au projet
+| Date         | Sujet de discussion     | Feedback 
+|--------------|-----------------------|--------------------
+| 15/02/2022   |Prise de contact + fonctionnalités du site  |  Le client souhaite un site similaire à son site actuel, mais avec quelque fonctionnalités en plus : Des informations pour les payements, inscription des enfants en ligne via la fiche médicale et le payement de l'affiliation. Le client souhaite aussi que les parents voulant inscrire un enfant possède un compte, afin de s'assurer de pouvoir les contacter en cas de problème ou de questions.
+même longueur d'onde | Attente des clientes par rapport au projet
 | 06/03/2022   |Demande avis sur certains points            |  plutôt positif | Attente par rapport à la fiche médicale
 
 Date sujet et feedback
