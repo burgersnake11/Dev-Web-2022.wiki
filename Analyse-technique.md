@@ -46,6 +46,7 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 / | / | Documentation autogénérée
 / | / | Utilise Uvicorn (implémentation ASGI)
 / | / | Possède un système de validation des données
+source [1](https://www.affdu.com/fr/python-for-web-development.html), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/), source [3](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/), source [3](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/), source [5](https://www.analyticsvidhya.com/blog/2020/11/fastapi-the-right-replacement-for-flask/)
 
 
 * ASGI = Asynchronous Server Gateway Interface : permet de travailler en asynchrone
