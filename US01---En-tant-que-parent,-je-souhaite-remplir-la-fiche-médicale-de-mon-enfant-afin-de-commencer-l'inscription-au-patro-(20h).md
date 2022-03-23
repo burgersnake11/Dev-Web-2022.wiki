@@ -2,6 +2,7 @@ US01 - En tant que parent, je souhaite remplir la fiche médicale de mon enfant 
 
 # Description, intérêt et objectif
 
+
 La fiche médicale regroupe toutes les informations médicales de l'enfant, allant des simples allergies à son médecin traitant, avec évidement un moyen de contacter les parents en cas de problème.
 Cette fonctionnalité est importante afin d'inscrire son enfant au mouvement de jeunesse. Grâce à cette dernière, l'enfant sera protégé durant toute la durée de l'animation, rassurant ainsi les parents et les animateurs l'ayant à leur charge. En inscrivant son enfant au patro, un parent sera obliger de passer par cette fiche médicale ainsi que par l'affiliation afin de finaliser l'inscription de son enfant. Un parent ayant inscrit son enfant retrouvera la fiche médicale complétée dans son onglet de connexion. Si plusieurs sont dans le mouvement de jeunesse, on verra l'ensemble des fiches médicales lié à ses enfants.
 
@@ -44,6 +45,10 @@ Sur notre site, le formulaire se trouvera à l'adresse suivante : https://nom de
 ## Maquettes
 
 [Lien vers la code html du formulaire](https://github.com/burgersnake11/Dev-Web-2022/blob/MVP/formulaire.html)
+![276052114_1661094807561554_7193234259254014367_n](https://user-images.githubusercontent.com/64102236/159737203-55457e2a-8e7d-4531-bbec-1670177e018c.png)
+![276118031_4828765147176562_3707679569131355819_n](https://user-images.githubusercontent.com/64102236/159737208-816da67c-4a0c-4874-a29a-a3dbfac15128.png)
+![276293281_495683818898008_961662756609738229_n](https://user-images.githubusercontent.com/64102236/159737212-e289c85a-6f73-47d0-b9c8-a6291ee8ddb3.png)
+![276325770_957942298419722_2903191294765245856_n](https://user-images.githubusercontent.com/64102236/159737216-cf0e0d81-f9ad-4433-8ab1-55f08f50a271.png)
 
 # Dépendances techniques
 
