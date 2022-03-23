@@ -105,9 +105,13 @@ précise le variable ainsi que le type de retour des informations de la db.
 
 # API
 
-Starlette, on utilise cette API car c'est l'API de FastAPI.
+Pour l'API, nous utilisons l'API fournie par FastAPI, OpenAPI (précédement connue sous le nom de Swagger) et de JSON Schema. 
 
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+FastAPI renverra les données de la db sous format JSON afin que l'on puisse les traitées dans la page HTML.
+
+Pour l'envoie des données, FastAPI possède un système de validation des données, qui permet de s'assurer que la réponse renvoyé correspond bien au format demandé.
+
+Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationnal mapping) qui transformera notre objet pyhton contenant les données devant être envoyé à la base de données en ligne de code compréhensible par la base de données. Ainsi, nous pouvons injecter des données en créant juste un nouvel objet et notre ORM se charge du reste
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
