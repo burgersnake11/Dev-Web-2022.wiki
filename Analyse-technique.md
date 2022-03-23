@@ -20,15 +20,16 @@ L'utilisateur va interargir avec le site via les technologies frontend suivantes
 
 Pourquoi Python?
 
-- [Facile à lire](https://www.affdu.com/fr/python-for-web-development.html)
-- [Puissant](https://www.affdu.com/fr/python-for-web-development.html)
-- [hautement évolutif et polyvalant](https://www.affdu.com/fr/python-for-web-development.html)
-- [langage interprété](https://www.affdu.com/fr/python-for-web-development.html)
-- [orienté objet (code concis et logique)](https://www.affdu.com/fr/python-for-web-development.html)
-- [beaucoup de bibliothèque](https://www.affdu.com/fr/python-for-web-development.html)
-- [beaucoup de framework](https://www.affdu.com/fr/python-for-web-development.html)
-- [facile à apprendre](https://www.affdu.com/fr/python-for-web-development.html)
+- Facile à lire]
+- Puissant
+- hautement évolutif et polyvalant
+- langage interprété
+- orienté objet (code concis et logique)
+- beaucoup de bibliothèque
+- beaucoup de framework
+- facile à apprendre
 
+Source [justification de python](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1)
 
 Comparaison des différents frameworks Web Python :
 
