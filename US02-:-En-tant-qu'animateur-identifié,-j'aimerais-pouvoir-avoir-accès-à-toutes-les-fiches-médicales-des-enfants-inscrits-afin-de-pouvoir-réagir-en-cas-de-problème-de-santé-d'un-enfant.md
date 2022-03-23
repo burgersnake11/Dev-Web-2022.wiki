@@ -53,7 +53,7 @@ Page des fiches médicale :
 Schéma d'une fiche médicale :
 
 ![image](https://user-images.githubusercontent.com/71380249/159657826-4aba8728-5311-4355-a897-39957c872267.png)
-![image](https://user-images.githubusercontent.com/71380249/159657954-fb1f1d10-fb2d-4183-94a8-e136b0940252.png)
+![image](https://user-images.githubusercontent.com/71380249/159658275-0abb612c-1c5d-4aae-b784-1a3cf700f216.png)
 
 # Dépendances techniques
 
