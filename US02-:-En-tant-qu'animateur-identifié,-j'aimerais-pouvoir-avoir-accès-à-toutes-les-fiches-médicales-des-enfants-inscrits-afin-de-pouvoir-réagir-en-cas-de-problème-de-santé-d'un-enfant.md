@@ -50,6 +50,8 @@ Page regroupant les enfants et leur fiche médicale :
 Page des fiches médicale :
 ![image](https://user-images.githubusercontent.com/71380249/158070624-07b4f05e-97cc-47af-9aa5-9b98dd715d47.png)
 
+Schéma d'une fiche médicale : 
+[TO DO]
 
 # Dépendances techniques
 
