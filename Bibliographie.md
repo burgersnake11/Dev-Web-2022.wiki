@@ -124,14 +124,7 @@ Si document publié :
 * Titre : "Why VueJS is so popular for Front-end Development ?"
 * publié le : 13 Février 2020
 
+# Source diverse:
 
 
-
-
-
-
-
-
-
-
-#### Site actuel de notre client: https://patrodemarbais.wixsite.com/marbais
+### Site actuel de notre client: https://patrodemarbais.wixsite.com/marbais
