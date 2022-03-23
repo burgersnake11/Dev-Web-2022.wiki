@@ -10,7 +10,7 @@ L'utilisateur va interargir avec le site via les technologies frontend suivantes
 
 1. Justification du choix 
 
-**Pour la réalisation de ce projet, nous avons choisis FastAPI comme technologie Backend**
+Lors de l'annonce des projets, ainsi que les différents framework disponible, nous avons cherché une technologie qui nous tenterait bien. Ayant eu un cours de Python lors du premier quadrimestre de notre bac2, nous avons vraiment bien apprécié ce langage et nous sommes renseigné sur les frameworks webs disponibles basé sur Python. Après pas mal de recherches et de workshop, **nous avons choisis FastAPI comme technologie Backend**
 
 *Qu'est ce que FastAPI?*
 
