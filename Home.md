@@ -53,6 +53,9 @@ Pour les appels de groupe, ce dernier planifie une heure de travail maximum, afi
 
 Une fois les grosses users stories réalisées, chaque membre du groupe sélectionne une User story qu'il réalise, et qu'il essaye d'implémenter de son coté. une fois le résultat attendu obtenu, le membre du groupe push le code sur sa branche github afin que les autres membres du groupe puissent la tester avant de push dans la branche main.
 
+Lundi| Mardi| Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
+--- | --- | --- | --- | --- | --- | ---
+Dernière révision pour le coaching | Révision cours Admin 2 | Organisation du travail de la semaine en appel + travail | travail | appel de mise au point | journée libre | préparation coaching
 
 
 # Outils utilisés
