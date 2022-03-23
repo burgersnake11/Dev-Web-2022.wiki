@@ -57,7 +57,7 @@ Une fois les grosses users stories réalisées, chaque membre du groupe sélecti
 
 Lundi| Mardi| Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
 --- | --- | --- | --- | --- | --- | ---
-Dernière révision pour le coaching | Révision cours Admin 2 | Organisation du travail de la semaine en appel + travail pour les cours| travail pour les cours | appel de mise au point | journée libre | préparation coaching
+Dernière révision pour le coaching | travail pour les cours | Organisation du travail de la semaine en appel + travail pour les cours| travail pour les cours | appel de mise au point | journée libre | préparation coaching
 
 
 # Outils utilisés
