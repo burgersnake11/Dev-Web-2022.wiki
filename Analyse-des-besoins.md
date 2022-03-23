@@ -30,10 +30,10 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 3. Compte-rendu des contacts avec le client
 
 
-| Date         | Eléments discutés     | Feedback du client |
-|--------------|-----------------------|--------------------|
-| 15/02/2022   |Prise de contact + fonctionnalités du site  |  même longueur d'onde |
-| 06/03/2022   |Demande avis sur certains points            |  plutôt positif |
+| Date         | Eléments discutés     | Feedback du client | Sujet de discussion
+|--------------|-----------------------|--------------------| --------------------
+| 15/02/2022   |Prise de contact + fonctionnalités du site  |  même longueur d'onde | Attente des clientes par rapport au projet
+| 06/03/2022   |Demande avis sur certains points            |  plutôt positif | Attente par rapport à la fiche médicale
 
 
 
