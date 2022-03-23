@@ -1,11 +1,14 @@
 # Description, intérêt et objectif
 
-Cette fonctionnalité permet aux animateurs d’avoir accès à des informations sur les enfants via une pages annexes. La page sera accessible grâce à un menu qui permettra de se diriger dans le site. Une fois sur la page l’animateur pourra trier les informations des animés en fonction du groupe dans lequel ils se trouvent. Les information sont affichées sous forme de liste.
+Cette fonctionnalité permet aux animateurs de trier les informations des fiches médicales des enfants via une pages annexes. La page sera accessible grâce à un menu qui permettra de se diriger dans le site. Une fois sur la page l’animateur pourra trier les informations des animés en fonction de critères disponibles comme le groupe dans lequel l'enfant se trouve, par allergie, etc. Il y aura aussi la possibilité de rechercher une fiche médicale en particulier via une barre de recherche dans laquelle l'utilisateur pourra rentrer des informations sur l'enfant qu'il recherche telle que son nom ou son prénom. Les informations sont affichées sous forme de liste.
+Les clients trouvent que cette User Story est importante, en effet nous lui avons demandé si ça leur serait utile de pouvoir trier la liste de fiches médicales et ils nous ont répondu que ce serait vraiment intéressants étant donné qu'ils mettent actuellement parfois beaucoup de temps lorsqu'ils ont besoin d'une information d'une fiche médicale d'un animé.
 
 # Critères d'acceptation
 
 * L’animateur a accès à la page.
-* L’animateur peut filtrer la page selon les groupes d’animés.
+* L'animateur a accès à une liste de fiches médicales quand il se rend sur la page.
+* L’animateur peut filtrer la page grâce à différents critères de tri accessible en haut de la page.
+* L'animateur peut rechercher la fiche médicale d'un enfant en  particulier grâce à des informations sur lui (nom, prénom, ...).
 * Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la page.
 
 ## Validations fonctionnelles spécifiques à la US
@@ -88,5 +91,5 @@ La DB est utilisée en lecture car les fiches médicales des enfants sont stock�
 - Tâche 2
 ... 
 
-Le temps estimé pour la réalisation de cette User Story est de 1h30.
+Le temps estimé pour la réalisation de cette User Story est de 4 heures.
 ***
