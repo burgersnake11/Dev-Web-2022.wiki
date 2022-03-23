@@ -18,7 +18,7 @@ Si document publié :
 
 # FastAPI
 
-**Article 1:**
+# Article 1:
 
 * [https://www.affdu.com/fr/python-for-web-development.html](https://www.affdu.com/fr/python-for-web-development.html)
 * écrit par : ?
@@ -27,7 +27,7 @@ Si document publié :
 
 
 
-**Article 2:**
+# Article 2:
 
 * [https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/](https://www.pythoniste.fr/python/fastapi/les-differences-entre-les-frameworks-flask-et-fastapi/)
 * écrit par : Christophe Deleuze
@@ -36,7 +36,7 @@ Si document publié :
 
 
 
-**Article 3:**
+# Article 3:
 
 * [https://analyticsindiamag.com/fastapi-vs-flask-comparison-guide-for-data-science-enthusiasts/](https://analyticsindiamag.com/fastapi-vs-flask-comparison-guide-for-data-science-enthusiasts/)
 * écrit par : Vijaysinh Lendave
@@ -45,8 +45,7 @@ Si document publié :
 
 
 
-
-**Article 4:**
+# Article 4:
 
 * [https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/)
 * écrit par : [Lalithnarayan C](https://www.section.io/engineering-education/authors/lalithnarayan-c/)
@@ -55,7 +54,7 @@ Si document publié :
 
 
 
-**Article 5:**
+# Article 5:
 
 * [https://www.analyticsvidhya.com/blog/2020/11/fastapi-the-right-replacement-for-flask/](https://www.analyticsvidhya.com/blog/2020/11/fastapi-the-right-replacement-for-flask/)
 * écrit par : Kaustubh Gupta
@@ -64,7 +63,7 @@ Si document publié :
 
 
 
-**Article 5:**
+# Article 6:
 
 * [https://fastapi.tiangolo.com/fr/](https://fastapi.tiangolo.com/fr/)
 * écrit par : ?
@@ -73,7 +72,7 @@ Si document publié :
 
 # Frontend
 
-**Article 1:**
+# Article 1:
 
 * [https://www.codeinwp.com/blog/angular-vs-vue-vs-react/](https://www.codeinwp.com/blog/angular-vs-vue-vs-react/)
 * écrit par : Shaumik Daityari
@@ -82,7 +81,7 @@ Si document publié :
 
 
 
-**Article 2:**
+# Article 2:
 
 * [https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/](https://www.ambient-it.net/reactjs-vs-angular-vs-vuejs/)
 * écrit par : Hugo Chahine
@@ -92,7 +91,7 @@ Si document publié :
 
 
 
-**Article 3:**
+# Article 3:
 
 * [https://www.monocubed.com/blog/why-vuejs-gaining-popularity/](https://www.monocubed.com/blog/why-vuejs-gaining-popularity/)
 * écrit par : Jeel Patel
@@ -103,7 +102,7 @@ Si document publié :
 
 
 
-**Article 4:**
+# Article 4:
 
 * [https://www.cmarix.com/blog/why-vuejs-is-so-popular-for-front-end-development/](https://www.cmarix.com/blog/why-vuejs-is-so-popular-for-front-end-development/)
 * écrit par : Kapil Antala
