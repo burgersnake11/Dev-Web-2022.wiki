@@ -39,7 +39,7 @@ Un bouton nommé "Fiches médicales" sera présent uniquement pour les membres d
 ## Maquettes
 
 Vision du site en tant que visiteur :
-![image](https://user-images.githubusercontent.com/71380249/158070546-8d3d2e67-ba52-430c-a5bc-fafbb44702e6.png)
+![image](https://user-images.githubusercontent.com/71380249/159656038-c31689ba-488d-48d7-ab77-4337143947bd.png)
 
 Vision du site en tant que membre du staff :
 ![image](https://user-images.githubusercontent.com/71380249/158070568-dd375331-0443-4e9f-b00b-99167fca8b16.png)
