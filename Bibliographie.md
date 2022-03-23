@@ -79,7 +79,7 @@ Si document publié :
 
 ### Article 7:
 
-* [API de FastAPI](https://ledatascientist.com/deployer-rapidement-des-modeles-de-ml-avec-fastapi/#:~:text=Présentation%20de%20FastApi&text=–%20Basé%20sur%20les%20standards%20open,ce%20framework%20pour%20notre%20api.&text=On%20installe%20également%20un%20serveur,Interface%20)%2C%20tels%20que%20Uvicorn.)
+* [API de FastAPI](https://ledatascientist.com/deployer-rapidement-des-modeles-de-ml-avec-fastapi/#:~:text=Présentation%20de%20FastApi&text=–%20Basé%20sur%20les%20standards%20open,ce%20framework%20pour%20notre%20api.&text=On%20installe%20également%20un%20serveur,Interface%20)
 * écrit par : Henri Michel
 * Titre : "Déployer rapidement des modèles de ML avec FastAPI"
 * consulté le : 23 mars 2022
