@@ -20,7 +20,6 @@ Après pas mal de recherches et de workshop, **nous avons choisis FastAPI comme 
 
 [FastAPI est un framework web moderne et rapide (haute performance) pour la construction d'API avec Python 3.6+ basé sur les indices de type Python standard.](https://fastapi.tiangolo.com)
 
-!!!Mise en contexte!!!
 
 Pourquoi Python?
 
