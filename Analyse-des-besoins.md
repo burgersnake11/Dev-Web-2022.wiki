@@ -32,9 +32,8 @@ Les contacts avec les clients sont organisés via un appel sur discord.
 
 | Date         | Sujet de discussion     | Feedback 
 |--------------|-----------------------|--------------------
-| 15/02/2022   |Prise de contact + fonctionnalités du site  |  Le client souhaite un site similaire à son site actuel, mais avec quelque fonctionnalités en plus : Des informations pour les payements, inscription des enfants en ligne via la fiche médicale et le payement de l'affiliation. Le client souhaite aussi que les parents voulant inscrire un enfant possède un compte, afin de s'assurer de pouvoir les contacter en cas de problème ou de questions.
-même longueur d'onde | Attente des clientes par rapport au projet
-| 06/03/2022   |Demande avis sur certains points            |  plutôt positif | Attente par rapport à la fiche médicale
+| 15/02/2022   |Prise de contact + fonctionnalités du site  |  Le client souhaite un site similaire à son site actuel, mais avec quelque fonctionnalités en plus : Des informations pour les payements, inscription des enfants en ligne via la fiche médicale et le payement de l'affiliation. Le client souhaite aussi que les parents voulant inscrire un enfant possède un compte, afin de s'assurer de pouvoir les contacter en cas de problème ou de questions. Nos clientes ne s'y connaissent pas trop en informatiques, n'ont pas trop d'attente, c'est pourquoi nous développons le site sur base du site précédent. Nous contactons les clientes quand nous avons des questions par rapport à leurs exigences. Quand une grande partie est développée, nous leur proposons un appel afin de leur faire constater l'avancement du projet.
+| 06/03/2022   |Demande avis sur certains points            |  Ce contact avec les clientes fut bref : Nous avions juste des questions sur l'organisation des fiches médicales, afin de connaitre leur demande par rapport au moyen d'accès à ces dernières.
 
 Date sujet et feedback
 
