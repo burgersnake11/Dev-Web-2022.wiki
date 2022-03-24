@@ -69,7 +69,11 @@ L'animateur, une fois connecté, a accès à une page en plus lui permettant d'a
 
 ## Maquettes
 
-![image](https://user-images.githubusercontent.com/75644069/158068517-84dfc58a-7b72-47c6-82b3-d35cad5f6cbb.png)
+Page d'accueil des animateurs connectés : un bouton vers les fiches médicales est ajouté.
+![image](https://user-images.githubusercontent.com/75644069/159892299-1d294971-503b-494d-8eff-12cff079931e.png)
+Affichage animateur et administrateur de la page permettant l'affichage et le tri des fiches médicales.
+![image](https://user-images.githubusercontent.com/75644069/159892339-10993da4-b155-4f03-af43-96e9852ade4f.png)
+
 # Dépendances techniques
 
 ## Prérequis
