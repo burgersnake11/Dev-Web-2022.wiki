@@ -85,13 +85,14 @@ Les User Stories 1 et 2 doivent être réalisées.
 
 ## Impact sur la DB
 
-La DB est utilisée en lecture car les fiches médicales des enfants sont stockées dessus. Le choix de l'utilisation d'une base de données relationnelle a été largement appuyé par cette User Story.
+La DB est utilisée en lecture car les fiches médicales des enfants sont stockées dessus. Le choix de l'utilisation d'une base de données relationnelle a été largement appuyé par cette User Story. 
 
 # Découpage en tâches
 
-- Tâche 1
-- Tâche 2
-... 
+- Création de procédure MySql permettant de trier les critères nécessaires.
+- Création de boutons faisant le lien avec les procédures MySql pour pouvoir les utiliser.
+- Réafficher les données des fiches médicales pour quelles soient en accord avec le tri.
 
-Le temps estimé pour la réalisation de cette User Story est de 4 heures.
+
+Le temps estimé pour la réalisation de cette User Story est de 8 heures.
 ***
