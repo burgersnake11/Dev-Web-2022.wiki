@@ -18,21 +18,22 @@ Scénario 1 :
 
 * Étant donné que je suis un animateur
 
-* Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+* Lorsque je me rend sur le site j'ai accès à un menu qui contient les différentes pages du site dont une case qui me permet d'accéder aux fiches médicales.
 
-* Alors je peux avoir accès aux informations importantes sur les animés
+* Alors je peux avoir accès aux informations importantes sur les animés grâce à leur fiches médicales.
+* Alors je peux trier les fiches médicales en fonction de critères proposés en haut de la page.
+* Je peux aussi rechercher une fiche médicale en particulier via le nom et/ou le prénom de l'enfant.
 
-* Trier les informations par rapport à un groupe d’animés
 
 
 
 Scénario 2 :
 
-* Étant que je suis un visiteur 
+* Étant donné que je suis un visiteur 
 
-* Lorsque me rend sur le site
+* Lorsque me rend sur le site 
 
-* Alors je n’ai pas accès aux informations importantes sur les animés
+* Alors j'ai accès à un menu me permettant de voyager entre les différentes pages du site qui ne contient pas une case me permettant d'avoir accès aux fiches médicales.
 
 
 
@@ -40,11 +41,11 @@ Scénario 3:
 
 * Étant donné que je suis un administrateur
 
-* Lorsque je me rend sur le site j’ai accès à un menu avec la case groupe 
+* Lorsque je me rend sur le site j'ai accès à un menu qui contient les différentes pages du site dont une case qui me permet d'accéder aux fiches médicales.
 
-* Alors je peux avoir accès aux informations importantes sur les animés
-
-* Trier les informations par rapport à un groupe d’animés
+* Alors je peux avoir accès aux informations importantes sur les animés grâce à leur fiches médicales.
+* Alors je peux trier les fiches médicales en fonction de critères proposés en haut de la page.
+* Je peux aussi rechercher une fiche médicale en particulier via le nom et/ou le prénom de l'enfant.
 
 
 
