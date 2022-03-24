@@ -65,7 +65,7 @@ Scénario 3:
 
 ## Emplacement
 
-L'animateur, une fois connecté, a accès à une page en plus lui permettant d'afficher les fiches médicales de son groupe, sur cette page sera située des filtres lui permettant de trier les fiches médicales en fonction de critères choisis.
+L'animateur et l'administrateur, une fois connecté, ont accès à une page en plus leur permettant d'afficher les fiches médicales de son groupe, sur cette page sera située des filtres leur permettant de trier les fiches médicales en fonction de critères choisis.
 
 ## Maquettes
 
