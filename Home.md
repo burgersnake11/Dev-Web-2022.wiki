@@ -64,7 +64,8 @@ Dernière révision pour le coaching | travail pour les cours | Organisation du 
 
 ## Git 
 
-On utilise Git pour pouvoir mettre en commun notre code. On l'a aussi utilisé pour copier le template du wiki.
+Git nous est utile pour centraliser le 
+
 ## Gestionnaire de tâches
 
 On a commencé le projet en utilisant Trello pour s'organiser, on avait écrit toutes nos User Stories dedans et nous les avons trier selon les utilisateurs pour qui la User Story était utile. Nous avons ensuite changé de gestionnaire de tâches pour aller sur Github project ou nous avons réencodé nos User Stories selon leur état d'avancement. 
