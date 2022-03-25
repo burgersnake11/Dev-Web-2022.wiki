@@ -64,12 +64,44 @@ Dernière révision pour le coaching | travail pour les cours | Organisation du 
 
 ## Git 
 
-Git nous est utile pour centraliser le 
+Nous utilisons très peu Git. En effet, git est certes bien pratique, mais très peu visuel et nous nous sommes penché sur Github... Github nous est utile pour centraliser le code ainsi que la documentation lié à notre projet. 
+
+Grâce à ce dernier, nous pouvons montrer l'évolution du code, notamment avec son gestionnaire de taches intégrés.
 
 ## Gestionnaire de tâches
 
-On a commencé le projet en utilisant Trello pour s'organiser, on avait écrit toutes nos User Stories dedans et nous les avons trier selon les utilisateurs pour qui la User Story était utile. Nous avons ensuite changé de gestionnaire de tâches pour aller sur Github project ou nous avons réencodé nos User Stories selon leur état d'avancement. 
+On a commencé le projet en utilisant Trello pour s'organiser, on avait écrit toutes nos User Stories dedans et nous les avons trier selon les utilisateurs pour qui la User Story (US) était utile. 
+
+
+Plus une User Story est utile, plus est possède un numéro d'importance élevé, et plus elle est essentielle pour le développement du projet.
+Les US avec un gros numéro sera donc prioritaire sur les autres.
+
+
+Nous avons définit une échelle d'importance pour les US :  
+
+1 : Essentiel : 
+
+Obligatoire pour le projet. Doit être implémenter dans les premiers
+
+2 : Important : 
+
+Obligatoire pour le projet.
+
+3 : Utile : 
+
+Fonctionnalité nécessaire pour avoir un projet estétique et fonctionnel
+
+4 : Optionnel : 
+
+Pas nécessaire pour le projet, mais donne de la plus value
+
+
+
+Nous avons ensuite changé de gestionnaire de tâches pour aller sur Github project ou nous avons réencodé nos User Stories selon leur état d'avancement. Nous pouvons suivre le travail des autres membres du groupe grâce à ce dernier, ainsi que voir notre état d'avancement pour le projet final
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+
+### Clockify 
+
+Pour notre gestionnaire de temps, nous avons opté pour Clockify. Grâce à ses fonctionnalités, nous pouvons nous tenir informer du temps passé à la réalisation de certaine tache via sa description personnaliser. Nous pouvons réorganiser notre temps de travail en fonction et avoir une meilleure vision de ce dernier pour la réalisation du projet
