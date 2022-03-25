@@ -97,7 +97,7 @@ Pas nécessaire pour le projet, mais donne de la plus value
 
 
 
-Nous avons ensuite changé de gestionnaire de tâches pour aller sur Github project ou nous avons réencodé nos User Stories selon leur état d'avancement. Nous pouvons suivre le travail des autres membres du groupe grâce à ce dernier, ainsi que voir notre état d'avancement pour le projet final
+Nous avons ensuite changé de gestionnaire de tâches pour aller sur *Github project* ou nous avons réencodé nos User Stories selon leur état d'avancement. Nous pouvons suivre le travail des autres membres du groupe grâce à ce dernier, ainsi que voir notre état d'avancement pour le projet final
 
 ## Autres outils
 
