@@ -37,11 +37,11 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 # Organisation du groupe
 
-Afin d'apréhender au mieux ce projet, nous avons décidé de mettre en place une stratégie et un horaire fixe (qui peux changer en cas d'indisponibilités ou d'imprévus).
+Afin d'apréhender au mieux ce projet, nous avons décidé de mettre en place une stratégie et un horaire (qui peux changer en cas d'indisponibilité(s) ou d'imprévu(s)).
 
 Lundi| Mardi| Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
 --- | --- | --- | --- | --- | --- | ---
-Dernière révision pour le coaching | travail pour les cours | Organisation du travail de la semaine en appel + travail pour les cours| travail pour les cours | appel de mise au point | journée libre | préparation coaching
+Dernière révision pour le coaching au matin (9h30) + discussion des points à retravailler (20h00)| // | Organisation du travail de la semaine en appel + travail pour les cours| travail pour les cours | appel de mise au point | journée libre | préparation coaching
 
 Notre semaine type ressemble à ceci.
 
