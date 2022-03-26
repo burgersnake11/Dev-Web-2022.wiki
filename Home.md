@@ -109,4 +109,8 @@ Pour notre gestionnaire de temps, nous avons opté pour Clockify.
 
 Lorsqu'un membre du groupe commence à travailler sur le projet, ce dernier lance le chronomètre de Clockify durant toute la durée de son travail. Une fois que ce dernier arrête, il stoppe le chrono et à l'occasion d'ajouter une description, description des tâches réalisées durant son temps de travail. Grâce à cela, les autres membres du groupe peuvent suivre l'évolution du projet, ainsi que le temps nécessaire pour certaine tâche.
 
-Grâce à ses fonctionnalités, nous pouvons nous tenir informer du temps passé à la réalisation de certaine tache via sa description personnaliser. Nous pouvons réorganiser notre temps de travail en fonction et avoir une meilleure vision de ce dernier pour la réalisation du projet
+Grâce à ses fonctionnalités, nous pouvons nous tenir informer du temps passé à la réalisation de certaine tache via sa description personnaliser. Nous pouvons réorganiser notre temps de travail en fonction et avoir une meilleure vision de ce dernier pour la réalisation du projet.
+
+### Discord
+
+Discord nous sert à communiquer au sein du groupe, avec nos clients et sers de moyen de partage de documents/vidéos/informations utiles dans le cadre du projet.
