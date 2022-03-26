@@ -22,7 +22,7 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://url_to_fill) (pour l'instant indisponible)
 
 
 
@@ -37,6 +37,13 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 # Organisation du groupe
 
+Afin d'apréhender au mieux ce projet, nous avons décidé de mettre en place une stratégie et un horaire fixe (qui peux changer en cas d'indisponibilités ou d'imprévus).
+
+Lundi| Mardi| Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
+--- | --- | --- | --- | --- | --- | ---
+Dernière révision pour le coaching | travail pour les cours | Organisation du travail de la semaine en appel + travail pour les cours| travail pour les cours | appel de mise au point | journée libre | préparation coaching
+
+Notre semaine type ressemble à ceci.
 
 Le groupe possède un serveur discord sur lequel il communique sur les technologies qu'il compte utiliser, les documents intéressants,...
 
@@ -52,13 +59,6 @@ Un membre du groupe streame son écran afin de montrer le travail sur le code en
 Pour les appels de groupe, ce dernier planifie une heure de travail maximum, afin d'optimiser le temps de travail fourni
 
 Une fois les grosses users stories réalisées, chaque membre du groupe sélectionne une User story qu'il réalise, et qu'il essaye d'implémenter de son coté. une fois le résultat attendu obtenu, le membre du groupe push le code sur sa branche github afin que les autres membres du groupe puissent la tester avant de push dans la branche main.
-
-## description d'une semaine type:
-
-Lundi| Mardi| Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
---- | --- | --- | --- | --- | --- | ---
-Dernière révision pour le coaching | travail pour les cours | Organisation du travail de la semaine en appel + travail pour les cours| travail pour les cours | appel de mise au point | journée libre | préparation coaching
-
 
 # Outils utilisés
 
