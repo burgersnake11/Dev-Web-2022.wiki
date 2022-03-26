@@ -31,10 +31,9 @@ Cette US donne un outil au trésorier pour contrôler les demandes d'affiliation
 
 ## Validations génériques
 
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min 95 %
+Une série de validation génériques ont été choisies par notre groupe afin de valider nos US :
+
 * Le client a pris connaissance du résultat final et l'a validé
-* Au moins un autre développeur a fait une "review de code"
 * Le code de la US est déployé sur la branche production
 * La documentation de la US est réalisée
 
@@ -59,6 +58,7 @@ Cette liste n'est pas encore disponible. Nous savons d'ores et déjà qu'il nous
 
 ## Librairies
 
+ajouter les librairies python nécessaire pour la communication avec la db !!!
 [Librairies nécessaires pour l'implémentation de la US]
 
 ## Impact sur la DB
