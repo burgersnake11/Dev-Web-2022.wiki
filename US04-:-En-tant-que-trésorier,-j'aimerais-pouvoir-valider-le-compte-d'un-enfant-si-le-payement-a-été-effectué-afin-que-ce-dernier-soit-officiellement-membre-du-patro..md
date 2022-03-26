@@ -35,7 +35,6 @@ Une série de validation génériques ont été choisies par notre groupe afin d
 
 * Le client a pris connaissance du résultat final et l'a validé
 * Le code de la US est déployé sur la branche production
-* La documentation de la US est réalisée
 
 # Apparence / Layout
 
