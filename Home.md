@@ -99,7 +99,7 @@ Pas nécessaire pour le projet, mais donne de la plus value
 
 Nous avons ensuite changé de gestionnaire de tâches pour aller sur **Github project** ou nous avons réencodé nos User Stories selon leur état d'avancement. Nous pouvons suivre le travail des autres membres du groupe grâce à ce dernier, ainsi que voir notre état d'avancement pour le projet final
 
-L'ensemble des US nécessaire pour la réalisation du projet sont dans la section "Backlog", toutes les US non en développement sont placées dans la section "To Do", les US en cours de développement sont quand à elles dans la section "In Progress" et les US implémentées sont dans la section "Done"
+L'ensemble des US nécessaire pour la réalisation du projet sont dans la section "Backlog", toutes les US qui ne sont pas en développement sont placées dans la section "To Do", les US en cours de développement sont quand à elles dans la section "In Progress" et les US implémentées sont dans la section "Done"
 ## Autres outils
 
 
