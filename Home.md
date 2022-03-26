@@ -45,9 +45,7 @@ Dernière révision pour le coaching au matin (**9h30**) + discussion des points
 
 Notre semaine type ressemble à ceci.
 
-Le groupe possède un serveur discord sur lequel il communique sur les technologies qu'il compte utiliser, les documents intéressants,...
-
-Sur ce même discord, nous possédons un canal de discutions avec notre client afin de pouvoir le tenir au courant de l'évolution du projet, ainsi que pouvoir planifier les réunions avec de dernier.
+Nos contact se font via Discord sur un serveur que nous avons créé pour l'occasion. C'est sur discord que nous organisons nos réunions, que nous partageons les documents et formations que l'on trouve intéressantes, que nous prenons contact avec le client, ...
 
 Le groupe se met d'accord sur les rendez-vous, en fonction des disponibilités de chacun. Il planifie les réunions dans le salon discord.
 Une fois l'heure du rendez-vous venu, tous les membres du groupes se réunissent dans le salon vocal afin de travailler ensemble.
