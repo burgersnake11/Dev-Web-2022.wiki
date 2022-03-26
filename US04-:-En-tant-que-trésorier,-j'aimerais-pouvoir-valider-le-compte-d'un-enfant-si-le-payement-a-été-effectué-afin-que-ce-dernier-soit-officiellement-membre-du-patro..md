@@ -13,13 +13,15 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 
 # Critères d'acceptation
 
-* Le trésorier à un onglet "En attente" sur son workboard
-* Le trésorier à accès aux noms des enfants (dont l'inscription est en attente)
-* Le trésorier peut cocher chaque "étiquette" (cfr image plus bas)
-* Le trésorier peut valider à l'aide d'un bouton en bas de page pour retirer les noms de ceux qui sont en ordre
-
 ## Validations fonctionnelles spécifiques à la US
 
+* Le trésorier à un onglet "En attente" sur son workboard
+
+* Le trésorier à accès aux noms des enfants (dont l'inscription est en attente)
+
+* Le trésorier peut cocher chaque "étiquette" (cfr image plus bas)
+
+* Le trésorier peut valider à l'aide d'un bouton en bas de page pour retirer les noms de ceux qui sont en ordre
 
 * Le trésorier verra continuellement les différents onglets de son workboard en en-tête et pourra donc accéder à tout moment à l'onglet "En Attente".
 
