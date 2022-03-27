@@ -75,10 +75,11 @@ Le endpoint concerné de l'API sera le suivant :
 
 ## Librairies
 
-* fastapi
-* database
-* sqalchemy
-* starlette
+* fastapi : Obligatoire pour coder en FastAPI
+* sqlachemy : nécessaire afin de pouvoir lier le script FastAPI à MySQL
+* starlette : on en a besoin afin de préciser les champs de retour HTTP
+* uvicorn : nécessaire afin de pouvoir lancer le serveur FastAPI
+* database : Nous avons besoin de database pour créer le model afin que l'ORM puisse encoder les données dans la base de données. 
 
 ## Impact sur la DB
 
