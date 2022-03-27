@@ -120,6 +120,10 @@ Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationna
 
 # Base de données : MySQL
 
+MySQL est un système de gestion de base de données relationnelles SQL open source. Il est développé et supporté par Oracle depuis 2009. 
+
+source [0](
+
 ## 1. Justification du choix 
 
 Il existe plusieurs types de base de données (relationnelles, orientées objet, distribuées, ...), chacune ayant ses avantages comme ses inconvéniants.
