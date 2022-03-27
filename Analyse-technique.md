@@ -136,7 +136,7 @@ Très évolutif | Très évolutif | Moins évolutif
 Multi-User | Multi-User | /
 Réplication | Réplication | /
 Convient pour beaucoup de lectures | Convient pour beaucoup de lectures et d'écritures | /
-Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-) | Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-), Source [6](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-6-) | Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-)
+Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-), Source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-), Source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3-), Source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4-), Source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5-), Source [6](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-6-) | Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-), Source [6](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-6-) | Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-)
 
 Nous avons donc choisi MySQL car très performant tout comme PostgreSQL mais ce dernier est beaucoup trop complet et a été fait pour des projets d'une plus grand envergure tandis que MySQL convient tout à fait en terme de performances pour ce que nous voulons entreprendre
 
