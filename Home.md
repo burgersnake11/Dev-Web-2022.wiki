@@ -94,7 +94,7 @@ Obligatoire pour le projet.
 
 3 : Utile : 
 
-Fonctionnalité nécessaire pour avoir un projet estétique et fonctionnel
+Fonctionnalité nécessaire pour avoir un projet esthétique et fonctionnel
 
 4 : Optionnel : 
 
