@@ -16,14 +16,30 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 
 différents endpoint:
 
+* / : 
+
+Page d'accueil du site
+
+* /inscriptions : 
+
+Page sur laquelle on arrive afin de se créer un compte parent
+
+* /connexion : 
+
+Page sur laquelle un utilisateur arrive pour se connecter à sa session
+
 * /compte/{id}
 
-* /inscriptions
+Page sur laquelle arrive l'utilisateur une fois sa session ouverte
 
-* /compte/formulaire
+* /compte/{id}/formulaire
 
-* /connexion
+Page sur laquelle l'utilisateur peut inscrire un nouvel enfant
 
 * /compte/{id}/fiche_médicale
 
-* /* /compte/{id}/fiche_médicale/filter_by=(param1, param2)
+Page uniquement autorisée aux animateurs (sur base de leur adresse email). Sur cette dernière, ils peuvent consulter les fiches médicales des enfants inscris
+
+* /compte/{id}/fiche_médicale/filter_by=(param1, param2)
+
+Page uniquement autorisée aux animateurs (sur base de leur adresse email). Sur cette dernière, ils peuvent consulter les fiches médicales des enfants inscris, ainsi que filtrés les résultats par rapport à des critères.
