@@ -75,7 +75,6 @@ Page d'accueil des animateurs connectés : un bouton vers les fiches médicales 
 Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de données doit être opérationnel. 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
 * /compte/{id}/fiche_médicale : cet endpoint permet l'accès à la page ou se trouve cette US
 
 * /compte/{id}/fiche_médicale/filter_by=(param1, param2) : cet endpoint sera utilisé lors de tri sur la base de données
@@ -86,7 +85,7 @@ Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de d
 
 ## Librairies
 
-Pas de librairie en plus que celles déjà installées auparavant.
+Il n'y a pas de librairie requise en plus de celles déjà installées auparavant.
 ## Impact sur la DB
 
 La DB est utilisée en lecture car les fiches médicales des enfants sont stockées dessus. Le choix de l'utilisation d'une base de données relationnelle a été largement appuyé par cette User Story. 
