@@ -23,6 +23,37 @@ Si document publié :
 * Titre : "Python pour le développement Web : avantages et inconvénients et meilleurs frameworks"
 * publié le : 05 Juillet 2021
 
+# BACKEND : MySQL
+
+### Article 1 :
+
+* [https://jaxenter.com/mysql-7-best-reasons-175591.html](https://jaxenter.com/mysql-7-best-reasons-175591.html)
+* écrit par : Hardik Shah
+* Titre : "The 7 Best Reasons to Choose MySQL for Organizing Your Web Database"
+* consulté le : 5 Mars 2021
+
+### Article 2 : 
+
+* [http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
+* écrit par : ?
+* Titre : Top Reasons to Use MySQL
+* consulté le : 5 Mars 2021
+
+### Article 3 : 
+
+* [https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system](https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system)
+* écrit par : Santiago Castro
+* Titre : "5 Reasons Why MySQL Is Still The Go-To Database Management System"
+* consulté le : 5 Mars 2021
+
+### Article 4 : 
+
+* [https://dataconomy.com/2017/04/5-reasons-challenges-mysql/](https://dataconomy.com/2017/04/5-reasons-challenges-mysql/)
+* écrit par : Tony Branson
+* Titre : "The 5 best reasons to choose MySQL - And its 5 biggest challenges"
+* consulté le : 5 Mars 2021
+
+
 # BACKEND : FastAPI
 
 ### Article 1:
@@ -83,13 +114,6 @@ Si document publié :
 * écrit par : Henri Michel
 * Titre : "Déployer rapidement des modèles de ML avec FastAPI"
 * consulté le : 23 mars 2022
-
-### Article 8:
-
-* [https://www.ionos.fr/digitalguide/sites-internet/developpement-web/quest-ce-que-openapi/](https://www.ionos.fr/digitalguide/sites-internet/developpement-web/quest-ce-que-openapi/)
-* écrit par : ?
-* Titre : Qu’est-ce que OpenAPI ?
-* consulté le : 27 mars 2022
 
 
 # FRONTEND : VueJS
