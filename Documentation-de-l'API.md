@@ -16,15 +16,15 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 
 différents endpoint:
 
-* / : 
+* / 
 
 Page d'accueil du site
 
-* /inscriptions : 
+* /inscriptions 
 
 Page sur laquelle on arrive afin de se créer un compte parent
 
-* /connexion : 
+* /connexion 
 
 Page sur laquelle un utilisateur arrive pour se connecter à sa session
 
