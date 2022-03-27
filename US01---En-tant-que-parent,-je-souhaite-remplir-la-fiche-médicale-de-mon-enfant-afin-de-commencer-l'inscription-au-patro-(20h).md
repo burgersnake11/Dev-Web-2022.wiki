@@ -29,12 +29,10 @@ Pour ce qui est des animateurs, une fois connecté à leur compte, ils pourront 
 
 ## Validations génériques
 
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min 95 %
+* Le taux de couverture de test de la US est supérieur à 80%
+* Les autres membres du groupe ont validé l'US
 * Le client a pris connaissance du résultat final et l'a validée
-* Au moins un autre développeur a fait une "review de code"
-* Le code de la US est déployé sur la branche production
-* La documentation de la US est réalisée
+* Push de la US dans la branche production
 
 # Apparence / Layout
 
