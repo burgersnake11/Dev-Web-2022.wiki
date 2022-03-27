@@ -45,7 +45,7 @@ Dernière révision pour le coaching au matin (**9h30**) + discussion des points
 
 Notre semaine type ressemble à ceci.
 
-Nos contact se font via Discord sur un serveur que nous avons créé pour l'occasion. C'est sur discord que nous organisons nos réunions, que nous partageons les documents et formations que l'on trouve intéressantes, que nous prenons contact avec le client, ...
+Nos contact se font via Discord sur un serveur que nous avons créé pour l'occasion. C'est sur Discord que nous organisons nos réunions, que nous partageons les documents et formations que l'on trouve intéressantes, que nous prenons contact avec le client, ...
 
 Le lundi, nous nous donnons rendez-vous à 9h30 pour parler de ce que nous allons présenter à notre coach dans l'après-midi. Nous nous revoyons ensuite au soir afin de passer en revue les remarques qui nous ont été faites et définir le but/l'avancement que l'on aimerait atteindre d'ici à la semaine prochaine.
 
