@@ -26,13 +26,10 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 
 ## Validations génériques
 
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min 95 %
+* Le taux de couverture de test de la US est supérieur à 80%
+* Les autres membres du groupe ont validé l'US
 * Le client a pris connaissance du résultat final et l'a validée
-* Au moins un autre développeur a fait une "review de code"
-* Le code de la US est déployé sur la branche production
-* La documentation de la US est réalisée
-
+* Push de la US dans la branche production
 
 # Apparence / Layout
 
@@ -70,11 +67,18 @@ Schéma d'une fiche médicale :
 
 ## Utilisation de l'API
 
-[Liste des endpoints de l'API utilisés]
+* /fiches
+* /fiches/{enfant}
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
+* sqlalchemy
+* my-sql-connector
+* jinja2
+* fastapi
+* uvicorn
+* python-multipart
+* starlette
 
 ## Impact sur la DB
 
