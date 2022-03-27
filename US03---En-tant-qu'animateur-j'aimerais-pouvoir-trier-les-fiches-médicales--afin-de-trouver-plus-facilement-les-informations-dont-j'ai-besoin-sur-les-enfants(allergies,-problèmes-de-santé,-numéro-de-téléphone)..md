@@ -25,8 +25,6 @@ Scénario 1 :
 * Je peux aussi rechercher une fiche médicale en particulier via le nom et/ou le prénom de l'enfant.
 
 
-
-
 Scénario 2 :
 
 * Étant donné que je suis un visiteur 
@@ -34,7 +32,6 @@ Scénario 2 :
 * Lorsque me rend sur le site 
 
 * Alors j'ai accès à un menu me permettant de voyager entre les différentes pages du site qui ne contient pas une case me permettant d'avoir accès aux fiches médicales.
-
 
 
 Scénario 3:
@@ -53,12 +50,10 @@ Scénario 3:
 
 
 
-* La US est couverte par plusieurs tests unitaires, et tous les tests passent
-* Le taux de couverture de test de la US est de min 95 %
-* Le client a pris connaissance du résultat final et l'a validé
-* Au moins un autre développeur a fait une "review de code"
-* Le code de la US est déployé sur la branche production
-* La documentation de la US est réalisée
+* Le taux de couverture de test de la US est supérieur à 80%
+* Les autres membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validée
+* Push de la US dans la branche production
 
 
 # Apparence / Layout
@@ -77,10 +72,17 @@ Affichage animateur et administrateur de la page permettant l'affichage et le tr
 
 ## Prérequis
 
-Les User Stories 1 et 2 doivent être réalisées.
+Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de données doit être opérationnel. 
 ## Utilisation de l'API
 
 [Liste des endpoints de l'API utilisés]
+* /compte/{id}/fiche_médicale : cet endpoint permet l'accès à la page ou se trouve cette US
+
+* /compte/{id}/fiche_médicale/filter_by=(param1, param2) : cet endpoint sera utilisé lors de tri sur la base de données
+
+* /compte/{id}/fiche_médicale/filter_by=(param1) : cet endpoint sera utilisé lors d'une recherche d'une fiche d'un enfant dans la base de données
+
+
 
 ## Librairies
 
