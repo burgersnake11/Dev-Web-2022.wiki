@@ -151,9 +151,9 @@ Toute ces tables contiennent des informations relatives à l'enfant:
 
 Maladie et Allergie : 
 
-** la table maladie contient toute les maladies dont l'enfant pourrait être attend
+* la table maladie contient toute les maladies dont l'enfant pourrait être attend
 
-** la table allergie contient toute les maladies dont l'enfant pourrait être attend
+* la table allergie contient toute les maladies dont l'enfant pourrait être attend
 
 La table santé reprend tout des détails sur la vie de l'enfant (porte des couches la nuit? Porte un appareil dentaire?)
 
@@ -163,7 +163,7 @@ Dans cette table, nous retrouvons toutes les informations que les parents n'aura
 
 
 
-Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) maladie(s) et problème(s) de santé sont situés dans des tables à part et aussi reliés grâce à leur Id. Les responsables sont reliés à leur enfant grâce à l'Id de ce dernier. Les animateurs ont un groupe attribué grâce à l'Id du groupe. Ils sont eux-mêmes dans un groupe d'animateur.
+
 
 # Frontend 
 
