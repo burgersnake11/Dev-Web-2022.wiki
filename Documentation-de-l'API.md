@@ -12,3 +12,18 @@ Voir par exemple l'[API Github (ici, la partie concernant les issues)](https://d
 
 N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postman.  
 
+
+
+différents endpoint:
+
+* /compte/{id}
+
+* /inscriptions
+
+* /compte/formulaire
+
+* /connexion
+
+* /compte/{id}/fiche_médicale
+
+* /* /compte/{id}/fiche_médicale/filter_by=(param1, param2)
