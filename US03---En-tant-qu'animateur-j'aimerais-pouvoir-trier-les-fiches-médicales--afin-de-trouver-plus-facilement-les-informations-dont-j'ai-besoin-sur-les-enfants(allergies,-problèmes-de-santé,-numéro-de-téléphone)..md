@@ -86,17 +86,17 @@ Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de d
 
 ## Librairies
 
-[Librairies nécessaires pour l'implémentation de la US]
-
+Pas de librairie en plus que celles déjà installées auparavant.
 ## Impact sur la DB
 
 La DB est utilisée en lecture car les fiches médicales des enfants sont stockées dessus. Le choix de l'utilisation d'une base de données relationnelle a été largement appuyé par cette User Story. 
 
 # Découpage en tâches
 
-- Création de procédure MySql permettant de trier les critères nécessaires.
-- Création de boutons faisant le lien avec les procédures MySql pour pouvoir les utiliser.
+- Création de fonction permettant l'affichage de données selon des critères choisis.
+- Assigner les fonctions à des boutons HTML.
 - Réafficher les données des fiches médicales pour quelles soient en accord avec le tri.
+- Réaliser un frontend adapté.
 
 
 Le temps estimé pour la réalisation de cette User Story est de 8 heures.
