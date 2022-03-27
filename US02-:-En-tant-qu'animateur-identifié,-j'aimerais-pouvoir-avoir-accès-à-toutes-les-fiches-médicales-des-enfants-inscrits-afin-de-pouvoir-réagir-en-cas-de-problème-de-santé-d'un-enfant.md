@@ -4,6 +4,9 @@ US02 - En tant qu'animateur identifié, j'aimerais pouvoir avoir accès à toute
 
 L'animateur identifié par les administrateurs peut, grâce à un bouton nommé "Fiches médicales" redirigeant sur une autre page dans le menu affiché uniquement au staff du patro, prendre connaissance des fiches médicales. Sur cette page, le nom des enfants inscrits y figurent sous forme de liste de noms cliquable pour accéder aux fiches médicales de cet enfant. Cette fonctionnalité est très importantes car il est primordial de suivre les directives données par le médecin pour ne pas mettre la vie d'un enfant en danger. Grâce à cette fonctionnalité, les animateurs sauront suivre les régimes spécifiques des différents animés. 
 
+# Valeur pour le client
+
+Cette US est relativement importante pour notre client. Ce projet est avant tout un outil pour gérer l'inscription et les fiches médicales. Sur notre échelle de 1 - 4 (présentée en page d'accueil du wiki : [ici](https://github.com/burgersnake11/Dev-Web-2022/wiki#gestionnaire-de-t%C3%A2ches)), on considère cette US comme "essentiel" (la valeur 1 lui est attribuée). 
 
 # Critères d'acceptation
 
