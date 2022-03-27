@@ -23,7 +23,7 @@ Après pas mal de recherches et de workshop, **nous avons choisis FastAPI comme 
 
 Pourquoi Python?
 
-- Facile à lire]
+- Facile à lire
 - Puissant
 - hautement évolutif et polyvalant
 - langage interprété
@@ -114,7 +114,7 @@ FastAPI renverra les données de la db sous format JSON afin que l'on puisse les
 
 Pour l'envoie des données, FastAPI possède un système de validation des données, qui permet de s'assurer que la réponse renvoyé correspond bien au format demandé.
 
-Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationnal mapping) qui transformera notre objet pyhton contenant les données devant être envoyé à la base de données en ligne de code compréhensible par la base de données. Ainsi, nous pouvons injecter des données en créant juste un nouvel objet et notre ORM se charge du reste
+Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationnal mapping) qui transformera notre objet python contenant les données devant être envoyées à la base de données en ligne de code compréhensible par la base de données. Ainsi, nous pouvons injecter des données en créant juste un nouvel objet et notre ORM se charge du reste
 
 [Lien vers la liste des endpoints documentés](https://github.com/burgersnake11/Dev-Web-2022/wiki/Documentation-de-l'API)
 
@@ -122,10 +122,29 @@ Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationna
 
 ## 1. Justification du choix 
 
-* [Grande évolutivité](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
-* [Haute performance](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
-* [Rapide](https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system)
-* [Protection des données puissante](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
+Il existe plusieurs types de base de données (relationnelles, orientées objet, distribuées, ...), chacune ayant ses avantages comme ses inconvéniants.
+Nous avons opté pour une base de données relationnelle parce que cela convenait parfaitement à nos besoins, c'est-à-dire de pouvoir faire des liens entre différentes tables (enfant, santé, responsable) et nous permettait aussi de faire des tris plus facilement
+
+Dans les bases de données relationnelles, les plus connues sont  MySQL, PostgreSQL et SQLite
+
+MySQL | PostgreSQL | SQLite
+--- | --- | ---
+Gratuit | Gratuit | Gratuit
+Plus développé | Plus développé | Très compacte
+Sécurisé | Sécurisé | Moins sécurisé
+Très évolutif | Très évolutif | Moins évolutif
+Multi-User | Multi-User | /
+Réplication | Réplication | /
+
+Nous avons donc choisi MySQL car très performant tout comme PostgreSQL mais ce dernier est beaucoup trop complet et a été fait pour des projets d'une plus grand envergure tandis que MySQL convient tout à fait en terme de perfomances pour ce que nous voulons entreprendre
+
+* Multi-User : 
+
+Source : 
+* https://jaxenter.com/mysql-7-best-reasons-175591.html
+* http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.
+* https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system
+* https://dataconomy.com/2017/04/5-reasons-challenges-mysql/
 
 ## 2. Diagrammes
 
@@ -135,11 +154,11 @@ Explication de la base de données :
 
 La table principale est la table "enfant". Cette dernière est lié aux autres tables (responsable, physique, infos et santé). 
 
-Toute ces tables contiennent des informations relatives à l'enfant:
+Toutes ces tables contiennent des informations relatives à l'enfant:
 
-* La table responsable contient des informations sur les responsables de l'enfant (parents biologique où tuteur)
+* La table responsable contient des informations sur les responsables de l'enfant (parents biologique ou tuteur)
 
-* La table physique contient des informations sur l'aptitude physique de l'enfant ( sait il nager?, ...)
+* La table physique contient des informations sur l'aptitude physique de l'enfant (sait il nager?, ...)
 
 * La table santé contient des informations par rapport au mode de vie et à la santé de l'enfant, et dépend elle aussi de deux autres tables : 
 
