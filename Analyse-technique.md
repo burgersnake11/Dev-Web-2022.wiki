@@ -116,7 +116,7 @@ Pour l'envoie des données, FastAPI possède un système de validation des donn�
 
 Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationnal mapping) qui transformera notre objet pyhton contenant les données devant être envoyé à la base de données en ligne de code compréhensible par la base de données. Ainsi, nous pouvons injecter des données en créant juste un nouvel objet et notre ORM se charge du reste
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints documentés](https://github.com/burgersnake11/Dev-Web-2022/wiki/Documentation-de-l'API)
 
 # Base de données : MySQL
 
