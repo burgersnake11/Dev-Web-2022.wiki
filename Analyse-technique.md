@@ -135,10 +135,11 @@ Sécurisé | Sécurisé | Moins sécurisé
 Très évolutif | Très évolutif | Moins évolutif
 Multi-User | Multi-User | /
 Réplication | Réplication | /
+Convient pour beaucoup de lectures | Convient pour beaucoup de lectures et d'écritures | /
 
-Nous avons donc choisi MySQL car très performant tout comme PostgreSQL mais ce dernier est beaucoup trop complet et a été fait pour des projets d'une plus grand envergure tandis que MySQL convient tout à fait en terme de perfomances pour ce que nous voulons entreprendre
+Nous avons donc choisi MySQL car très performant tout comme PostgreSQL mais ce dernier est beaucoup trop complet et a été fait pour des projets d'une plus grand envergure tandis que MySQL convient tout à fait en terme de performances pour ce que nous voulons entreprendre
 
-* Multi-User : 
+* Multi-User : Plusieurs utilisateurs peuvent mettre à jour les données tout en travaillant ensemble simultanément.
 
 Source : 
 * https://jaxenter.com/mysql-7-best-reasons-175591.html
@@ -249,6 +250,3 @@ Elle est accessible après connexion depuis le menu type "drawer" présent sur l
 Les éléments qui composent la fiche seront chargés depuis la base de donnée.
 
 (Cette partie compose une US inachevée. Cette page sera mise à jour une fois le tout fonctionnel)
-
-
-
