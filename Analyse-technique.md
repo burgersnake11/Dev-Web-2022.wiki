@@ -71,23 +71,23 @@ source fastapi
 
 Explication d'organisation du code : 
 
-Nous retrouvons 2 dossiers et pas mal de fichier .py:  
+Nous retrouvons 2 dossiers et pas mal de fichiers .py:  
 
 - le dossier static:
 
-contient les fichiers finaux qui sont prêt à être envoyé au navigateur sans modification (image, css, ...)
+Contient les fichiers finaux qui sont prêts à être envoyés au navigateur sans modification (image, css, ...)
 
 - le dossier template:
 
-Contient les pages html nécessaire pour la redirection vers les pages html. Plus nécessaire pour la suite du développement. FastAPI renverra du JSON que VueJS interprètera ==> était utile pour tester et comprendre FastAPI
+Contient les pages html nécessaires pour la redirection vers les pages html. Plus nécessaire pour la suite du développement. FastAPI renverra du JSON que VueJS interprètera ==> était utile pour tester et comprendre FastAPI
 
 - le fichier main.py :  
 
-contient le code principale du code FastAPI, ainsi que le code nécessaire au fonctionnement du site.
+Contient le code principale du code FastAPI, ainsi que le code nécessaire au fonctionnement du site.
 
 - le fichier database.py :  
 
-contient la liaison avec la base de données, ainsi que les permissions sur cette dernière.
+Contient la liaison avec la base de données, ainsi que les permissions sur cette dernière.
 
 - le fichier model.py :  
 
@@ -95,7 +95,7 @@ Précise la structure interne des tables dans la base de données.
 
 - le fichier schema.py :  
 
-précise la variable ainsi que le type de retour des informations de la db. 
+Précise le variable ainsi que le type de retour des informations de la db. (Ce fichier avait été créer lors de la phase de compréhension du backend, il n'est plus utilisé dorénavant).
 
 ## 3. Diagramme de classes UML
 
