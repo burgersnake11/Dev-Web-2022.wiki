@@ -47,15 +47,21 @@ Notre semaine type ressemble à ceci.
 
 Nos contact se font via Discord sur un serveur que nous avons créé pour l'occasion. C'est sur Discord que nous organisons nos réunions, que nous partageons les documents et formations que l'on trouve intéressantes, que nous prenons contact avec le client, ...
 
-Le **lundi**, nous nous donnons rendez-vous à 9h30 pour parler de ce que nous allons présenter à notre coach dans l'après-midi. Nous nous revoyons ensuite au soir afin de passer en revue les remarques qui nous ont été faites et définir le but/l'avancement que l'on aimerait atteindre d'ici à la semaine prochaine.
+Le _lundi_, nous nous donnons rendez-vous à 9h30 pour parler de ce que nous allons présenter à notre coach dans l'après-midi. Nous nous revoyons ensuite au soir afin de passer en revue les remarques qui nous ont été faites et définir le but/l'avancement que l'on aimerait atteindre d'ici à la semaine prochaine.
 
-Le **mercredi**, nous faisons une réunion afin de se répartir les tâches. On discute des US dont chacun va s'occuper (on les fait passer de TO DO à IN PROGRESS dans le Github Project). On essaie de prévoir où on en sera dans no taches d'ici à vendredi.
+Le _mercredi_, nous faisons une réunion afin de se répartir les tâches. On discute des US dont chacun va s'occuper (on les fait passer de TO DO à IN PROGRESS dans le Github Project). On essaie de prévoir où on en sera dans nos taches d'ici à vendredi.
 
-Le **vendredi**, on se revoit pour parler de l'avancement de chacun. On discute généralement des soucis qu'on a et on y cherche une solution à plusieurs. Pour ce faire, la personne qui a des soucis nous stream sont écran nous cherchons ensemble des documents, vidéos et autres aides pour le faire avancer.
+Le _vendredi_, on se revoit pour parler de l'avancement de chacun. On discute généralement des soucis qu'on a et on y cherche une solution à plusieurs. Pour ce faire, la personne qui a des soucis nous stream sont écran nous cherchons ensemble des documents, vidéos et autres aides pour le faire avancer.
 
-Le **dimanche**, nous nous voyons dès midi pour s'assurer que tout ce qui était attendu pour le prochain coaching est en ordre. Si ce n'est pas le cas, nous travaillons les derniers points ensemble tout au long de l'après-midi. Une fois le travail achevé, nous passons en revu les éléments nécessaire au coaching de la semaine qui vient : 
+Le _dimanche_, nous nous voyons dès midi pour s'assurer que tout ce qui était attendu pour le prochain coaching est en ordre. Si ce n'est pas le cas, nous travaillons les derniers points ensemble tout au long de l'après-midi. Une fois le travail achevé, nous passons en revu les éléments nécessaire au coaching de la semaine qui vient : 
 
-* 
+* on s'assure que chacun dans le groupe a rempli le fichier excel de suivi des tâches
+
+* on désigne un responsable qui remplira le formulaire de bilan du coaching qui sera ensuite transmis à notre coach
+
+* nous faisons une auto-évaluation pour s'assurer que l'on réponde bien au critères de validation du prochain coaching
+
+* on prépare la démo relative au coaching
 
 Le groupe se met d'accord sur les rendez-vous, en fonction des disponibilités de chacun. Il planifie les réunions dans le salon discord.
 Une fois l'heure du rendez-vous venu, tous les membres du groupes se réunissent dans le salon vocal afin de travailler ensemble.
