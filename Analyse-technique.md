@@ -137,6 +137,31 @@ Source :
 
 ![db](https://user-images.githubusercontent.com/64102236/160295356-7ec5869b-74b5-4a66-bd18-90d6dd2b8454.png)
 
+Explication de la base de données : 
+
+La table principale est la table "enfant". Cette dernière est lié aux autres tables (responsable, physique, infos et santé). 
+
+Toute ces tables contiennent des informations relatives à l'enfant:
+
+* La table responsable contient des informations sur les responsables de l'enfant (parents biologique où tuteur)
+
+* La table physique contient des informations sur l'aptitude physique de l'enfant ( sait il nager?, ...)
+
+* La table santé contient des informations par rapport au mode de vie et à la santé de l'enfant, et dépend elle aussi de deux autres tables : 
+
+Maladie et Allergie : 
+
+** la table maladie contient toute les maladies dont l'enfant pourrait être attend
+
+** la table allergie contient toute les maladies dont l'enfant pourrait être attend
+
+La table santé reprend tout des détails sur la vie de l'enfant (porte des couches la nuit? Porte un appareil dentaire?)
+
+Une dernière table est disponible : la table Info.
+
+Dans cette table, nous retrouvons toutes les informations que les parents n'auraient pas su nous faire entendre : maladie/allergie peut répandue, accident, peurs éventuelles...
+
+
 
 Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) maladie(s) et problème(s) de santé sont situés dans des tables à part et aussi reliés grâce à leur Id. Les responsables sont reliés à leur enfant grâce à l'Id de ce dernier. Les animateurs ont un groupe attribué grâce à l'Id du groupe. Ils sont eux-mêmes dans un groupe d'animateur.
 
