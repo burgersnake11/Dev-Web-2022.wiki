@@ -136,17 +136,11 @@ Très évolutif | Très évolutif | Moins évolutif
 Multi-User | Multi-User | /
 Réplication | Réplication | /
 Convient pour beaucoup de lectures | Convient pour beaucoup de lectures et d'écritures | /
-Source [1]| Source[1] | Source[1]
+Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-) | Source[1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-) | Source[1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-)
 
 Nous avons donc choisi MySQL car très performant tout comme PostgreSQL mais ce dernier est beaucoup trop complet et a été fait pour des projets d'une plus grand envergure tandis que MySQL convient tout à fait en terme de performances pour ce que nous voulons entreprendre
 
 * Multi-User : Plusieurs utilisateurs peuvent mettre à jour les données tout en travaillant ensemble simultanément.
-
-Source : 
-* https://jaxenter.com/mysql-7-best-reasons-175591.html
-* http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.
-* https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system
-* https://dataconomy.com/2017/04/5-reasons-challenges-mysql/
 
 ## 2. Diagrammes
 
