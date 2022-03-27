@@ -33,8 +33,10 @@ Cette US donne un outil au trésorier pour contrôler les demandes d'affiliation
 
 Une série de validation génériques ont été choisies par notre groupe afin de valider nos US :
 
-* Le client a pris connaissance du résultat final et l'a validé
-* Le code de la US est déployé sur la branche production
+* Le taux de couverture de test de la US est supérieur à 80%
+* Les autres membres du groupe ont validé l'US
+* Le client a pris connaissance du résultat final et l'a validée
+* Push de la US dans la branche production
 
 # Apparence / Layout
 
