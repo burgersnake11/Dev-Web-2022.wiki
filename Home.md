@@ -41,12 +41,15 @@ Afin d'apréhender au mieux ce projet, nous avons décidé de mettre en place un
 
 Lundi| Mardi| Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
 --- | --- | --- | --- | --- | --- | ---
-Dernière révision pour le coaching au matin (**9h30**) + discussion des points à retravailler (**20h00**)| // | Organisation du travail de la semaine en appel (**13h00**)| // | Mise au point (**17h00**) | // | Mise en commun + préparation du coaching (**12h00**)
+Dernière révision pour le coaching au matin (**9h30**) + discussion des points à retravailler (**20h00**)| // | Organisation du travail de la semaine en appel (**13h00**)| // | Mise au point (**17h00**) + réunion avec le client si nécessaire| // | Mise en commun + préparation du coaching (**12h00**)
 
 Notre semaine type ressemble à ceci.
 
 Nos contact se font via Discord sur un serveur que nous avons créé pour l'occasion. C'est sur discord que nous organisons nos réunions, que nous partageons les documents et formations que l'on trouve intéressantes, que nous prenons contact avec le client, ...
 
+Le lundi, nous nous donnons rendez-vous à 9h30 pour parler de ce que nous allons présenter à notre coach dans l'après-midi. Nous nous revoyons ensuite au soir afin de passer en revue les remarques qui nous ont été faites et définir le but/l'avancement que l'on aimerait atteindre d'ici à la semaine prochaine.
+
+Le mercredi, nous 
 Le groupe se met d'accord sur les rendez-vous, en fonction des disponibilités de chacun. Il planifie les réunions dans le salon discord.
 Une fois l'heure du rendez-vous venu, tous les membres du groupes se réunissent dans le salon vocal afin de travailler ensemble.
 
