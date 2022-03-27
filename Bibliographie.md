@@ -25,6 +25,12 @@ Si document publié :
 
 # BACKEND : MySQL
 
+### Article 0 :
+* [https://www.oracle.com/fr/mysql/](https://www.oracle.com/fr/mysql/)
+* écrit par : ?
+* Titre : "MySQL Database Service"
+* consulté le : 5 Mars 2021
+
 ### Article 1 :
 * [https://logz.io/blog/relational-database-comparison/](https://logz.io/blog/relational-database-comparison/)
 * écrit par : Asaf Ygal
