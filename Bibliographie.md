@@ -84,6 +84,13 @@ Si document publié :
 * Titre : "Déployer rapidement des modèles de ML avec FastAPI"
 * consulté le : 23 mars 2022
 
+### Article 8:
+
+* [https://www.ionos.fr/digitalguide/sites-internet/developpement-web/quest-ce-que-openapi/](https://www.ionos.fr/digitalguide/sites-internet/developpement-web/quest-ce-que-openapi/)
+* écrit par : ?
+* Titre : Qu’est-ce que OpenAPI ?
+* consulté le : 27 mars 2022
+
 
 # FRONTEND : VueJS
 
