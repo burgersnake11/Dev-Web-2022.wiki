@@ -40,7 +40,7 @@ Pour ce qui est des animateurs, une fois connecté à leur compte, ils pourront 
 Le fiche médicale sera un formulaire disponible par toutes personnes ayant créé un compte afin d'inscrire son enfant. Elle lui sera proposée dans sa partie gestion de compte où il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaîtra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfants s'il le souhaite. Le parent verra donc tous ses enfants inscrits au mouvement de jeunesse depuis son interface parent
 
 
-Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom de domaine/username/inscription"
+Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom de domaine/compte/{id}/formulaire"
 
 ## Maquettes
 
