@@ -12,7 +12,11 @@ Voir par exemple l'[API Github (ici, la partie concernant les issues)](https://d
 
 N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postman.  
 
+Choix de la technologie : 
 
+Nous utilisons l'API fournit par FastAPI : OpenAPI. Cette dernière est par défaut avec FastAPI.
+
+Elle possède de nombreux avantages, mais le plus grand de tous est sa documentation. Elle assure également une meilleure coordination de développement entre le backend et le frontend
 
 différents endpoint:
 
