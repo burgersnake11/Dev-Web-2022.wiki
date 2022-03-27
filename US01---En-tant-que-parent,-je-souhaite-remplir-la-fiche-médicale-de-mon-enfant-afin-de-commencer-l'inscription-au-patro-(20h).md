@@ -62,9 +62,16 @@ Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom d
 ## Utilisation de l'API
 
 
-* [starlette](https://www.starlette.io/requests/)
+L'API utilisée sera l'API fournit directement avec FastAPI (OpenAPI)
 
-* fastapi
+Le endpoint concerné de l'API sera le suivant : 
+
+
+/compte/{id}/formulaire : 
+
+/compte pour se trouver dans la fenêtre des comptes, /{id} pour avoir la fiche propre au compte connecté et /formulaire afin d'avoir le formulaire vierge à complété.
+
+
 
 ## Librairies
 
