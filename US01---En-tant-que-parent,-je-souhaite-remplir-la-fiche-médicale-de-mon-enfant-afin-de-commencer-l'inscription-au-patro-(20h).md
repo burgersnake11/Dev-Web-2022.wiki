@@ -15,7 +15,7 @@ Pour ce qui est des animateurs, une fois connecté à leur compte, ils pourront 
 
 - La fiche médicale est disponible sur le site, une fois un compte "parent" créé.
 - La fiche médicale est envoyée sur la base de données et chaque champ est bien enregistré dedans.
-- La fiche médicale est bien accessible par les animateurs
+- La fiche médicale complétée est bien accessible par les animateurs
 
 
 ## Validations fonctionnelles spécifiques à la US
