@@ -95,7 +95,7 @@ Précise la structure interne des tables dans la base de données.
 
 - le fichier schema.py :  
 
-précise le variable ainsi que le type de retour des informations de la db. 
+précise la variable ainsi que le type de retour des informations de la db. 
 
 ## 3. Diagramme de classes UML
 
