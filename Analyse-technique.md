@@ -135,7 +135,8 @@ Source :
 
 ## 2. Diagrammes
 
-![image](https://user-images.githubusercontent.com/75644069/158077743-ffdc0555-0839-44e3-ba6a-41abd2d834c2.png)
+![db](https://user-images.githubusercontent.com/64102236/160295356-7ec5869b-74b5-4a66-bd18-90d6dd2b8454.png)
+
 
 Les enfants sont attribués à un groupe grâce à l'id des groupes, leur(s) maladie(s) et problème(s) de santé sont situés dans des tables à part et aussi reliés grâce à leur Id. Les responsables sont reliés à leur enfant grâce à l'Id de ce dernier. Les animateurs ont un groupe attribué grâce à l'Id du groupe. Ils sont eux-mêmes dans un groupe d'animateur.
 
