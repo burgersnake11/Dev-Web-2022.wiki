@@ -46,11 +46,9 @@ Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom d
 
 ## Maquettes
 
-[Lien vers la code html du formulaire](https://github.com/burgersnake11/Dev-Web-2022/blob/MVP/formulaire.html)
-![276052114_1661094807561554_7193234259254014367_n](https://user-images.githubusercontent.com/64102236/159737203-55457e2a-8e7d-4531-bbec-1670177e018c.png)
-![276118031_4828765147176562_3707679569131355819_n](https://user-images.githubusercontent.com/64102236/159737208-816da67c-4a0c-4874-a29a-a3dbfac15128.png)
-![276293281_495683818898008_961662756609738229_n](https://user-images.githubusercontent.com/64102236/159737212-e289c85a-6f73-47d0-b9c8-a6291ee8ddb3.png)
-![276325770_957942298419722_2903191294765245856_n](https://user-images.githubusercontent.com/64102236/159737216-cf0e0d81-f9ad-4433-8ab1-55f08f50a271.png)
+
+![form1](https://user-images.githubusercontent.com/64102236/160296909-f8e124a6-44a3-4cb1-bb63-3548f33a32c6.png)
+![form2](https://user-images.githubusercontent.com/64102236/160296911-1d499467-e24d-4fe3-8a84-0efa65638b94.png)
 
 # Dépendances techniques
 
@@ -77,7 +75,19 @@ Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom d
 
 ## Impact sur la DB
 
-L'utilisation sur la DB sera en écriture, sur toutes les tables couvertes par le formulaire:
+Les tables affectées de la DB sont les suivantes : 
+
+Toute celle en lien avec la table enfant : 
+
+- responsable 
+- infos 
+- santé
+- maladie
+- allergie
+- physique
+- enfant elle même
+
+Dans ces dernières, nous allons ajouter toute les informations nécessaires du nouvel inscris.
 
 
 
