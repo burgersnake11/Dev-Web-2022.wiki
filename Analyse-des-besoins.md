@@ -43,6 +43,12 @@ Date sujet et feedback
 
 1. Présentation des principes de conception UI/UX 
 
+Nous savions dès lors que nous avions discuté avec le client que nous aurions champ libre concernant le design du site web. Il n'y avait aucune attente particulière de notre client si ce n'est : une interface utilisateur agréable et simple à utiliser.
+
+Nous nous sommes ensuite renseigner sur la manière dont on pouvait s'y prendre pour rendre l'expérience de l'utilisateur accessible, faire quelque chose dont tout le monde à l'habitude pour une prise en main rapide des fonctionnalités du futur site.
+
+Nous avons décider d'utiliser des éléments récurrents dans les sites internets que l'on croise aujourd'hui. Des éléments avec lesquels nos utilisateurs ne se sentiront pas dépaysé
+
 L'utilisateur se rendant sur le site, se trouvera devant un menu avec différents onglets. Ceux-ci lui permettront d'accéder aux différents éléments du site internet. En haut à gauche, ce situe un bouton permettant à l'utilisateur de se connecter. En fonction du compte créer, l'utilisateur aura accès à différentes fonctionnalités en plus, le parent aura la possibilité via son profil de compléter et d'envoyer la fiche médicale de son enfant, l'animateur, lui, pourra consulter toutes les fiches médicales des enfants via un nouvel onglet, l'administrateur et le trésorier auront eux un nouvel onglet d'administration leur permettant de gérer les comptes.
 
 2. Design 
