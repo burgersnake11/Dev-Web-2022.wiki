@@ -53,14 +53,18 @@ Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci s
 
 Cette US nécessite l'enregistrement des enfants en base de donnée afin de déterminer qui est en ordre et qui ne l'est pas. Elle nécessite donc un accès à la base de donnée.
 
+Il faut également que le formulaire d'inscription soit complet et d'ores et déjà mis en place sur le site dans la page d'inscription (la page d'inscription doit donc aussi être réalisée afin valider cette US).
+
 ## Utilisation de l'API
 
 Cette liste n'est pas encore disponible. Nous savons d'ores et déjà qu'il nous faudra 2 endpoints : un pour aller chercher le nom des enfants dont le statut est "non validé", un autre pour changer le statut des enfants (cochés) après avoir cliqué sur le bouton de validation.
 
 ## Librairies
 
-ajouter les librairies python nécessaire pour la communication avec la db !!!
-[Librairies nécessaires pour l'implémentation de la US]
+* fastapi : pour mettre en place l'api (et donc les endpoints nécessaires pour cette US)
+* uvicorn : afin de 
+* sqlalchemy : qui est notre ORM, nous l'utilisons pour travailler avec MySQL
+* database : que nous utilisons pour créer le model que l'on va recevoir de la base de donnée avant de l'ajouter dans notre HTML
 
 ## Impact sur la DB
 
