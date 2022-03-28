@@ -8,7 +8,7 @@ A côté de chaque nom, se trouvera une case qu'il pourra cocher une fois qu'il 
 
 # Valeur pour le client
 
-Cette US est relativement importante pour notre client. Ce projet est avant tout un outil pour gérer l'inscription et les fiches médicales. Sur notre échelle de 1 - 4 (présentée en page d'accueil du wiki : [ici](https://github.com/burgersnake11/Dev-Web-2022/wiki#gestionnaire-de-t%C3%A2ches)), on considère cette US comme "essentiel" (la valeur 1 lui est attribuée). 
+Cette US est relativement importante pour notre client. Ce projet est avant tout un outil pour gérer l'inscription et les fiches médicales. Sur notre échelle de 1 - 4 (présentée en page d'accueil du wiki : [ici](https://github.com/burgersnake11/Dev-Web-2022/wiki#gestionnaire-de-t%C3%A2ches)), on considère cette US comme "**essentiel**" (la valeur 1 lui est attribuée). 
 
 Cette US donne un outil au trésorier pour contrôler les demandes d'affiliation au patro, cela rejoint directement le but même du projet et doit être une des première fonctionnalité implémentée.
 
