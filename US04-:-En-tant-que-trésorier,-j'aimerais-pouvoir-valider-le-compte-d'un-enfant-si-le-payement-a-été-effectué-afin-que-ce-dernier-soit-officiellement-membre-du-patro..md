@@ -40,11 +40,19 @@ Une série de validation génériques ont été choisies par notre groupe afin d
 
 # Apparence / Layout
 
-## Emplacement
-Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci sera présent une suite d'onglet (Accueil, staff, En Attente, ...). Il n'aura qu'a cliquer sur l'onglet une fois sur son workboard (donc après connexion) pour accéder à cette page.
+## Emplacement + Maquettes
 
-## Maquettes
-![mockup_us](https://user-images.githubusercontent.com/64152057/158151550-5f20cc62-a88b-4a30-880a-58d88b0af9b9.png)
+Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci sera présent une suite d'onglet (Accueil, staff, En Attente, ...). Il n'aura qu'a cliquer sur l'onglet "En Attente" une fois sur son workboard (donc après connexion) pour accéder à cette page.
+
+![mockup_us1](https://user-images.githubusercontent.com/64152057/160344340-e212b002-2bf3-4cf4-8ce3-cf5112a9b39c.png)
+
+Une fois arrivé sur la page "En Attente", le trésorier pourra cocher les noms des enfants dont il a vérifié le virement (en faisant un clique gauche sur la checkbox présente sur la carte avec le nom et prénom de l'enfant. Il lui restera à appuyer sur le bouton "Valider" en bas à droite une fois qu'il est sûr d'avoir coché les bon noms pour qu'ils disparaissent de la liste.
+
+![mockup_us2](https://user-images.githubusercontent.com/64152057/160344760-60c26530-5608-43dd-a32e-a782b8438ec8.png)
+
+Un pop-up apparaitra en milieu de page lui indiquant qu'à sa demande, les enfants ont bien été définitivement enregistrés en base de donnée (ils sont donc officiellement membre du patro.
+
+
 
 
 # Dépendances techniques
