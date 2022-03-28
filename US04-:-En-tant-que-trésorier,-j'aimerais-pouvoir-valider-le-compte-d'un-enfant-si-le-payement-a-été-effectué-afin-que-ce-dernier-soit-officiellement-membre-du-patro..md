@@ -42,7 +42,7 @@ Une série de validation génériques ont été choisies par notre groupe afin d
 
 ## Emplacement + Maquettes
 
-Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci sera présent une suite d'onglet (Accueil, staff, En Attente, ...). Il n'aura qu'a cliquer sur l'onglet "En Attente" une fois sur son workboard (donc après connexion) pour accéder à cette page.
+Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci sera présent une suite d'onglet (Accueil, staff, En Attente, ...). Il n'aura qu'à cliquer sur l'onglet "En Attente" une fois sur son workboard (donc après connexion) pour accéder à cette page.
 
 ![mockup_us1](https://user-images.githubusercontent.com/64152057/160344340-e212b002-2bf3-4cf4-8ce3-cf5112a9b39c.png)
 
