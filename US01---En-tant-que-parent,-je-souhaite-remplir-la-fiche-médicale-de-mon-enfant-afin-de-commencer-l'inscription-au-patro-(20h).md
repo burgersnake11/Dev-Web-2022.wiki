@@ -38,6 +38,7 @@ Pour ce qui est des animateurs, une fois connecté à leur compte, ils pourront 
 
 ## Emplacement
 Le fiche médicale sera un formulaire disponible par toutes personnes ayant créé un compte afin d'inscrire son enfant. Elle lui sera proposée dans sa partie gestion de compte où il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaîtra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfants s'il le souhaite. Le parent verra donc tous ses enfants inscrits au mouvement de jeunesse depuis son interface parent
+![277314273_965246731049330_1686749597400654947_n](https://user-images.githubusercontent.com/64102236/160368060-b45b2459-e043-420c-8613-bc29c905d5ab.png)
 
 
 ![277405882_368092281861458_8322676162950164291_n](https://user-images.githubusercontent.com/64102236/160355504-cd2619d7-9299-4658-9187-3f62510f22b8.png)
