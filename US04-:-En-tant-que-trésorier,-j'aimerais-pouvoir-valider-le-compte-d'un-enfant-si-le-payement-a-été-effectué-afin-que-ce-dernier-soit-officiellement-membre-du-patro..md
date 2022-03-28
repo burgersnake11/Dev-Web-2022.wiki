@@ -52,12 +52,13 @@ Une fois arrivé sur la page "En Attente", le trésorier pourra cocher les noms 
 
 Un pop-up apparaitra en milieu de page lui indiquant qu'à sa demande, les enfants ont bien été définitivement enregistrés en base de donnée (ils sont donc officiellement membre du patro.
 
-
+![mockup_us3](https://user-images.githubusercontent.com/64152057/160346754-aa1237ee-a913-4493-aa05-d820f7798b99.png)
 
 
 # Dépendances techniques
 
 ## Prérequis
+
 
 Cette US nécessite l'enregistrement des enfants en base de donnée afin de déterminer qui est en ordre et qui ne l'est pas. Elle nécessite donc un accès à la base de donnée.
 
