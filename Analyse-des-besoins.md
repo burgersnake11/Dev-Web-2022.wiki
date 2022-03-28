@@ -47,7 +47,7 @@ Nous savions dès lors que nous avions discuté avec le client que nous aurions 
 
 Nous nous sommes ensuite renseigner sur la manière dont on pouvait s'y prendre pour rendre l'expérience de l'utilisateur accessible, faire quelque chose dont tout le monde à l'habitude pour une prise en main rapide des fonctionnalités du futur site.
 
-Nous avons décider d'utiliser des éléments récurrents dans les sites internets que l'on croise aujourd'hui. Des éléments avec lesquels nos utilisateurs ne se sentiront pas dépaysé
+Afin de faire le design de cette maquette, nous nous sommes mis à la place de l'utilisateur afin de savoir comment nous allions agencer les éléments de cette page d'accueil (et des autres pages). Nous sommes habitués à avoir un "bouton" de connexion disponible en haut à droite sur la plupart des sites webs que nous utilisons. Nous pensons aussi qu'une barre de navigation (type app-bar) est le moyen de navigation le plus courant lorsqu'il s'agit de naviguer entre les différentes pages du site. Qui plus est, cette barre à tout moment disponible en haut de la page (et couvre toute la largeur).
 
 L'utilisateur se rendant sur le site, se trouvera devant un menu avec différents onglets. Ceux-ci lui permettront d'accéder aux différents éléments du site internet. En haut à gauche, ce situe un bouton permettant à l'utilisateur de se connecter. En fonction du compte créer, l'utilisateur aura accès à différentes fonctionnalités en plus, le parent aura la possibilité via son profil de compléter et d'envoyer la fiche médicale de son enfant, l'animateur, lui, pourra consulter toutes les fiches médicales des enfants via un nouvel onglet, l'administrateur et le trésorier auront eux un nouvel onglet d'administration leur permettant de gérer les comptes.
 
