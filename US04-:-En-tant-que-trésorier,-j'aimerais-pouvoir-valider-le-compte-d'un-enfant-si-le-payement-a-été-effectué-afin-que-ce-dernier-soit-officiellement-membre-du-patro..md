@@ -46,7 +46,7 @@ Cette page sera disponible sur le workboard du trésorier. En haut de celui-ci s
 
 ![mockup_us1](https://user-images.githubusercontent.com/64152057/160344340-e212b002-2bf3-4cf4-8ce3-cf5112a9b39c.png)
 
-Une fois arrivé sur la page "En Attente", le trésorier pourra cocher les noms des enfants dont il a vérifié le virement (en faisant un clique gauche sur la checkbox présente sur la carte avec le nom et prénom de l'enfant. Il lui restera à appuyer sur le bouton "Valider" en bas à droite une fois qu'il est sûr d'avoir coché les bon noms pour qu'ils disparaissent de la liste.
+Une fois arrivé sur la page "En Attente", le trésorier pourra cocher les noms des enfants dont il a vérifié le virement (en faisant un clique gauche sur la checkbox présente sur la carte avec le nom et prénom de l'enfant). Il lui restera à appuyer sur le bouton "Valider" en bas à droite une fois qu'il est sûr d'avoir coché les bon noms pour qu'ils disparaissent de la liste.
 
 ![mockup_us2](https://user-images.githubusercontent.com/64152057/160344760-60c26530-5608-43dd-a32e-a782b8438ec8.png)
 
