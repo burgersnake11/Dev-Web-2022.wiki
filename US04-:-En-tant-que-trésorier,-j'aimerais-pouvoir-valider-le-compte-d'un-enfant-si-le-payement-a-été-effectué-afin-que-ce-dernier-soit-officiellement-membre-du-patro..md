@@ -62,7 +62,6 @@ Cette liste n'est pas encore disponible. Nous savons d'ores et déjà qu'il nous
 ## Librairies
 
 * fastapi : pour mettre en place l'api (et donc les endpoints nécessaires pour cette US)
-* uvicorn : afin de 
 * sqlalchemy : qui est notre ORM, nous l'utilisons pour travailler avec MySQL
 * database : que nous utilisons pour créer le model que l'on va recevoir de la base de donnée avant de l'ajouter dans notre HTML
 
