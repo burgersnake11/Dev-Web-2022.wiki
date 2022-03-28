@@ -57,13 +57,6 @@ Nous savons que nous voulons garder quelques principes en tête lorsqu'il s'agit
 * Afficher une erreur et le type d'erreur afin de tenir au courant notre utilisateur (exemple : "Problème de connexion !" après une erreur de connexion)
 
 
-Et surtout nous voulons garder en tête ces 4 principes : 
-
-* Contrast
-* Repetition
-* Alignment
-* Proximity
-
 L'utilisateur se rendant sur le site, se trouvera devant un menu avec différents onglets. Ceux-ci lui permettront d'accéder aux différents éléments du site internet. En haut à gauche, ce situe un bouton permettant à l'utilisateur de se connecter. En fonction du compte créer, l'utilisateur aura accès à différentes fonctionnalités en plus, le parent aura la possibilité via son profil de compléter et d'envoyer la fiche médicale de son enfant, l'animateur, lui, pourra consulter toutes les fiches médicales des enfants via un nouvel onglet, l'administrateur et le trésorier auront eux un nouvel onglet d'administration leur permettant de gérer les comptes.
 
 2. Design 
