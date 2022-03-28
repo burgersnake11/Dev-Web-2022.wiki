@@ -44,6 +44,10 @@ Page sur laquelle l'utilisateur peut inscrire un nouvel enfant
 
 Page uniquement autorisée aux animateurs (sur base de leur adresse email). Sur cette dernière, ils peuvent consulter les fiches médicales des enfants inscris
 
-* /compte/{id}/fiche_médicale/filter=param1andfilter=param2
+* /compte/{id}/fiche_médicale/filter=param1&filter=param2
 
 Page uniquement autorisée aux animateurs (sur base de leur adresse email). Sur cette dernière, ils peuvent consulter les fiches médicales des enfants inscris, ainsi que filtrés les résultats par rapport à des critères.
+
+* /blog
+
+Page permettant l'accès à un blog 
