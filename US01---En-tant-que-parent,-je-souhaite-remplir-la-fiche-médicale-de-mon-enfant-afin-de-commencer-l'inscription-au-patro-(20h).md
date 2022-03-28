@@ -10,6 +10,9 @@ Cette fonctionnalité est essentiel afin d'inscrire son enfant au mouvement de j
 
 Pour ce qui est des animateurs, une fois connecté à leur compte, ils pourront voir l'ensemble des fiches médicales des enfants du patro, afin de pouvoir en tous temps consulter les fiches médicales des enfants à charge.
 
+# Valeur pour le client
+
+Cette US est relativement importante pour notre client. Ce projet est avant tout un outil pour gérer l'inscription et les fiches médicales. Sur notre échelle de 1 - 4 (présentée en page d'accueil du wiki : [ici](https://github.com/burgersnake11/Dev-Web-2022/wiki#gestionnaire-de-t%C3%A2ches)), on considère cette US comme "essentiel" (la valeur 1 lui est attribuée). 
 
 # Critères d'acceptation
 
