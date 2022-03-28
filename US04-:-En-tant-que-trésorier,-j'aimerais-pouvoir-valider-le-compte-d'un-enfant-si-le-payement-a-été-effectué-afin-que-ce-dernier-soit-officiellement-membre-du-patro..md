@@ -62,7 +62,7 @@ Un pop-up apparaitra en milieu de page lui indiquant qu'à sa demande, les enfan
 
 Cette US nécessite l'enregistrement des enfants en base de donnée afin de déterminer qui est en ordre et qui ne l'est pas. Elle nécessite donc un accès à la base de donnée.
 
-Il faut également que le formulaire d'inscription soit complet et d'ores et déjà mis en place sur le site dans la page d'inscription (la page d'inscription doit donc aussi être réalisée afin valider cette US).
+Il faut également que le formulaire d'inscription soit complet et d'ores et déjà mis en place sur le site dans la page d'inscription (la page d'inscription doit donc aussi être réalisée afin de valider cette US).
 
 ## Utilisation de l'API
 
