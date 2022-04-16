@@ -73,7 +73,7 @@ L'animateur et l'administrateur, une fois connecté, ont accès à une page en p
 
 Page d'accueil des animateurs connectés : un bouton vers les fiches médicales est ajouté.
 ![image](https://user-images.githubusercontent.com/75644069/160298784-7127b840-fb37-4b4a-a9bc-81745efafea7.png)Affichage animateur et administrateur de la page permettant l'affichage et le tri des fiches médicales.
-![image](https://user-images.githubusercontent.com/75644069/159893873-92a5c3ee-820c-4845-ae65-131cd65461bb.png)
+![image](https://user-images.githubusercontent.com/75644069/163678765-f45b9790-c3d6-4879-90be-c80322f3c33b.png)
 # Dépendances techniques
 
 ## Prérequis
