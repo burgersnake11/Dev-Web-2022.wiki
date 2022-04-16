@@ -1,6 +1,12 @@
 # Description, intérêt et objectif
 
-Cette fonctionnalité permet aux animateurs de trier les informations des fiches médicales des enfants via une pages annexes. La page sera accessible grâce à un menu qui permettra de se diriger dans le site. Une fois sur la page l’animateur pourra trier les informations des animés en fonction de critères disponibles comme le groupe dans lequel l'enfant se trouve, par allergie, etc. Il y aura aussi la possibilité de rechercher une fiche médicale en particulier via une barre de recherche dans laquelle l'utilisateur pourra rentrer des informations sur l'enfant qu'il recherche telle que son nom ou son prénom. Les informations sont affichées sous forme de liste.
+Cette fonctionnalité permet aux animateurs de trier les informations des fiches médicales des enfants via une pages annexes. La page sera accessible grâce à un menu qui permettra de se diriger dans le site. Une fois sur la page l’animateur pourra trier les informations des animés en fonction de critères disponibles comme le groupe dans lequel l'enfant se trouve, par allergie, etc. Il y aura aussi la possibilité de rechercher une fiche médicale en particulier via une barre de recherche dans laquelle l'utilisateur pourra rentrer des informations sur l'enfant qu'il recherche telle que son nom ou son prénom. Les informations sont affichées sous forme de liste. Les filtres vont être utilisés lors de la préparation des camps et pendant les camps, lorsque de la cuisine doit être faite et lors de la préparation à des excursions. 
+
+Les filtres seront sous formes de listes déroulantes et par catégories: 
+* Nourriture : toutes les allergies et autres contraintes lié à la nourriture.
+* Problèmes relatifs aux camps : besoins spéciaux nuit, appareil dentaire et auditif
+* Limites physique (sait nager, vertige?)
+* Maladie avec traitement ?(diabète, allergie insecte )
 
 Les clients trouvent que cette User Story est importante, en effet nous lui avons demandé si ça leur serait utile de pouvoir trier la liste de fiches médicales et ils nous ont répondu que ce serait vraiment intéressants étant donné qu'ils mettent actuellement parfois beaucoup de temps lorsqu'ils ont besoin d'une information d'une fiche médicale d'un animé.
 
