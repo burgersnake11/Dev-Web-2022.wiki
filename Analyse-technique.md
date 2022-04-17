@@ -48,6 +48,9 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
  / | / | Possède un système de validation des données
  source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-1), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4), source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5)
 
+
+NodeJs permet l’exécution de javascript coté serveur. C’est un environnement de bas niveau. C’est un langage relativement facile à apprendre et qui a l’avantage d’être en Javascript tout comme notre Frontend qui est du vueJs.  NodeJs est un langage rapide adapté à toutes les bases de données. Nous avions d’abord essayé l’utilisation de fastapi pour notre framework backend, cependant l’utilisation de ce dernier s’est révélée trop compliquée. En effet, nous n’avons pas réussi à faire le lien entre le backend et le frontend malgré de nombreuses heures de travail. 
+
 NodeJS | Django| Flask| FastAPI 
 --- | --- | --- | --- 
 Flexible et extrêmement modulable | idéal pour des gros sites | Permet de réaliser de petits sites sans trop de code | "évolution" de Flask
