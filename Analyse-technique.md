@@ -48,6 +48,18 @@ ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de r
 / | / | Possède un système de validation des données
 source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-1), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4), source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5)
 
+NodeJS | Django| Flask| FastAPI 
+--- | --- | --- | --- 
+Flexible et extrêmement modulable | idéal pour des gros sites | Permet de réaliser de petits sites sans trop de code | "évolution" de Flask
+asynchrone | logiciels encombrant => Plus lent| Fonctionnement assez lent | Peu de dépendances externes 
+Même langage que le frontend | Besoin de vérifier la compatibilité des versions des modules| Problème au niveau de la sécurité (utilisation de modules tiers) | Hyper facile de créer une API
+Plutôt simple | ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de rôle => plus lent | Construit en ASGI
+/ | Aucune validation des données | Utilisation de l'API rapide grâce à pydantic
+/ | / | Documentation autogénérée
+/ | / | Utilise Uvicorn (implémentation ASGI)
+/ | / | Possède un système de validation des données
+source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-1), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4), source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5)
+
 
 * ASGI = Asynchronous Server Gateway Interface : permet de travailler en asynchrone
 * Vérification des données = Permet de s'assurer que les données sont bien dans le forma dans lequel elles doivent être, afin de ne pas poser de problèmes lors de l'exécution
