@@ -83,11 +83,11 @@ Page d'accueil des animateurs connectés : un bouton vers les fiches médicales 
 Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de données doit être opérationnel. 
 ## Utilisation de l'API
 
-* /compte/{id}/fiche_médicale : cet endpoint permet l'accès à la page ou se trouve cette US
+* //fiche_médicale : cet endpoint permet l'accès à la page ou se trouve cette US
 
-* /compte/{id}/fiche_médicale/filter_by=(param1, param2) : cet endpoint sera utilisé lors de tri sur la base de données
+* //fiche_médicale/filter_by=(param1, param2) : cet endpoint sera utilisé lors de tri sur la base de données
 
-* /compte/{id}/fiche_médicale/filter_by=(param1) : cet endpoint sera utilisé lors d'une recherche d'une fiche d'un enfant dans la base de données
+* //fiche_médicale/filter_by=(param1) : cet endpoint sera utilisé lors d'une recherche d'une fiche d'un enfant dans la base de données
 
 
 
