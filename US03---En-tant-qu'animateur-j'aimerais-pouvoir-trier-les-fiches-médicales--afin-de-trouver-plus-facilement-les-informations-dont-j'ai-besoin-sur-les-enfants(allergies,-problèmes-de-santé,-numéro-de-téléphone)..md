@@ -8,6 +8,8 @@ Les filtres seront sous formes de listes déroulantes et par catégories:
 * Limites physique (sait nager, vertige?)
 * Maladie avec traitement ?(diabète, allergie insecte )
 
+Il sera aussi possible de rechercher un enfant précis via son nom ou son prénom.
+
 Les clients trouvent que cette User Story est importante, en effet nous lui avons demandé si ça leur serait utile de pouvoir trier la liste de fiches médicales et ils nous ont répondu que ce serait vraiment intéressants étant donné qu'ils mettent actuellement parfois beaucoup de temps lorsqu'ils ont besoin d'une information d'une fiche médicale d'un animé.
 
 Cette User Story est classé d'importance 2 (importante). En effet, ne pas avoir cette User story d'implémentée enlèverait une fonctionnalité très importante du site. Le site pourrait être utilisé sans cette fonctionnalité mais serait beaucoup moins pratique pour les animateurs qui recherchent des informations sur les animés étant donné qu'ils sont près de 150.
