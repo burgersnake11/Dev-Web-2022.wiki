@@ -41,7 +41,7 @@ Afin d'apréhender au mieux ce projet, nous avons décidé de mettre en place un
 
 Lundi| Mardi| Mercredi | Jeudi | Vendredi | Samedi | Dimanche 
 --- | --- | --- | --- | --- | --- | ---
-Dernière révision pour le coaching au matin (**9h30**) + discussion des points à retravailler (**20h00**)| // | Organisation du travail de la semaine en appel (**13h00**)| // | Mise au point (**17h00**) + réunion avec le client si nécessaire| // | Mise en commun + préparation du coaching (**12h00**)
+Dernière révision pour le coaching au matin (**9h30**) + discussion des points à retravailler (**20h00**)| // | Organisation du travail de la semaine en appel (**Soirée**)| // | Mise au point (**17h00**) + réunion avec le client si nécessaire| // | Mise en commun + préparation du coaching (**12h00**)
 
 Notre semaine type ressemble à ceci.
 
