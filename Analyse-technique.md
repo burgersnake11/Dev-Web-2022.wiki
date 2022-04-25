@@ -1,6 +1,6 @@
 # Architecture 
 
-![image](https://user-images.githubusercontent.com/75644069/158079850-ae12c7fb-4a6f-4260-bd22-ad083f691baa.png)
+![image](https://user-images.githubusercontent.com/75644069/165062015-7c9a1e32-5794-4821-9bb2-b4378e2d464f.png)
 
 [Source](https://monday.com/blog/project-management/application-software/)
 
