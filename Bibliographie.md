@@ -138,9 +138,24 @@ Si document publié :
 ### Article 1 : 
 
 * [Node.JS c’est quoi ? ](https://esokia.com/fr/expertises/developpement-nodejs#:~:text=Node%20JS%20est%20caractérisé%20comme,aussi%20focalisée%20sur%20la%20sécurité.)
-* écrit par : Henri Michel
-* Titre : "Déployer rapidement des modèles de ML avec FastAPI"
-* consulté le : 23 mars 2022
+* écrit par : ?
+* Titre : "Node.JS c’est quoi ?"
+* consulté le : 18 avril 2022
+
+### Artcile 2 : 
+
+* [Qu’est-ce que Node.js et pourquoi l’utiliser ?](https://kinsta.com/fr/base-de-connaissances/qu-est-ce-que-node-js/)
+* écrit par : ?
+* Titre : "Qu’est-ce que Node.js et pourquoi l’utiliser ?"
+* consulté le : 18 avril 2022
+
+### Article 3 :
+
+* [Présentation de NodeJS](https://fr.acervolima.com/presentation-de-nodejs/)
+* écrit par : Acervo Lima
+* Titre : "Présentation de NodeJS"
+* consulté le : 18 avril 2022
+
 # FRONTEND : VueJS
 
 ### Article 1:
