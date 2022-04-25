@@ -10,45 +10,6 @@ L'utilisateur va interargir avec le site via les technologies frontend suivantes
 
 ## 1. Justification du choix 
 
-Lors de l'annonce des projets, ainsi que les différents framework disponible, nous avons cherché une technologie qui nous tenterait bien. 
-
-Ayant eu un cours de Python lors du premier quadrimestre de notre bac2, nous avons vraiment bien apprécié ce langage et nous sommes renseigné sur les frameworks webs disponibles basé sur Python. 
-
-Après pas mal de recherches et de workshop, **nous avons choisis FastAPI comme technologie Backend**
-
-*Qu'est ce que FastAPI?*
-
-[FastAPI est un framework web moderne et rapide (haute performance) pour la construction d'API avec Python 3.6+ basé sur les indices de type Python standard.](https://fastapi.tiangolo.com)
-
-
-Pourquoi Python?
-
-- Facile à lire
-- Puissant
-- hautement évolutif et polyvalant
-- langage interprété
-- orienté objet (code concis et logique)
-- beaucoup de bibliothèque
-- beaucoup de framework
-- facile à apprendre
-
-Source [justification de python](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1)
-
-Comparaison des différents frameworks Web Python :
-
-Django| Flask| FastAPI 
---- | --- | --- 
-idéal pour des gros sites | Permet de réaliser de petits sites sans trop de code | "évolution" de Flask
-logiciels encombrant => Plus lent| Fonctionnement assez lent | Peu de dépendances externes 
-Besoin de vérifier la compatibilité des versions des modules| Problème au niveau de la sécurité (utilisation de modules tiers) | Hyper facile de créer une API
-ORM plus vieille que sqlalchemy => plus lent| Traite chaque demande à tour de rôle => plus lent | Construit en ASGI
- / | Aucune validation des données | Utilisation de l'API rapide grâce à pydantic
- / | / | Documentation autogénérée
- / | / | Utilise Uvicorn (implémentation ASGI)
- / | / | Possède un système de validation des données
- source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-1), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4), source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5)
-
-
 NodeJs permet l’exécution de javascript coté serveur. C’est un environnement de bas niveau. C’est un langage relativement facile à apprendre et qui a l’avantage d’être en Javascript tout comme notre Frontend qui est du vueJs. On va donc travailler avec des technologies adaptées pour fonctionner ensemble, on travaillera avec MEVN (MongoDB, Express, VueJS et NodeJS).  NodeJs est un langage rapide adapté à toutes les bases de données. Nous avions d’abord essayé l’utilisation de fastapi pour notre framework backend, cependant l’utilisation de ce dernier s’est révélée trop compliquée. En effet, nous n’avons pas réussi à faire le lien entre le backend et le frontend malgré de nombreuses heures de travail. 
 
 NodeJS | Django| Flask| FastAPI 
