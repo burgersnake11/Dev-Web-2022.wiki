@@ -32,40 +32,24 @@ Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#arti
 
 ## 2. Organisation du code
 
-![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
+![backend](https://user-images.githubusercontent.com/64102236/165066759-6ee733f8-e14f-433d-a9be-769a4fed5192.PNG)
+
 
 Explication d'organisation du code : 
 
-Nous retrouvons 2 dossiers et pas mal de fichiers .py:  
+Le fichier JS que nous lançons avec Nodemon est server.js, qui fait le lien avec le fichier app.js. Nous avons fait cela pour n'avoir qu'un seul fichier reprenant toute la configuration serveur dans un fichier, sans y écrire de code supplémentaire. Ceci est plus facile en cas de problèmes.
 
-- le dossier static:
+Dans le fichier app.js, nous retrouvons des "require", important les différents code du projet. 
 
-Contient les fichiers finaux qui sont prêts à être envoyés au navigateur sans modification (image, css, ...)
+Le fichiers routes.js possèdent toutes les routes de notre projet, avec différents fichiers pour chaque schémas nécessaires pour notre projet.
 
-- le dossier template:
+Par exemple, le fichiers 'fiches.js' contient toutes les routes relatives au fiches médicale de notre projet, que ce soit PUT, POST, DELETE...
 
-Contient les pages html nécessaires pour la redirection vers les pages html. Plus nécessaire pour la suite du développement. FastAPI renverra du JSON que VueJS interprètera ==> était utile pour tester et comprendre FastAPI
+Dans chaque fichiers présents dans routes, nous précisons la méthode à utiliser dans le dossier controllers. Comme pour le dossiers routes, chaque schéma de données possède un fichier qui lui est propre. Dans notre cas, il y a un fichier fiche.js qui permet de traiter les informations pour un push de données vers la DB, un Get,... Ce fichiers reprends tous le traitement des informations entre le backend et la base de données.
 
-- le fichier main.py :  
+Pour finir, le fichier fiche.js dans le dossier controllers se base sur un fichiers fiches.js dans le dossier schémas. Ce dernier reprends la structure de l'information dans la base de données. Ainsi, notre code sait comment traiter chaque champs d'informations et ainsi réaliser les différentes qui lui sont demandées.
 
-Contient le code principale du code FastAPI, ainsi que le code nécessaire au fonctionnement du site.
-
-- le fichier database.py :  
-
-Contient la liaison avec la base de données, ainsi que les permissions sur cette dernière.
-
-- le fichier model.py :  
-
-Précise la structure interne des tables dans la base de données.
-
-- le fichier schema.py :  
-
-Précise le variable ainsi que le type de retour des informations de la db. (Ce fichier avait été créer lors de la phase de compréhension du backend, il n'est plus utilisé dorénavant).
-
-## 3. Diagramme de classes UML
-
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+## 3. Schéma de la base de données
 
 ## 4. Fonctionnement
 
@@ -73,13 +57,8 @@ Précise le variable ainsi que le type de retour des informations de la db. (Ce 
 
 # API
 
-Pour l'API, nous utilisons l'API fournie par FastAPI, OpenAPI (précédement connue sous le nom de Swagger) et de JSON Schema. 
-
-FastAPI renverra les données de la db sous format JSON afin que l'on puisse les traitées dans la page HTML.
-
-Pour l'envoie des données, FastAPI possède un système de validation des données, qui permet de s'assurer que la réponse renvoyé correspond bien au format demandé.
-
-Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationnal mapping) qui transformera notre objet python contenant les données devant être envoyées à la base de données en ligne de code compréhensible par la base de données. Ainsi, nous pouvons injecter des données en créant juste un nouvel objet et notre ORM se charge du reste
+Pour la communication entre le backend et le frontend, nous utilisons axios.
+Axios est un 
 
 [Lien vers la liste des endpoints documentés](https://github.com/burgersnake11/Dev-Web-2022/wiki/Documentation-de-l'API)
 
