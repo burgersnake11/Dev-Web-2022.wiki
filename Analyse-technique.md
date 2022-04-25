@@ -30,17 +30,6 @@ Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#arti
 
 
 
-
-
-
-
-source django
-source flask
-source fastapi
-
-[Source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Source-FastAPI) backend
-
-
 ## 2. Organisation du code
 
 ![image](https://user-images.githubusercontent.com/75644069/158078020-8330ea7d-ab3a-4545-9be8-3e9af1d4f510.png)
