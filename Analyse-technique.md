@@ -58,7 +58,29 @@ Pour finir, le fichier fiche.js dans le dossier controllers se base sur un fichi
 # API
 
 Pour la communication entre le backend et le frontend, nous utilisons axios.
-Axios est un 
+Axios est une bibliothèque JavaScript fonctionnant comme un client HTTP. Elle permet de communiquer avec des API en utilisant des requêtes. Comme avec les autres clients HTTP, il est possible de créer des requêtes avec la méthode POST.
+
+
+La structure du code est le suivant :
+
+`
+axios({
+    method: 'post',
+    url: 'url',
+    data: mesDonnees
+})
+.then(function (reponse) {
+    //On traite la suite une fois la réponse obtenue 
+    console.log(reponse);
+})
+.catch(function (erreur) {
+    //On traite ici les erreurs éventuellement survenues
+    console.log(erreur);
+});
+`
+
+
+[source](https://www.journaldunet.fr/web-tech/developpement/1441159-axios-concevoir-une-requete-post-pour-renvoyer-les-donnees-d-un-formulaire/#:~:text=Axios%20est%20une%20bibliothèque%20JavaScript,requêtes%20avec%20la%20méthode%20POST.)
 
 [Lien vers la liste des endpoints documentés](https://github.com/burgersnake11/Dev-Web-2022/wiki/Documentation-de-l'API)
 
