@@ -133,7 +133,14 @@ Si document publié :
 * Titre : "Déployer rapidement des modèles de ML avec FastAPI"
 * consulté le : 23 mars 2022
 
+# BACKEND : NodeJS 
 
+### Article 1 : 
+
+* [Node.JS c’est quoi ? ](https://esokia.com/fr/expertises/developpement-nodejs#:~:text=Node%20JS%20est%20caractérisé%20comme,aussi%20focalisée%20sur%20la%20sécurité.)
+* écrit par : Henri Michel
+* Titre : "Déployer rapidement des modèles de ML avec FastAPI"
+* consulté le : 23 mars 2022
 # FRONTEND : VueJS
 
 ### Article 1:
