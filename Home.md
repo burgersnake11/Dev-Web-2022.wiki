@@ -74,16 +74,19 @@ Nous utilisons Git afin de nous synchroniser et de travailler sur la même base.
 ### Créer un projet git
 
 Pour commencer un projet git, il faut créer un dossier et puis se déplacer dedans grâce au cmd, ensuite il faut initialiser le projet git : 
+
 `git init`
 
 Pour il faut préciser sur quel repository en créant un remote, git on travaille (de ce cas-ci, on travaille sur le repo lié à ce github) :
+
 `git remote add <nom du remote au choix> https://github.com/burgersnake11/Dev-Web-2022.git`
 
 ### S'enregistrer sur git
 
 Ensuite il faut s'enregistrer avec notre compte :
-`git config --global user.email '<email du compte>'
-git config -global user.password '<mot de passe du compte>'`
+
+`git config --global user.email '<email du compte>'`
+`git config -global user.password '<mot de passe du compte>'`
 
 ### Push un/des fichier(s)
 
@@ -110,9 +113,9 @@ Finalement, on peut enfin push :
 
 `git push <nom du remote> <nom de la branche locale>:<nom de la branche git>`
 
-<nom du remote> : c'est le nom du remote qu'on a créé plus tôt 
-<nom de la branche locale> : il apparaît dès qu'on crée le repository git grâce à 'git init' et par défaut elle s'appelle **MASTER**
-<nom de la branche git> : c'est le nom de la branche sur git sur laquelle on veut push les fichiers
+`<nom du remote>` : c'est le nom du remote qu'on a créé plus tôt 
+`<nom de la branche locale>` : il apparaît dès qu'on crée le repository git grâce à 'git init' et par défaut elle s'appelle **MASTER**
+`<nom de la branche git>` : c'est le nom de la branche sur git sur laquelle on veut push les fichiers
 
 ### Pull des fichiers
 
