@@ -133,7 +133,7 @@ Pour envoyer les données vers la DB, nous utiliserons un ORM (Object relationna
 
 [Lien vers la liste des endpoints documentés](https://github.com/burgersnake11/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : MySQL
+# Base de données : MongoDB
 
 MySQL est un système de gestion de base de données relationnelles SQL open source. Il est développé et supporté par Oracle depuis 2009. 
 
@@ -141,8 +141,8 @@ source [0](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#arti
 
 ## 1. Justification du choix 
 
-Il existe plusieurs types de base de données (relationnelles, orientées objet, distribuées, ...), chacune ayant ses avantages comme ses inconvéniants.
-Nous avons opté pour une base de données relationnelle parce que cela convenait parfaitement à nos besoins, c'est-à-dire de pouvoir faire des liens entre différentes tables (enfant, santé, responsable) et nous permettait aussi de faire des tris plus facilement
+Il existe plusieurs types de base de données (relationnelles, orientées objet, distribuées, ...), chacune ayant ses avantages comme ses inconvénients.
+Nous avons opté pour MongoDB étant donné qu'on va travailler pour ce projet avec le MEVN (MongoDb, Express, VueJS et NodeJS). L'utilisation du MEVN est pratique car il regroupe des technologies créées pour fonctionner entre elle ce qui facilite leur utilisation.
 
 Dans les bases de données relationnelles, les plus connues sont  MySQL, PostgreSQL et SQLite
 
