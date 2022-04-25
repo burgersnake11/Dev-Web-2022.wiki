@@ -10,7 +10,11 @@
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+Nous avions une idée relativement claire du projet, étant donné l'existence d'un site déjà actif. 
+
+Dans un premier temps, nous comptions utilisé FastApi, framwork python pour le backend de ce projet. Malheureusement, de nombreux soucis se sont produit durant l'étape d'implémentation, rendant le projet trop peu avancé. Pour palié ce problème, et vu le peu de temps restant, nous avons opter pour changer de technologie : Notre backend sera en Nodejs et Express.
+
+
 
 ## Bugs résiduels / dette technique
 
