@@ -5,8 +5,8 @@ Cette fonctionnalité permet aux animateurs de trier les informations des fiches
 Les filtres seront sous formes de listes déroulantes et par catégories: 
 * Nourriture : toutes les allergies et autres contraintes lié à la nourriture.
 * Problèmes relatifs aux camps : besoins spéciaux nuit, appareil dentaire et auditif
-* Limites physique (sait nager, vertige?)
-* Maladie avec traitement ?(diabète, allergie insecte )
+* Limites physique (sait nager, vertige, asthme)
+* Maladie avec traitement (diabète, allergie insecte)
 
 Il sera aussi possible de rechercher un enfant précis via son nom ou son prénom.
 
