@@ -22,7 +22,7 @@ Plutôt simple | ORM plus vieille que sqlalchemy => plus lent| Traite chaque dem
 / | / | / | Documentation autogénérée
 / | / | / | Utilise Uvicorn (implémentation ASGI)
 / | / | / | Possède un système de validation des données
-Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1--1), Source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#artcile-2-), Source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3--1) | source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-1), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4), source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5)
+Source [6](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1--1), Source [7](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#artcile-2-), Source [8](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3--1) | source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-1), source [4](https://www.section.io/engineering-education/choosing-between-django-flask-and-fastapi/) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4) | source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-1), source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3), source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4), source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5)
 
 
 * ASGI = Asynchronous Server Gateway Interface : permet de travailler en asynchrone
@@ -94,53 +94,6 @@ source [0](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#arti
 
 Il existe plusieurs types de base de données (relationnelles, orientées objet, distribuées, ...), chacune ayant ses avantages comme ses inconvénients.
 Nous avons opté pour MongoDB étant donné qu'on va travailler pour ce projet avec le MEVN (MongoDb, Express, VueJS et NodeJS). L'utilisation du MEVN est pratique car il regroupe des technologies créées pour fonctionner entre elle ce qui facilite leur utilisation.
-
-Dans les bases de données relationnelles, les plus connues sont  MySQL, PostgreSQL et SQLite
-
-MySQL | PostgreSQL | SQLite
---- | --- | ---
-Gratuit | Gratuit | Gratuit
-Plus développé | Plus développé | Très compacte
-Sécurisé | Sécurisé | Moins sécurisé
-Très évolutif | Très évolutif | Moins évolutif
-Multi-User | Multi-User | /
-Réplication | Réplication | /
-Convient pour beaucoup de lectures | Convient pour beaucoup de lectures et d'écritures | /
-Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-), Source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-2-), Source [3](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3-), Source [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4-), Source [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5-), Source [6](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-6-) | Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-), Source [6](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-6-) | Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1-)
-
-Nous avons donc choisi MySQL car très performant tout comme PostgreSQL mais ce dernier est beaucoup trop complet et a été fait pour des projets d'une plus grand envergure tandis que MySQL convient tout à fait en terme de performances pour ce que nous voulons entreprendre
-
-* Multi-User : Plusieurs utilisateurs peuvent mettre à jour les données tout en travaillant ensemble simultanément.
-
-## 2. Diagrammes
-
-![db](https://user-images.githubusercontent.com/64102236/160295356-7ec5869b-74b5-4a66-bd18-90d6dd2b8454.png)
-
-Explication de la base de données : 
-
-La table principale est la table "enfant". Cette dernière est lié aux autres tables (responsable, physique, infos et santé). 
-
-Toutes ces tables contiennent des informations relatives à l'enfant:
-
-* La table responsable contient des informations sur les responsables de l'enfant (parents biologique ou tuteur)
-
-* La table physique contient des informations sur l'aptitude physique de l'enfant (sait il nager?, ...)
-
-* La table santé contient des informations par rapport au mode de vie et à la santé de l'enfant, et dépend elle aussi de deux autres tables : 
-
-Maladie et Allergie : 
-
-* la table maladie contient toute les maladies dont l'enfant pourrait être attend
-
-* la table allergie contient toute les maladies dont l'enfant pourrait être attend
-
-La table santé reprend tout des détails sur la vie de l'enfant (porte des couches la nuit? Porte un appareil dentaire?)
-
-Une dernière table est disponible : la table Info.
-
-Dans cette table, nous retrouvons toutes les informations que les parents n'auraient pas su nous faire entendre : maladie/allergie peut répandue, accident, peurs éventuelles...
-
-
 
 
 
