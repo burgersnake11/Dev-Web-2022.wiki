@@ -6,13 +6,21 @@
 
 ## Historique des fonctionnalités
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+La première étape du projet était de réussir à se connecter à la base de données via notre Backend.
+Une fois la connexion établie nous avons commencé à créer des tables, nous avons commencé par une table simple.
+Une fois la table créée nous avons essayé de push des données dans la base de données.
+Ensuite, on a essayé de récupérer les données stockées dans la base de données.
+Une fois le backend réalisé, nous nous sommes attelé au frontend. Nous avons un créer un frontend nous permettant d'afficher et d'encoder des données dans la base de données.
+Nous avons ensuite du relié le backend et le frontend via une api et à Axios.
+Nous avons ensuite modifiés les tables dans la base de données pour qu'elles soient conformes à celles qu'on sera susceptible d'utiliser lors de notre projet final.
+Nous avons adapter le backend et le frontend.
+Nous avons ensuite commencé l'implémentation des User Stories. 
 
 ## Historique de conception
 
 Nous avions une idée relativement claire du projet, étant donné l'existence d'un site déjà actif. 
 
-Dans un premier temps, nous comptions utilisé FastApi, framwork python pour le backend de ce projet. Malheureusement, de nombreux soucis se sont produit durant l'étape d'implémentation, rendant le projet trop peu avancé. Pour palié ce problème, et vu le peu de temps restant, nous avons opter pour changer de technologie : Notre backend sera en Nodejs et Express.
+Dans un premier temps, nous comptions utilisé FastApi, framework python pour le backend de ce projet. Malheureusement, de nombreux soucis se sont produit durant l'étape d'implémentation, rendant le projet trop peu avancé. Pour palié ce problème, et vu le peu de temps restant, nous avons opter pour changer de technologie : Notre backend sera en Nodejs et Express.
 
 
 
