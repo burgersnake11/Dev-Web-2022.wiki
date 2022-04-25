@@ -12,11 +12,6 @@ Voir par exemple l'[API Github (ici, la partie concernant les issues)](https://d
 
 N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postman.  
 
-Choix de la technologie : 
-
-Nous utilisons l'API fournit par FastAPI : OpenAPI. Cette dernière est par défaut avec FastAPI.
-
-Elle possède de nombreux avantages, mais le plus grand de tous est sa documentation. Elle assure également une meilleure coordination de développement entre le backend et le frontend
 
 différents endpoint:
 
@@ -24,30 +19,44 @@ différents endpoint:
 
 Page d'accueil du site
 
-* /inscriptions 
+* /api/blog
 
-Page sur laquelle on arrive afin de se créer un compte parent
+Page de blog du site, permet d'afficher tout les blogs disponibles
 
-* /connexion 
+* /api/blog/creer
 
-Page sur laquelle un utilisateur arrive pour se connecter à sa session
+Page de blog du site, permet de créer des blogs 
 
-* /compte/{id}
 
-Page sur laquelle arrive l'utilisateur une fois sa session ouverte
+* /staff
 
-* /compte/{id}/formulaire
+page sur laquelle on retrouve toute les informations concernant le staff du mouvement de jeunesse
 
-Page sur laquelle l'utilisateur peut inscrire un nouvel enfant
+* /uniforme
 
-* /compte/{id}/fiche_médicale
+page sur laquelle on retrouve toute les informations concernant l'uniforme du mouvement de jeunesse
 
-Page uniquement autorisée aux animateurs (sur base de leur adresse email). Sur cette dernière, ils peuvent consulter les fiches médicales des enfants inscris
 
-* /compte/{id}/fiche_médicale/filter=param1&filter=param2
+* /informations
 
-Page uniquement autorisée aux animateurs (sur base de leur adresse email). Sur cette dernière, ils peuvent consulter les fiches médicales des enfants inscris, ainsi que filtrés les résultats par rapport à des critères.
+page sur laquelle on retrouve toute les informations concernant le mouvement de jeunesse (adresse, horaire, prix, contact)
 
-* /blog
+* /api/compte
 
-Page permettant l'accès à un blog 
+page sur laquelle on se crée un compte parent ou animateur (en fonction des emails autorisé par les admins du site) et ou l'on peut se connecter à son compte
+
+* /api/compte/:id
+
+page sur laquelle on arrive une fois connecté
+
+* /api/compte/:id/formulaire
+
+page sur laquelle on arrive une fois connecté et que l'on souhaite inscrire son enfant 
+
+* /api/compte/:id/fiches
+
+page sur laquelle on arrive et que l'on voit les enfants que l'on a inscrit en tant que parent ou tous les enfants pour les comptes animateurs
+
+* /api/compte/:id/fiches/:filter
+
+page sur laquelle on arrive en tant qu'animateur et que l'on a les fiches filtrées en fonction de ce que l'on souhaitait
