@@ -69,9 +69,7 @@ On passe également en revue les différentes US qui étaient "IN PROGRESS" et n
 
 ## Git 
 
-Nous utilisons très peu Git. En effet, git est certes bien pratique, mais très peu visuel et nous nous sommes penché sur Github... Github nous est utile pour centraliser le code ainsi que la documentation lié à notre projet. 
-
-Grâce à ce dernier, nous pouvons montrer l'évolution du code, notamment avec son gestionnaire de taches intégrés.
+Nous utilisons Git afin de nous synchroniser et de travailler sur la même base. Le Lundi nous téléchargeons la branche master qui contient le dernier code mis en commun, on travaille sur ce code pendant la semaine en le sauvegardent sur une branche à notre nom, ensuite en fin de semaine on met en commun notre code pour le push sur la branche master.
 
 ## Gestionnaire de tâches
 
