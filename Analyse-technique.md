@@ -65,22 +65,45 @@ La structure du code est le suivant :
 
 `
 axios({
+
+
     method: 'post',
+
+
     url: 'url',
+
+
     data: mesDonnees
+
+
 })
+
+
 .then(function (reponse) {
+
+
     //On traite la suite une fois la réponse obtenue 
+
+
     console.log(reponse);
+
+
 })
+
 .catch(function (erreur) {
+
+
     //On traite ici les erreurs éventuellement survenues
+
+
     console.log(erreur);
+
+
 });
 `
 
 
-[source](https://www.journaldunet.fr/web-tech/developpement/1441159-axios-concevoir-une-requete-post-pour-renvoyer-les-donnees-d-un-formulaire/#:~:text=Axios%20est%20une%20bibliothèque%20JavaScript,requêtes%20avec%20la%20méthode%20POST.)
+[source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#api)
 
 [Lien vers la liste des endpoints documentés](https://github.com/burgersnake11/Dev-Web-2022/wiki/Documentation-de-l'API)
 
