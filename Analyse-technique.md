@@ -129,6 +129,9 @@ Si nous avons choisi _Vue_ c'est parce qu’il nous semblait être un bon point 
 
 _Vuetify_ est un outil basé sur Vue JS qui permet la création de "User Interfaces". Il est pour l'instant disponible que sur Vue JS 2 (il existe une version Alpha : "Vuetify Titan" pour la version 3 mais elle est encore aujourd'hui en cours de développement et donc instable). Nous avons choisi Vuetify (parmi les nombreuses autres alternatives qui existent comme : Wave UI, Bootstrap Vue, ...) car c'est la plus documentée, la plus fournie en terme de composants. Le site de Vuetify est également très claire et permet une compréhension aisée de l'utilisation et de la modification des composants d'une application Vue. 
 
+Source [1](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#frontend--vuejs)
+Source [2](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#frontend)
+
 ## 2. Justification du choix pour la mise en oeuvre du CSS
 
 Le CSS sera écrit dans chaque composant Vue. Un composant vue comporte 3 parties : template, script, style. On parle de Single File Component (SFC). Les feuilles de style seront donc réparties dans chaque composant vue (les fichiers .vue).
