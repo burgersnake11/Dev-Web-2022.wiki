@@ -71,6 +71,57 @@ On passe également en revue les différentes US qui étaient "IN PROGRESS" et n
 
 Nous utilisons Git afin de nous synchroniser et de travailler sur la même base. Le Lundi nous téléchargeons la branche master qui contient le dernier code mis en commun, on travaille sur ce code pendant la semaine en le sauvegardent sur une branche à notre nom, ensuite en fin de semaine on met en commun notre code pour le push sur la branche master.
 
+### Créer un projet git
+
+Pour commencer un projet git, il faut créer un dossier et puis se déplacer dedans grâce au cmd, ensuite il faut initialiser le projet git : 
+`git init`
+
+Pour il faut préciser sur quel repository en créant un remote, git on travaille (de ce cas-ci, on travaille sur le repo lié à ce github) :
+`git remote add <nom du remote au choix> https://github.com/burgersnake11/Dev-Web-2022.git`
+
+### S'enregistrer sur git
+
+Ensuite il faut s'enregistrer avec notre compte :
+`git config --global user.email '<email du compte>'
+git config -global user.password '<mot de passe du compte>'`
+
+### Push un/des fichier(s)
+
+Maintenant, on peut push, pull et commit.
+Pour push un fichier spécifique :
+
+`git add <nom du fichier>`
+
+Puis il faut commit le fichier :
+
+`git commit <nom du fichier>`
+
+Une fenêtre cmd va apparaître, il faut entrer la description du commit et ensuite faire "esc" :wq
+
+Il existe aussi un moyen de commit tous les fichiers d'un coup :
+
+`git add .`
+
+Puis :
+
+`git commit -m <description du commit>`
+
+Finalement, on peut enfin push :
+
+`git push <nom du remote> <nom de la branche locale>:<nom de la branche git>`
+
+<nom du remote> : c'est le nom du remote qu'on a créé plus tôt 
+<nom de la branche locale> : il apparaît dès qu'on crée le repository git grâce à 'git init' et par défaut elle s'appelle **MASTER**
+<nom de la branche git> : c'est le nom de la branche sur git sur laquelle on veut push les fichiers
+
+### Pull des fichiers
+
+Pour pouvoir push des fichiers, il faut obligatoirement avoir initialisé un repo git (git init) et avoir créer le remote (git remote add).
+
+Pour pull une branche spécifique de git :
+
+`git pull <nom du remote> <nom de la branche>`
+
 ## Gestionnaire de tâches
 
 On a commencé le projet en utilisant Trello pour s'organiser, on avait écrit toutes nos User Stories dedans et nous les avons trier selon les utilisateurs pour qui la User Story (US) était utile. 
