@@ -66,38 +66,27 @@ La structure du code est le suivant :
 `
 axios({
 
-
     method: 'post',
-
 
     url: 'url',
 
-
     data: mesDonnees
-
 
 })
 
-
 .then(function (reponse) {
-
 
     //On traite la suite une fois la réponse obtenue 
 
-
     console.log(reponse);
-
 
 })
 
 .catch(function (erreur) {
 
-
     //On traite ici les erreurs éventuellement survenues
 
-
     console.log(erreur);
-
 
 });
 `
