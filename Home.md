@@ -16,7 +16,7 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 ## Technologies choisies
 
-* Backend : Fastapi, MySQL
+* Backend : NodeJS, Express and MongoDB
 * Frontend : VueJS
 * ... 
 
