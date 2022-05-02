@@ -22,7 +22,7 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Lorsque le parent clique sur le bouton "inscrire mon enfant", la fiche médicale est proposée au parent afin d'initialiser l'inscription
+* Lorsque le parent clique sur le bouton "Formulaire", la fiche médicale est proposée au parent afin d'initialiser l'inscription
 * Lorsque le parent encode les informations concernant son enfant, il est informé des champs obligatoires à compléter pour finaliser l'inscription de son enfant
 * Lorsque le parent appuie sur "confirmer l'inscription de mon enfant", on vérifie que tous les champs obligatoires soient bien complétés avant d'envoyer la fiche médicale à la base de données
 * Lorsque des informations ne sont pas valides (adresse email impossible,...), le parent reçoit un pop up d'erreur l'informant du soucis rencontré
