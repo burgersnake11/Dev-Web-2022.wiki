@@ -80,11 +80,17 @@ Le endpoint concerné de l'API sera le suivant :
 
 ## Librairies
 
-* fastapi : Obligatoire pour coder en FastAPI
-* sqlachemy : nécessaire afin de pouvoir lier le script FastAPI à MySQL
-* starlette : on en a besoin afin de préciser les champs de retour HTTP
-* uvicorn : nécessaire afin de pouvoir lancer le serveur FastAPI
-* database : Nous avons besoin de database pour créer le model afin que l'ORM puisse encoder les données dans la base de données. 
+* nodejs :  
+- mongoose : nécessaire pour la connection à MongoDB.
+- express :  nécessaire pour le routing de notre backend.
+- nodemon : relance le code à chaque nouvelle sauvegarde dans les fichiers.
+- jwt : permet de créer des tokens webs afin de garantir l'authentification de l'utilisateur
+- bcrypt : permet de hasher les mots de passes sur la DB
+
+* vue : 
+
+- vuetify : librairie qui permet de simplifier la création de page html
+- axios : librairie qui permet de faire communiquer le backend avec le frontend et inversément  
 
 ## Impact sur la DB
 
