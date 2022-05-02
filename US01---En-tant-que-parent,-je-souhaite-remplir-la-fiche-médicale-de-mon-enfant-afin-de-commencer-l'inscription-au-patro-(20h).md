@@ -16,7 +16,6 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 
 # Critères d'acceptation
 
-- La fiche médicale est disponible sur le site, une fois un compte "parent" créé.
 - La fiche médicale est envoyée sur la base de données et chaque champ est bien enregistré dedans.
 - La fiche médicale complétée est bien accessible par les animateurs
 
