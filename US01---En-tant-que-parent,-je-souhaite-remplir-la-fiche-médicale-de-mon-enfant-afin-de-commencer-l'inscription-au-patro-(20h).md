@@ -61,7 +61,7 @@ Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom d
 * Création du formulaire en html
 * Création de la base de données
 * Création des tables dans la base de données
-* Liaison de la base de données avec le code FastAPI
+* Liaison de la base de données avec le code nodejs
 * Envoi de la fiche médicale à la base de données
 
 ## Utilisation de l'API
@@ -94,19 +94,7 @@ Le endpoint concerné de l'API sera le suivant :
 
 ## Impact sur la DB
 
-Les tables affectées de la DB sont les suivantes : 
-
-Toute celle en lien avec la table enfant : 
-
-- responsable 
-- infos 
-- santé
-- maladie
-- allergie
-- physique
-- enfant elle même
-
-Dans ces dernières, nous allons ajouter toute les informations nécessaires du nouvel inscris.
+nouvelle fiche crée pour l'enfant sur MongoDB. Sur ce dernier, nous saurons trouver l'ensemble des informations de l'enfant.
 
 
 
