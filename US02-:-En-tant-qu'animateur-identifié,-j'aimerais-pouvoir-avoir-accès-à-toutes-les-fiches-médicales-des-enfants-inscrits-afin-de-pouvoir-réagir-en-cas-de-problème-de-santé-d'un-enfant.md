@@ -61,7 +61,7 @@ Schéma d'une fiche médicale :
 
 * Création de la base de données
 * Création du formulaire
-* Liaison de la base de données avec le code FastAPI
+* Liaison de la base de données avec l'api
 * Création d'une fiche médicale
 * Envoi des fiches médicales à la base de données
 
@@ -72,13 +72,12 @@ Schéma d'une fiche médicale :
 
 ## Librairies
 
-* sqlalchemy
-* my-sql-connector
-* jinja2
-* fastapi
-* uvicorn
-* python-multipart
-* starlette
+* Mongoose
+* Vuetify
+* Vue
+* Axios
+* NodeJS
+* Express
 
 ## Impact sur la DB
 
