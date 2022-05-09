@@ -111,13 +111,15 @@ Puis :
 
 Finalement, on peut enfin push :
 
-`git push <nom du remote> <nom de la branche locale>:<nom de la branche git>`
+`git push <nom du remote> <nom de la branche locale>:<nom de la branche git> (--force)`
 
 `<nom du remote>` : c'est le nom du remote qu'on a créé plus tôt 
 
 `<nom de la branche locale>` : il apparaît dès qu'on crée le repository git grâce à 'git init' et par défaut elle s'appelle **MASTER**
 
 `<nom de la branche git>` : c'est le nom de la branche sur git sur laquelle on veut push les fichiers
+
+(--force) : Utile si on veut écraser les anciens fichiers
 
 ### Pull des fichiers
 
