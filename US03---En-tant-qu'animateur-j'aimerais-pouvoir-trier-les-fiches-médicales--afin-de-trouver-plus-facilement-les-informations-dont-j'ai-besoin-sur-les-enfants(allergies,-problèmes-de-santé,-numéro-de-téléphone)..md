@@ -18,7 +18,7 @@ Cette User Story est classé d'importance 2 (importante). En effet, ne pas avoir
 * L’animateur a accès à la page.
 * L'animateur a accès à une liste de fiches médicales quand il se rend sur la page.
 * L’animateur peut filtrer la page grâce à différents critères de tri accessible en haut de la page.
-* L'animateur peut rechercher la fiche médicale d'un enfant en  particulier grâce à des informations sur lui (nom, prénom, ...).
+* L'animateur peut rechercher la fiche médicale d'un enfant en  particulier grâce à des informations sur lui (nom, prénom).
 * Il n’y a que les animateurs et les modérateurs qui peuvent avoir accès à la page.
 
 ## Validations fonctionnelles spécifiques à la US
