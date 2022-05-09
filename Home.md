@@ -77,7 +77,7 @@ Pour commencer un projet git, il faut créer un dossier et puis se déplacer ded
 
 `git init`
 
-Pour il faut préciser sur quel repository en créant un remote, git on travaille (de ce cas-ci, on travaille sur le repo lié à ce github) :
+Il faut préciser sur quel repository en créant un remote, git on travaille (de ce cas-ci, on travaille sur le repo lié à ce github) :
 
 `git remote add <nom du remote au choix> https://github.com/burgersnake11/Dev-Web-2022.git`
 
