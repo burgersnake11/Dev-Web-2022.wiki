@@ -28,7 +28,7 @@ Page de blog du site, permet d'afficher tout les blogs disponibles
 Page de blog du site, permet de créer des blogs 
 
 
-* /staff
+* /api/blog/staff
 
 page sur laquelle on retrouve toute les informations concernant le staff du mouvement de jeunesse
 
@@ -53,10 +53,10 @@ page sur laquelle on arrive une fois connecté
 
 page sur laquelle on arrive une fois connecté et que l'on souhaite inscrire son enfant 
 
-* /api/compte/:id/fiches
+* /api/staff/fiches
 
 page sur laquelle on arrive et que l'on voit les enfants que l'on a inscrit en tant que parent ou tous les enfants pour les comptes animateurs
 
-* /api/compte/:id/fiches/:filter
+* /api/staff/fiches/:filter
 
 page sur laquelle on arrive en tant qu'animateur et que l'on a les fiches filtrées en fonction de ce que l'on souhaitait
