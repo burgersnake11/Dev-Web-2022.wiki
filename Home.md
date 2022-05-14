@@ -86,7 +86,7 @@ Il faut préciser sur quel repository en créant un remote, git on travaille (de
 Ensuite il faut s'enregistrer avec notre compte :
 
 `git config --global user.email '<email du compte>'`
-`git config -global user.password '<mot de passe du compte>'`
+`git config --global user.password '<mot de passe du compte>'`
 
 ### Push un/des fichier(s)
 
