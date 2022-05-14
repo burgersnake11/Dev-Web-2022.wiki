@@ -63,7 +63,7 @@ Le _dimanche_, nous nous voyons dès midi pour s'assurer que tout ce qui était 
 
 * on prépare la démo relative au coaching
 
-On passe également en revue les différentes US qui étaient "IN PROGRESS" et nous les faisons valider par les autres membres du groupe (nous les mettons ensuite dans la catégorie "DONE" de notre Github Project).
+On passe également en revue les différentes US qui étaient "IN PROGRESS" et nous les faisons valider par les autres membres du groupe (En les faisant tester, et en attende de validation par les autres membres du groupe la US est mise dans "TO BE TESTED"). Une fois la US testée, nous la plaçons dans la catégorie "DONE".
 
 # Outils utilisés
 
