@@ -108,19 +108,23 @@ SQL signifie "Structured Query Langage", ce qui signifie que des liens sont pré
 
 MongoDB est une base de données NoSQL, dans laquelle les données sont stockées sous un format JSON-like, contrairement à MySQL pour lequel les données sont des tables avec colonnes, pour mieux structurer les informations. [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4-)
 
+
+![280375412_1677223499315544_338974770451795935_n](https://user-images.githubusercontent.com/64102236/168484295-6b6f1363-fb14-4eb8-a824-b13aeca3bfbd.png)
+[Source de l'image](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4-)
+
 MongoDB possède une bonne communauté, ce qui permet de le rendre super facile à utiliser grâce aux nombreux forums et à la grande documentation disponible. (Comme pour MySQL). [5](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5-)
 
 Ce graphe représente l'évolution de la popularité de MySQL et MongoDB au court du temps :
 
 ![280476057_513087003930591_381139629848818019_n](https://user-images.githubusercontent.com/64102236/168482428-6559d3a9-64b9-4a91-a8e2-5b2294c4950a.png)
-
+[Source de l'image](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-5-)
 
 Le support MongoDB est efficace. La base de données évolue super rapidement. [1](https://analyticsinsights.io/mongodb-avantages-inconvenients/)
 
 Comme pour MySQL, MongoDB est gratuit ainsi que Multiplateforme. L'un de ses avantages et la réplication facile des documents, ainsi que du sharding (partionnement de la base de données). Le déploiement de la base de données est également fournit par MongoDB, contrairement à MySQL où le déploiement se fait manuellement 
 
 ![280375412_1677223499315544_338974770451795935_n](https://user-images.githubusercontent.com/64102236/168483106-b139857b-26ea-4298-b34c-9017882bd9b8.png)
-
+[Source de l'image](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4-)
 Vu le petit projet qu'il nous est demander, nous avons opté pour MongoDB. N'ayant pas beaucoup de relation à faire, MongoDB est plus simple d'implémentation et plus facile à apprendre, la ou MySQL avec tout son système de clé est fort complexe pour le petit travail qu'il nous est demandé.
 
 
