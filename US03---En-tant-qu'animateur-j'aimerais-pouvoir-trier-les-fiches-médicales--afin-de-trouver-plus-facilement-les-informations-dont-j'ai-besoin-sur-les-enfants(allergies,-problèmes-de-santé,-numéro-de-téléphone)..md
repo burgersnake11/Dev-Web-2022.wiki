@@ -87,15 +87,15 @@ Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de d
 
 * /api/staff/fiches/:id : Affiche (sur une nouvelle page) la fiche médicale spécifique d'un enfant
 
-* /api/staff/fiches?allergie=(param) : Filtre les fiches sur base d'une allergie donnée
+* /api/staff/fiches?(nom_allergie)=true  : Filtre les fiches sur base d'une allergie donnée
 
-* /api/staff/fiches?maladie=(param) : Filtre les fiches sur base d'une maladie donnée
+* /api/staff/fiches?(nom_maladie)=true : Filtre les fiches sur base d'une maladie donnée
 
 * /api/staff/fiches?recherche=(texte) : Filtre les fiches sur base d'un champ de texte donné
 
-* /api/staff/fiches?recherche=(texte)&allergie=(param) : Filtre les fiches sur base d'un champ de texte donné et d'une allergie donnée
+* /api/staff/fiches?recherche=(texte)&(nom_allergie)=true : Filtre les fiches sur base d'un champ de texte donné et d'une allergie donnée
 
-* /api/staff/fiches?recherche=(texte)&maladie=(param) : Filtre les fiches sur base d'un champ de texte donné et d'une maladie donnée
+* /api/staff/fiches?recherche=(texte)&(nom_maladie)=true : Filtre les fiches sur base d'un champ de texte donné et d'une maladie donnée
 
 ## Librairies
 
