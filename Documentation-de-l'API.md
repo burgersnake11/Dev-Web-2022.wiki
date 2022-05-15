@@ -19,8 +19,9 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 * /user/login
  > * post : compare les informations rentrées avec celles présentes sur la DB pour permettre la connexion
 * /staff/fiches
- > * post : permet l'affichage et le filtrage des informations des enfants présents sur la DB
- > * get : enregistre les informations du formulaire rempli sur la DB
+ > * post : enregistre les informations du formulaire rempli sur la DB
+ > * get : permet l'affichage et le filtrage des informations des enfants présents sur la DB
+```{"_id": "626143f5c0944734414e2ffa","nom_enfant": "Carlier","prenom_enfant": "Logan","adresse_enfant": "Ici","ddn_enfant": "1999-09-06T00:00:00.000Z","numero_registre_enfant": "1234","facebook_autorisation": true,"nom_resp_1": "T","adresse_resp_1": "T","tel_resp_1": 1234,"email_resp_1": "T","nom_resp_2": "T","adresse_resp_2": "T","tel_resp_2": 1234,"email_resp_2": "T","tel_urgence": 1234,"tetanos": "2022-04-21T00:00:00.000Z","groupe_sanguin": "T","protection_nuit": false,"peur_nuit": true,"appareil_dentaire": false,"appareil_auditif": false,"diabete": false,"maladie_cardiaque": false,"affection_peau": true,"somnambulisme": false,"insomnie": false,"incontinence": false,"eczema": false,"asthme": true,"sinusite": false,"bronchite": false,"saignement_nez": false,"maux_tete": false,"maux_ventre": false,"constipation": false,"diarrhee": false,"vomissements": false,"mal_route": false,"acariens": true,"pollen": false,"soleil": false,"maquillage": true,"savon": false,"poils_animaux": false,"allergie_supplementaire": "T","sais_nager": "Pas du tout","sport_difficile": "T","remarque_supplementaire": "T","__v": 0,"id_groupe": 1,"payer": true}```
 * /staff/paiement
  > * post : change la valeur de "Payer" dans la DB
 * /gestion/user
@@ -28,54 +29,5 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 * /gestion/update
  > * post : permet le changement de la valeur de "status" sur la DB
 
-
-
-différents endpoint:
-
-* / 
-
-Page d'accueil du site
-
-* /api/blog
-
-Page de blog du site, permet d'afficher tout les blogs disponibles
-
-* /api/blog/creer
-
-Page de blog du site, permet de créer des blogs 
-
-
-* /api/blog/staff
-
-page sur laquelle on retrouve toute les informations concernant le staff du mouvement de jeunesse
-
-* /uniforme
-
-page sur laquelle on retrouve toute les informations concernant l'uniforme du mouvement de jeunesse
-
-
-* /informations
-
-page sur laquelle on retrouve toute les informations concernant le mouvement de jeunesse (adresse, horaire, prix, contact)
-
-* /api/compte
-
-page sur laquelle on se crée un compte parent ou animateur (en fonction des emails autorisé par les admins du site) et ou l'on peut se connecter à son compte
-
-* /api/compte/:id
-
-page sur laquelle on arrive une fois connecté
-
-* /api/compte/:id/formulaire
-
-page sur laquelle on arrive une fois connecté et que l'on souhaite inscrire son enfant 
-
-* /api/staff/fiches
-
-page sur laquelle on arrive et que l'on voit les enfants que l'on a inscrit en tant que parent ou tous les enfants pour les comptes animateurs
-
-* /api/staff/fiches/:filter
-
-page sur laquelle on arrive en tant qu'animateur et que l'on a les fiches filtrées en fonction de ce que l'on souhaitait
 
 
