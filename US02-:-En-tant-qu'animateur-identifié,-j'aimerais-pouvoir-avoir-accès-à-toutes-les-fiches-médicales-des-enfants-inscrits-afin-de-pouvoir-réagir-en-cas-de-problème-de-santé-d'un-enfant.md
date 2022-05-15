@@ -67,8 +67,9 @@ Schéma d'une fiche médicale :
 
 ## Utilisation de l'API
 
-* /fiches
-* /fiches/{enfant}
+* /api/staff/fiches : Affiche toutes les fiches médicales présentes sur la DB
+
+* /api/staff/fiches/:id : Affiche (sur une nouvelle page) la fiche médicale spécifique d'un enfant
 
 ## Librairies
 
