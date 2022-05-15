@@ -117,7 +117,7 @@ Ce graphe représente l'évolution de la popularité de MySQL et MongoDB au cour
 
 Le support MongoDB est efficace. La base de données évolue super rapidement. 
 
-Comme pour MySQL, MongoDB est gratuit ainsi que Multiplateforme. L'un de ses avantages et la réplication facile des documents, ainsi que du sharding. Le déploiement de la base de données est également fournit par MongoDB, contrairement à MySQL où le déploiement se fait manuellement 
+Comme pour MySQL, MongoDB est gratuit ainsi que Multiplateforme. L'un de ses avantages et la réplication facile des documents, ainsi que du sharding (partionnement de la base de données). Le déploiement de la base de données est également fournit par MongoDB, contrairement à MySQL où le déploiement se fait manuellement 
 
 # Frontend 
 
