@@ -83,9 +83,17 @@ Page d'accueil des animateurs connectés : un bouton vers les fiches médicales 
 Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de données doit être opérationnel. 
 ## Utilisation de l'API
 
-* /staff/fiches : GET
+* /api/staff/fiches : Affiche toutes les fiches présentes sur la DB
 
+* /api/staff/fiches?allergie=(param) : Filtre les fiches sur base d'une allergie donnée
 
+* /api/staff/fiches?maladie=(param) : Filtre les fiches sur base d'une maladie donnée
+
+* /api/staff/fiches?recherche=(texte) : Filtre les fiches sur base d'un champ de texte donné
+
+* /api/staff/fiches?recherche=(texte)&allergie=(param) : Filtre les fiches sur base d'un champ de texte donné et d'une allergie donnée
+
+* /api/staff/fiches?recherche=(texte)&maladie=(param) : Filtre les fiches sur base d'un champ de texte donné et d'une maladie donnée
 
 ## Librairies
 
