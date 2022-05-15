@@ -23,54 +23,40 @@ Si document publié :
 * Titre : "Python pour le développement Web : avantages et inconvénients et meilleurs frameworks"
 * publié le : 05 Juillet 2021
 
-# BACKEND : MySQL
-
-### Article 0 :
-* [https://www.oracle.com/fr/mysql/](https://www.oracle.com/fr/mysql/)
-* écrit par : ?
-* Titre : "MySQL Database Service"
-* consulté le : 5 Mars 2021
+# BACKEND : MongoDB
 
 ### Article 1 :
-* [https://logz.io/blog/relational-database-comparison/](https://logz.io/blog/relational-database-comparison/)
-* écrit par : Asaf Ygal
-* Titre : "Sqlite vs MySQL vs PostgreSQL : une comparaison des bases de données relationnelles"
-* consulté le : 27 Mars 2022
+* [https://analyticsinsights.io/mongodb-avantages-inconvenients/](https://analyticsinsights.io/mongodb-avantages-inconvenients/)
+* écrit par : ?
+* Titre : "? "
+* consulté le : 28 février ?
 
 ### Article 2 :
+* [https://prograide.com/pregunta/63300/Avantages-et-inconvenients-de-MongoDB](https://prograide.com/pregunta/63300/Avantages-et-inconvenients-de-MongoDB)
+* écrit par : AdaTheDev
+* Titre : "Avantages et inconvénients de mongodb ?"
+* consulté le : 9 Mars 2011
 
-* [https://jaxenter.com/mysql-7-best-reasons-175591.html](https://jaxenter.com/mysql-7-best-reasons-175591.html)
-* écrit par : Hardik Shah
-* Titre : "The 7 Best Reasons to Choose MySQL for Organizing Your Web Database"
-* consulté le : 5 Mars 2022
+### Article 3 :
 
-### Article 3 : 
-
-* [http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.](http://www.databasequest.com/index.php/product-service/mysql-dbquest#:~:text=One%20of%20the%20reasons%20MySQL,%2Dstandard%20SQL%2C%20and%20more.)
-* écrit par : ?
-* Titre : Top Reasons to Use MySQL
-* consulté le : 5 Mars 2022
+* [https://kinsta.com/fr/blog/mongodb-vs-mysql/](https://kinsta.com/fr/blog/mongodb-vs-mysql/)
+* écrit par : Durga Prasad Acharya
+* Titre : "MongoDB vs MySQL : Quel est le meilleur système de gestion de base de données ?"
+* consulté le : 10 février 2022
 
 ### Article 4 : 
 
-* [https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system](https://www.jobsity.com/blog/5-reasons-why-mysql-is-still-the-go-to-database-management-system)
-* écrit par : Santiago Castro
-* Titre : "5 Reasons Why MySQL Is Still The Go-To Database Management System"
-* consulté le : 5 Mars 2022
+* [https://www.geeksforgeeks.org/mongodb-vs-mysql/](https://www.geeksforgeeks.org/mongodb-vs-mysql/)
+* écrit par : Parikshit Hooda
+* Titre : Top Reasons to Use MySQL
+* consulté le : 17 avril 2018
 
 ### Article 5 : 
 
-* [https://dataconomy.com/2017/04/5-reasons-challenges-mysql/](https://dataconomy.com/2017/04/5-reasons-challenges-mysql/)
-* écrit par : Tony Branson
-* Titre : "The 5 best reasons to choose MySQL - And its 5 biggest challenges"
-* consulté le : 5 Mars 2022
-
-### Article 6 :
-
-* [https://www.fivetran.com/blog/postgresql-vs-mysql#:~:text=PostgreSQL%20is%20an%20object%2Drelational,%2C%20ACID%2Dcompliant%20storage%20engine.](https://www.fivetran.com/blog/postgresql-vs-mysql#:~:text=PostgreSQL%20is%20an%20object%2Drelational,%2C%20ACID%2Dcompliant%20storage%20engine.)
-* écrit par : Brandon Chen
-* Titre : "PostgreSQL vs. MySQL: What You Need to Know"
-* consulté le : 27 Mars 2022
+* [https://www.guru99.com/mongodb-vs-mysql.html](https://www.guru99.com/mongodb-vs-mysql.html)
+* écrit par : David Taylor
+* Titre : "MongoDB vs. MySQL: What’s the difference?"
+* consulté le : 30 avril 2022
 
 # BACKEND : FastAPI
 
