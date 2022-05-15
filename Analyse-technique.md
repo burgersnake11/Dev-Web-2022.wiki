@@ -98,16 +98,26 @@ axios({
 
 # Base de données : MongoDB
 
-MySQL est un système de gestion de base de données relationnelles SQL open source. Il est développé et supporté par Oracle depuis 2009. 
-
-source [0](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-0-)
-
 ## 1. Justification du choix 
 
 Il existe plusieurs types de base de données (relationnelles, orientées objet, distribuées, ...), chacune ayant ses avantages comme ses inconvénients.
 Nous avons opté pour MongoDB étant donné qu'on va travailler pour ce projet avec le MEVN (MongoDb, Express, VueJS et NodeJS). L'utilisation du MEVN est pratique car il regroupe des technologies créées pour fonctionner entre elle ce qui facilite leur utilisation.
 
+Le petit texte suivant regroupe les avantages d'une base de données SQL (MySQL) et d'une base de données noSQL (MongoDB)
+SQL signifie "Structured Query Langage", ce qui signifie que des liens sont présent au sein de la base de données
 
+MongoDB est une base de données NoSQL, dans laquelle les données sont stockées sous un format JSON-like, contrairement à MySQL pour lequel les données sont des tables avec colonnes, pour mieux structurer les informations.
+
+MongoDB possède une bonne communauté, ce qui permet de le rendre super facile à utiliser grâce aux nombreux forums et à la grande documentation disponible. (Comme pour MySQL)
+
+Ce graphe représente l'évolution de la popularité de MySQL et MongoDB au court du temps :
+
+![280476057_513087003930591_381139629848818019_n](https://user-images.githubusercontent.com/64102236/168482428-6559d3a9-64b9-4a91-a8e2-5b2294c4950a.png)
+
+
+Le support MongoDB est efficace. La base de données évolue super rapidement. 
+
+Comme pour MySQL, MongoDB est gratuit ainsi que Multiplateforme. L'un de ses avantages et la réplication facile des documents, ainsi que du sharding. Le déploiement de la base de données est également fournit par MongoDB, contrairement à MySQL où le déploiement se fait manuellement 
 
 # Frontend 
 
