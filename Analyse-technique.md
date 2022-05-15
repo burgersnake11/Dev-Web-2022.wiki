@@ -106,7 +106,7 @@ Nous avons opté pour MongoDB étant donné qu'on va travailler pour ce projet a
 Le petit texte suivant regroupe les avantages d'une base de données SQL (MySQL) et d'une base de données noSQL (MongoDB)
 SQL signifie "Structured Query Langage", ce qui signifie que des liens sont présent au sein de la base de données
 
-MongoDB est une base de données NoSQL, dans laquelle les données sont stockées sous un format JSON-like, contrairement à MySQL pour lequel les données sont des tables avec colonnes, pour mieux structurer les informations.
+MongoDB est une base de données NoSQL, dans laquelle les données sont stockées sous un format JSON-like, contrairement à MySQL pour lequel les données sont des tables avec colonnes, pour mieux structurer les informations. [4](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4-)
 
 MongoDB possède une bonne communauté, ce qui permet de le rendre super facile à utiliser grâce aux nombreux forums et à la grande documentation disponible. (Comme pour MySQL)
 
