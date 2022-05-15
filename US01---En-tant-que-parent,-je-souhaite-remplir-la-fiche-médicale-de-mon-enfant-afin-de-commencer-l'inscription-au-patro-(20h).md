@@ -23,9 +23,7 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 ## Validations fonctionnelles spécifiques à la US
 
 * Lorsque le parent clique sur le bouton "Formulaire", la fiche médicale est proposée au parent afin d'initialiser l'inscription
-* Lorsque le parent encode les informations concernant son enfant, il est informé des champs obligatoires à compléter pour finaliser l'inscription de son enfant
-* Lorsque le parent appuie sur "confirmer l'inscription de mon enfant", on vérifie que tous les champs obligatoires soient bien complétés avant d'envoyer la fiche médicale à la base de données
-* Lorsque des informations ne sont pas valides (adresse email impossible,...), le parent reçoit un pop up d'erreur l'informant du soucis rencontré
+* Lorsque le parent appuie sur "confirmer l'inscription de mon enfant", on vérifie que tous les champs obligatoires soient bien complétés avant d'envoyer la fiche médicale à la base de données. Dans le cas contraire, le fiche médicale n'est pas envoyée.
 * Lorsque le parent valide l'inscription de son enfant, il est renvoyé sur sa page de compte où il peut gérer ses enfants inscrits au mouvement de jeunesse.
 
 
@@ -39,13 +37,13 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 # Apparence / Layout
 
 ## Emplacement
-Le fiche médicale sera un formulaire disponible par toutes personnes ayant créé un compte afin d'inscrire son enfant. Elle lui sera proposée dans sa partie gestion de compte où il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaîtra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfants s'il le souhaite. Le parent verra donc tous ses enfants inscrits au mouvement de jeunesse depuis son interface parent
+Le fiche médicale sera un formulaire disponible par toutes personnes ayant créé un compte afin d'inscrire son enfant. Elle lui sera proposée dans sa partie gestion de compte où il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaîtra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfants s'il le souhaite. Le parent verra donc tous ses enfants inscrits au mouvement de jeunesse depuis son interface parent, sur son interface de gestion de compte.
 ![277314273_965246731049330_1686749597400654947_n](https://user-images.githubusercontent.com/64102236/160368060-b45b2459-e043-420c-8613-bc29c905d5ab.png)
 
 
 ![277405882_368092281861458_8322676162950164291_n](https://user-images.githubusercontent.com/64102236/160355504-cd2619d7-9299-4658-9187-3f62510f22b8.png)
 
-Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom de domaine/compte/{id}/formulaire"
+Sur notre site, le formulaire se trouvera à l'adresse suivante : "http://localhost:8080/formulaire"
 
 ## Maquettes
 
@@ -57,23 +55,24 @@ Sur notre site, le formulaire se trouvera à l'adresse suivante : "https://nom d
 
 ## Prérequis
 
-* Création du formulaire en html
+* Création du formulaire en langage backend
 * Création de la base de données
-* Création des tables dans la base de données
+* Configuration de la base de données
 * Liaison de la base de données avec le code nodejs
+* Liaison du frontend et du backend 
 * Envoi de la fiche médicale à la base de données
+* Récupération de la fiche médicale depuis la base de données
 
 ## Utilisation de l'API
 
 
-L'API utilisée sera l'API fournit directement avec FastAPI (OpenAPI)
+L'API utilisée sera Axios.
 
 Le endpoint concerné de l'API sera le suivant : 
 
+http://localhost:8080/formulaire : 
 
-/compte/{id}/formulaire : 
-
-/compte pour se trouver dans la fenêtre des comptes, /{id} pour avoir la fiche propre au compte connecté et /formulaire afin d'avoir le formulaire vierge à complété.
+Cet onglet est disponible une fois l'utilisateur s'étant créé un compte parent, une fois connecté à son compte et voulant inscrire son enfant. Il doit dans ce cas cliquer sur 'Formulaire'.
 
 
 
@@ -101,7 +100,7 @@ nouvelle fiche crée pour l'enfant sur MongoDB. Sur ce dernier, nous saurons tro
 
 - Tâche 1 : réalisation du formulaire
 - Tâche 2 : réalisation de la base de données
-- Tâche 3 : réalisation des tables de données
+- Tâche 3 : configuration de la base de données
 - Tâche 4 : liaison du backend vers la base de données
 - Tâche 5 : liaison du frontend avec le backend, pour l'envoi des données vers la DB
 - Tâche 6 : lors de l'envoi des informations, inscription de ces dernières dans les bonnes tables de la base de données
