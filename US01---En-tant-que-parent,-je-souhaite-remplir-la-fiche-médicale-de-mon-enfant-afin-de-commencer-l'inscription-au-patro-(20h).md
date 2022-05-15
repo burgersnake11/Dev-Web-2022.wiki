@@ -38,18 +38,16 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 
 ## Emplacement
 Le fiche médicale sera un formulaire disponible par toutes personnes ayant créé un compte afin d'inscrire son enfant. Elle lui sera proposée dans sa partie gestion de compte où il aura le choix d'inscrire son enfant. Une fois l'enfant inscrit, il apparaîtra sur l'interface de gestion de compte et le parent pourra inscrire ses autres enfants s'il le souhaite. Le parent verra donc tous ses enfants inscrits au mouvement de jeunesse depuis son interface parent, sur son interface de gestion de compte.
-![277314273_965246731049330_1686749597400654947_n](https://user-images.githubusercontent.com/64102236/160368060-b45b2459-e043-420c-8613-bc29c905d5ab.png)
 
+![1beb55a9-ea84-482b-84fb-ec67343d7c2e](https://user-images.githubusercontent.com/64102236/168496759-1d7c7d97-e73b-46c6-8dc4-f59daf0a07bd.png)
 
-![277405882_368092281861458_8322676162950164291_n](https://user-images.githubusercontent.com/64102236/160355504-cd2619d7-9299-4658-9187-3f62510f22b8.png)
 
 Sur notre site, le formulaire se trouvera à l'adresse suivante : "http://localhost:8080/formulaire"
 
 ## Maquettes
 
+![1beb55a9-ea84-482b-84fb-ec67343d7c2e](https://user-images.githubusercontent.com/64102236/168496781-9602a850-f17f-453a-968d-632471138a91.png)
 
-![form1](https://user-images.githubusercontent.com/64102236/160296909-f8e124a6-44a3-4cb1-bb63-3548f33a32c6.png)
-![form2](https://user-images.githubusercontent.com/64102236/160296911-1d499467-e24d-4fe3-8a84-0efa65638b94.png)
 
 # Dépendances techniques
 
