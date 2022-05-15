@@ -32,9 +32,19 @@ Dans un premier temps, nous comptions utilisé FastApi, framework python pour le
 
 ## Bilan [Leclercq Mathieu]
 
-[US03](https://github.com/burgersnake11/Dev-Web-2022/wiki/US03---En-tant-qu'animateur-j'aimerais-pouvoir-trier-les-fiches-médicales--afin-de-trouver-plus-facilement-les-informations-dont-j'ai-besoin-sur-les-enfants(allergies,-problèmes-de-santé,-numéro-de-téléphone)
+[US03](https://github.com/burgersnake11/Dev-Web-2022/wiki/US03---En-tant-qu'animateur-j'aimerais-pouvoir-trier-les-fiches-médicales--afin-de-trouver-plus-facilement-les-informations-dont-j'ai-besoin-sur-les-enfants(allergies,-problèmes-de-santé,-numéro-de-téléphone).)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+### Qualité de la réalisation
+
+Je trouve que l'US implémentée est de bonne qualité même si il peut encore être améliorer 
+
+### Difficultés rencontrées
+
+J'ai eu beaucoup de mal à comprendre comment fonctionnait Vue, le lien entre Vue -> NodeJs et comment sont gérer les données sur Vue. Pour ce qui est du backend, j'ai eu du mal à faire la différence entre un url (localhost:3000/api/staff/fiches/:allergie) et un url (localhost:3000/api/staff/fiches?allergie=true), ce qu'il y avait de plus dur c'est la récupération des données passée en URL. Sinon le reste était moins compliqué.
+
+### Conclusion
+
+J'ai vraiment bien aimé travailler sur cette US car j'ai pu apprendre exactement le lien e2e et comment fonctionne un backend et un frontend.
 
 ## Bilan [nom étud. 2]
 
