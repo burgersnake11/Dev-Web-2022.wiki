@@ -14,19 +14,19 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 
 
 * /user/signup
- > * post
- > * get
+ > * post : enregistre sur la DB un nouveau compte
+ > * get : 
 * /user/login
- > * post
+ > * post : compare les informations rentrées avec celles présentes sur la DB pour permettre la connexion
 * /staff/fiches
- > * post
- > * get
+ > * post : permet l'affichage et le filtrage des informations des enfants présents sur la DB
+ > * get : enregistre les informations du formulaire rempli sur la DB
 * /staff/paiement
- > * post
+ > * post : change la valeur de "Payer" dans la DB
 * /gestion/user
- > * get
+ > * get : permet l'affichage des comptes ainsi que la recherche d'un compte précis
 * /gestion/update
- > * post
+ > * post : permet le changement de la valeur de "status" sur la DB
 
 
 
