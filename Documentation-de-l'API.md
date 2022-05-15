@@ -12,9 +12,14 @@ Voir par exemple l'[API Github (ici, la partie concernant les issues)](https://d
 
 N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postman.  
 
-
+## Permet l'inscription et la connexion des utilisateurs
 * /user/signup
  > * post : enregistre sur la DB un nouveau compte
+
+Requète : POST
+
+Url : http://127.0.0.1:3000/api/user/signup
+
 * /user/login
 
 Requète : POST 
@@ -22,6 +27,9 @@ Requète : POST
 Url : http://127.0.0.1:3000/api/user/signup
 
  > * post : compare les informations rentrées avec celles présentes sur la DB pour permettre la connexion
+
+## Permet la gestion des fiches médicales ( enregistrement sur la DB et affichage)
+
 * /staff/fiches
 
 Requète : POST
@@ -103,6 +111,8 @@ Réponse :
 Requète : POST
 
 URL : http://127.0.0.1:3000/api/staff/paiement
+
+## Permet la gestion des comptes (changement de status et affichage)
 
 * /gestion/user
  > * get : permet l'affichage des comptes ainsi que la recherche d'un compte précis
