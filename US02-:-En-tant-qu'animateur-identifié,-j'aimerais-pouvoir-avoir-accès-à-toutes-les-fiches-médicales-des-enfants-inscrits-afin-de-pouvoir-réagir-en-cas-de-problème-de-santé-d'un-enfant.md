@@ -16,9 +16,9 @@ Cette US est relativement importante pour notre client. Ce projet est avant tout
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Lorsqu'un visiteur accède au site, le bouton "Fiches médicales" n'apparaît pas  
+* Lorsqu'un visiteur accède au site, le bouton "Staff" n'apparaît pas  
 
-* Lorsqu'un membre du staff du patro accède au site, le bouton "Fiches médicales" apparaît et il peut cliquer dessus
+* Lorsqu'un membre du staff du patro accède au site, le bouton "Staff" apparaît et il peut cliquer dessus
 
 * Lorsqu'un membre du staff clique sur le bouton, une page s'affiche avec les noms de tous les enfants sous forme de lien cliquable
 
