@@ -2,7 +2,7 @@ US02 - En tant qu'animateur identifié, j'aimerais pouvoir avoir accès à toute
 
 # Description, intérêt et objectif
 
-L'animateur identifié par les administrateurs peut, grâce à un bouton nommé "Fiches médicales" redirigeant sur une autre page dans le menu affiché uniquement au staff du patro, prendre connaissance des fiches médicales. Sur cette page, le nom des enfants inscrits y figurent sous forme de liste de noms cliquable pour accéder aux fiches médicales de cet enfant. Cette fonctionnalité est très importantes car il est primordial de suivre les directives données par le médecin pour ne pas mettre la vie d'un enfant en danger. Grâce à cette fonctionnalité, les animateurs sauront suivre les régimes spécifiques des différents animés. 
+L'animateur identifié par les administrateurs peut, grâce à un bouton nommé "Staff" redirigeant sur une autre page dans le menu affiché uniquement au staff du patro, prendre connaissance des fiches médicales. Sur cette page, le nom des enfants inscrits y figurent sous forme de liste de noms cliquable pour accéder aux fiches médicales de cet enfant. Cette fonctionnalité est très importantes car il est primordial de suivre les directives données par le médecin pour ne pas mettre la vie d'un enfant en danger. Grâce à cette fonctionnalité, les animateurs sauront suivre les régimes spécifiques des différents animés. 
 
 # Valeur pour le client
 
