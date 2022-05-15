@@ -130,6 +130,23 @@ Comme pour MySQL, MongoDB est gratuit ainsi que Multiplateforme. L'un de ses ava
 Vu le petit projet qu'il nous est demander, nous avons opté pour MongoDB. N'ayant pas beaucoup de relation à faire, MongoDB est plus simple d'implémentation et plus facile à apprendre, la ou MySQL avec tout son système de clé est fort complexe pour le petit travail qu'il nous est demandé.
 
 
+Explication de la base de données :
+
+Dans MongoDB, nous avons créé 2 collections : une 'user' et une 'fiche'.
+
+![dbmongocollectionb](https://user-images.githubusercontent.com/64102236/168497260-78224577-1955-47dc-a697-d61d6308c53c.png)
+
+
+La collection 'user' regroupe toute les informations des comptes parents, tel que : nom, prénom, email, mot de passe, status et leur idparent propre à leur compte. Ce sont les uniques champs requis pour cette collection.
+
+![280451366_786949035604599_9080783345763406362_n](https://user-images.githubusercontent.com/64102236/168497284-be38dd82-8fa1-42d3-a49e-ee5b2f2fa3d0.png)
+
+
+La collection 'fiche' regroupe toute les fiches médicales des enfants. Cette dernière est le coeur du projet. Sur cette fiche, nous retrouvons toutes les informations du formulaire ainsi que des infos bonus, tel que l'idparents afin de pouvoir faire le lien entre les fiches médicales et les comptes parent les ayant inscris. Nous retrouvons également un booléan indiquant si l'affiliation de l'enfant a été payée ou non, ainsi que son idgroupe, qui représente ton équipe au sein du mouvement de jeunesse
+
+![280954204_976029736232204_5527013044849546002_n](https://user-images.githubusercontent.com/64102236/168497273-b503300d-9cf6-49ba-9c5a-3603377c7445.png)
+
+![280481701_370684751754209_8462580639380161888_n](https://user-images.githubusercontent.com/64102236/168497277-65637b22-0187-49d5-bf4d-7320b6243790.png)
 
 
 # Frontend 
