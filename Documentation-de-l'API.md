@@ -13,6 +13,23 @@ Voir par exemple l'[API Github (ici, la partie concernant les issues)](https://d
 N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postman.  
 
 
+* /user/signup
+ > * post
+ > * get
+* /user/login
+ > * post
+* /staff/fiches
+ > * post
+ > * get
+* /staff/paiement
+ > * post
+* /gestion/user
+ > * get
+* /gestion/update
+ > * post
+
+
+
 différents endpoint:
 
 * / 
@@ -60,3 +77,5 @@ page sur laquelle on arrive et que l'on voit les enfants que l'on a inscrit en t
 * /api/staff/fiches/:filter
 
 page sur laquelle on arrive en tant qu'animateur et que l'on a les fiches filtrées en fonction de ce que l'on souhaitait
+
+
