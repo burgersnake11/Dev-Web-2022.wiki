@@ -125,6 +125,8 @@ Comme pour MySQL, MongoDB est gratuit ainsi que Multiplateforme. L'un de ses ava
 
 ![280375412_1677223499315544_338974770451795935_n](https://user-images.githubusercontent.com/64102236/168483106-b139857b-26ea-4298-b34c-9017882bd9b8.png)
 [Source de l'image](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-4-)
+
+
 Vu le petit projet qu'il nous est demander, nous avons opté pour MongoDB. N'ayant pas beaucoup de relation à faire, MongoDB est plus simple d'implémentation et plus facile à apprendre, la ou MySQL avec tout son système de clé est fort complexe pour le petit travail qu'il nous est demandé.
 
 
