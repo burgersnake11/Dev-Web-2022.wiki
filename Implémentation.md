@@ -30,9 +30,9 @@ Dans un premier temps, nous comptions utilisé FastApi, framework python pour le
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan [Leclercq Mathieu]
 
-[Lien vers la description de l'US implémentée]
+[US03](https://github.com/burgersnake11/Dev-Web-2022/wiki/US03---En-tant-qu'animateur-j'aimerais-pouvoir-trier-les-fiches-médicales--afin-de-trouver-plus-facilement-les-informations-dont-j'ai-besoin-sur-les-enfants(allergies,-problèmes-de-santé,-numéro-de-téléphone)
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
