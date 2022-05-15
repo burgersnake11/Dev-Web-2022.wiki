@@ -85,6 +85,8 @@ Les User Stories 1 et 2 doivent être réalisées. Une connexion à la base de d
 
 * /api/staff/fiches : Affiche toutes les fiches présentes sur la DB
 
+* /api/staff/fiches/:id : Affiche (sur une nouvelle page) la fiche médicale spécifique d'un enfant
+
 * /api/staff/fiches?allergie=(param) : Filtre les fiches sur base d'une allergie donnée
 
 * /api/staff/fiches?maladie=(param) : Filtre les fiches sur base d'une maladie donnée
