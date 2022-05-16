@@ -69,7 +69,7 @@ On passe également en revue les différentes US qui étaient "IN PROGRESS" et n
 
 ## Git 
 
-Nous utilisons Git afin de nous synchroniser et de travailler sur la même base. Le Lundi nous téléchargeons la branche master qui contient le dernier code mis en commun, on travaille sur ce code pendant la semaine en le sauvegardent sur une branche à notre nom, ensuite en fin de semaine on met en commun notre code pour le push sur la branche master.
+Nous utilisons Git afin de nous synchroniser et de travailler sur la même base. Le Lundi nous téléchargeons la branche production qui contient le dernier code mis en commun, on travaille sur ce code pendant la semaine en le sauvegardent sur une branche à notre nom, ensuite en fin de semaine on met en commun notre code pour le push sur la branche production.
 
 ### Créer un projet git
 
