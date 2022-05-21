@@ -48,16 +48,16 @@ J'ai vraiment bien aimé travailler sur cette US car j'ai pu apprendre exactemen
 
 ## Bilan [Logan Carlier]
 
-[US01](https://github.com/burgersnake11/Dev-Web-2022/wiki/US01---En-tant-que-parent,-je-souhaite-remplir-la-fiche-médicale-de-mon-enfant-afin-de-commencer-l'inscription-au-patro-(20h)).)
+[US01](https://github.com/burgersnake11/Dev-Web-2022/wiki/US01---En-tant-que-parent,-je-souhaite-remplir-la-fiche-médicale-de-mon-enfant-afin-de-commencer-l'inscription-au-patro-(20h))
 
 ### Qualité de la réalisation
 
-Je trouve que l'US implémentée est de bonne qualité même si il peut encore être améliorer 
+La réalisation de cette User Story est de qualitée. Tous les champs du formulaire sont fonctionnels, le traitement de l'information est rapide. La récupération des données fonctionne très bien. Certaine chose peuvent être améliorer, comme les champs demandés. Nous n'utilisons pas de base de données relationnel, ce qui peut rendre redondant les informations nécessaires pour l'inscription d'un enfant (informations des responsables 1 et 2 par exemple).
 
 ### Difficultés rencontrées
 
-J'ai eu beaucoup de mal à comprendre comment fonctionnait Vue, le lien entre Vue -> NodeJs et comment sont gérer les données sur Vue. Pour ce qui est du backend, j'ai eu du mal à faire la différence entre un url (localhost:3000/api/staff/fiches/:allergie) et un url (localhost:3000/api/staff/fiches?allergie=true), ce qu'il y avait de plus dur c'est la récupération des données passée en URL. Sinon le reste était moins compliqué.
+Le début de réalisation de cette User Story était compliquée avec FastAPI. Par la suite, nous avons changé pour du NodeJS. Par la suite, avec nos notions accises avec FastAPI, l'implémentation de cette User Story est relativement facile. Nous utilisons Axios pour envoyer les informations.
 
 ### Conclusion
 
-J'ai vraiment bien aimé travailler sur cette US car j'ai pu apprendre exactement le lien e2e et comment fonctionne un backend et un frontend.
+Cette User story est la base de notre projet. En travaillant dessus, j'ai pu me rendre compte de la complexité pour réaliser un site internet, et j'ai beaucoup appris en programmant.
