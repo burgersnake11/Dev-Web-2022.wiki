@@ -1,7 +1,14 @@
 # Présentation globale des tests
 
-Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/) afin de réaliser nos tests. Cette librairie est relativement simple pour l'implémentation des tests. De plus, de nombreux autres modules sont ajoutable, afin de compléter ces derniers (exemple : [supertest](https://www.npmjs.com/package/supertest) qui permet de faire des tests sur l'url)
+Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/) afin de réaliser nos tests. 
+
+
+Cette librairie est relativement simple pour l'implémentation des tests. De plus, de nombreux autres modules sont ajoutable, afin de compléter ces derniers (exemple : [supertest](https://www.npmjs.com/package/supertest) qui permet de faire des tests sur l'url)
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+
+
+Lors de l'implémentation du testing, nous avons établis un ordre de codage: Tester les fonctionnalités les plus importantes en prioritée.
+
 
 # Tests unitaires : Bilan
 
