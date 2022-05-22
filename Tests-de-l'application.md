@@ -17,7 +17,7 @@ Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestj
 
 Intégration : backend et database
 
-** Le test "staff.test.js" : 
+#Le test "staff.test.js" : 
 - Ce fichier de test teste :
 
 que l'adresse email soit bien une adresse email valide, avec un @ et un nom de domaine après le '.'
