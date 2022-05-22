@@ -3,7 +3,7 @@
 Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/) afin de réaliser nos tests. Cette librairie est relativement simple pour l'implémentation des tests. De plus, de nombreux autres modules sont ajoutable, afin de compléter ces derniers (exemple : [supertest](https://www.npmjs.com/package/supertest) qui permet de faire des tests sur l'url)
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
-## Tests unitaires : Bilan
+# Tests unitaires : Bilan
 
 [A indiquer : 
 - le nombre de test, 
@@ -13,11 +13,11 @@ Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestj
 - Le lien vers le code des tests en question
 ]
 
-## Tests d'intégration : Bilan 
+# Tests d'intégration : Bilan 
 
 Intégration : backend et database
 
-# Le test "staff.test.js" : 
+## Le test "staff.test.js" : 
 - Ce fichier de test teste :
 
 que l'adresse email soit bien une adresse email valide, avec un @ et un nom de domaine après le '.'
