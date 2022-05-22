@@ -42,9 +42,14 @@ End to end : frontend backend
 
 # Tests individuels
 
-## Etudiant 1
+## Logan Carlier
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+Afin de réaliser mes tests, je les ai découper en étape : 
+
+1) Le premier test consiste à tester la connexion à la base de données. 
+
+Pour la suite, une fois cette connexion réussie, nous devons tester l'enregistrement de la fiche dans la base de données, afin de voir si cette dernière y est bien présente.
+
 [Lien vers le code de test produit par l'étudiant]
 [Tableau de valeurs input/output utilisés pour chaque test]
 
