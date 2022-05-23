@@ -216,3 +216,13 @@ Si document publié :
 * écrit par : "Rayed Benbrahim"
 * Titre : "Jest: tout savoir du framework de test JavaScript"
 * consulté le : 23 mai 2022
+
+# SECURITEE: détournement de session
+
+### Article 1 : 
+
+* [Détournement de session](https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords)
+* écrit par : "Anas Baig"
+* Titre : "Qu'est-ce que le détournement de session et comment l'éviter ?"
+* consulté le : 23 mai 2022
+
