@@ -94,7 +94,18 @@ Si le test passe : Ceci est affiché en console :
 
 ![test account res](https://user-images.githubusercontent.com/64102236/169795334-8242c404-b822-4220-910c-35ca870a6cc5.png)
 
-3) 
+3) Test de connection à un compte (email et password dans la base de données)
+
+![test de connection](https://user-images.githubusercontent.com/64102236/169797284-8366b075-64ef-4d75-8b02-cd048d6075ea.png)
+
+Dans le premier test, nous envoyer l'adresse email avec le mot de passe correspondant : on s'attend donc a recevoir un status 200 (Requête réussie)
+
+Dans le second cas, nous utilisons une adresse email qui n'est pas enregistrée dans la base de données, on s'attend donc a recevoir un status 401 (Unauthorized)
+
+![resp auth](https://user-images.githubusercontent.com/64102236/169797872-05e22391-f5b0-4da7-a46d-e1413c619a7d.png)
+
+
+Dans le second 
 
 4)
 
