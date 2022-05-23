@@ -7,6 +7,30 @@
 - la DB
 - et le serveur. ]
 
+Menace de sécuritée :
+
+Au niveau de la base de données :
+
+limite l'accès à cette dernière : 
+
+Notre base de données est MongoDB. Elle est sécurisé par MongoDB lui même. Ce que nous devons mettre en place est la limitation des accès pour les utilisateurs.
+De plus, les données doivent être crypté afin d'éviter qu'elles soient en brut sur la base de données, ce qui est une très mauvais chose pour le site internet.
+
+Au niveau du backend :
+
+Les mots de passe que l'on autorise doivent contenir :
+
+[8 caractaires minimums pour le mot de passe](https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords.)
+
+Ce critaire va nous permettre de limiter les attaques brut force contre notre site.
+
+Une autre attaque a laquelle il faut faire attention est une attaque de [détournement de session](https://www.globalsign.com/fr/blog/session-detournement-comment-l-eviter)
+
+Cette attaque vise à 
+
+Nous avons également configurer le CROS (Cross Origin Resource Sharing) pour ne répondre qu'aux requêtes spécifique du frontend, limitant ainsi la possibilitée de requêtes sur des ports non voulu.
+
+
 ## Risques
 
 [Pour chaque élément, indiquez : 
