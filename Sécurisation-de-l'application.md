@@ -57,6 +57,20 @@ Nous avons également configurer le CROS (Cross Origin Resource Sharing) pour ne
   - avec quelle probabilité 
   - et quel impact de l'attaque qui résulterait de cette menace.  
 
+### Attaque Backend : 
+
+* Attaque par force brute: 
+
+Pour une attaque par force brut, le risque est que l'attaquant trouve le mot de passe de la victime à l'aide d'un script. C'est pourquoi il faut imposer un nombre minimum de caractères, ainsi que des caractères spéciaux afin de faire en sorte que le script ne trouve pas/plus difficilement le mot de passe de l'utilisateur.
+
+* Session side jacking : 
+
+Cette attaque consiste à l'inspection des paquets utilisateurs afin d'intercepter les cookies de session d'un utilisateur. Une fois ces derniers interceptés, le pirate peut se faire passer pour la victime et effectuer des actions dans les applications web. Elle est relativement facile arrive. Cette dernière arrive quand le site ne communique pas en ssl (site non en https)
+
+* Attaque par fixation de session : 
+
+les attaquants fournissent une clé de session au client, et ce dernier l'utilise le rendant invulnérable aux attaques des attaquants.
+
 Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
