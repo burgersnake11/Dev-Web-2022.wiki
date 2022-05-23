@@ -19,7 +19,6 @@ La structure d'un test avec Jest est la suivante:
 describe('Nom du Test', () => {
     it('Description du Test',  () => {
         'Code du test
-
         expect('Résultat du Test');
     })
 `
