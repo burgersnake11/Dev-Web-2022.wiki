@@ -217,7 +217,7 @@ Si document publié :
 * Titre : "Jest: tout savoir du framework de test JavaScript"
 * consulté le : 23 mai 2022
 
-# SECURITEE
+# SECURITE
 
 ### Article 1 : 
 
