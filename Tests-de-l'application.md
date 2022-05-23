@@ -15,13 +15,13 @@ Cette libraire possède une vitesse d'exécution ultra rapide et est super facil
 La structure d'un test avec Jest est la suivante:
 
 
-`
+``
 describe('Nom du Test', () => {
     it('Description du Test',  () => {
         'Code du test
         expect('Résultat du Test');
     })
-`
+``
 
 _[source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1--4)_
 
