@@ -46,6 +46,11 @@ _[source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#artic
 Cette librairie est relativement simple pour l'implémentation des tests. De plus, de nombreux autres modules sont ajoutable, afin de compléter ces derniers (exemple : [supertest](https://www.npmjs.com/package/supertest) qui permet de faire des tests sur l'url)
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
+Pour nos tests, nous avons également utilisé ThunderClient, qui fonctionne comme Postman, mais qui est intégrer à Visual Studio Code.
+
+![thunderclient](https://user-images.githubusercontent.com/64102236/169792564-881c7ef2-4c41-4c02-b0d9-941a067947e3.png)
+
+
 
 Lors de l'implémentation du testing, nous avons établis un ordre de codage: Tester les fonctionnalités les plus importantes se rapportant à des Users Story.
 
