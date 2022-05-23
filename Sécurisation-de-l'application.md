@@ -22,11 +22,21 @@ Les mots de passe que l'on autorise doivent contenir :
 
 [8 caractaires minimums pour le mot de passe](https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords.)
 
+Cette norme a été déterminée par NIST (Nationnal Institute of Standart and Technology). Nous prendrons ça comme mesure minimum pour la réalisation de notre projet.
+
 Ce critaire va nous permettre de limiter les attaques brut force contre notre site.
 
 Une autre attaque a laquelle il faut faire attention est une attaque de [détournement de session](https://www.globalsign.com/fr/blog/session-detournement-comment-l-eviter)
 
-Cette attaque vise à 
+Cette attaque vise à, comme son nom l'indique, détourné la session d'un utilisateur pour qu'un attaquant ai la session de l'utilisateur sous son contrôle. Ainsi, le pirate peut dérober un tas d'informations sur la victime.
+
+Il existe différente façon de réaliser des attaque de détournement de session : 
+
+Injection de code (frontend) : consiste à injecter du code coté client afin de récupérer la clé de session de l'utilisateur : solution => Httponly dans les cookies de la session
+
+Session side jacking : consiste à l'inspection des packets utilisateurs afin d'intercepter les cookies de session d'un utilisateur. Une fois ces derniers interceptés, le pirate peut se faire passer pour la victime et effectuer des actions dans les applications web.
+
+Attaque par fixation de session : 
 
 Nous avons également configurer le CROS (Cross Origin Resource Sharing) pour ne répondre qu'aux requêtes spécifique du frontend, limitant ainsi la possibilitée de requêtes sur des ports non voulu.
 
