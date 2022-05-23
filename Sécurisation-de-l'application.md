@@ -24,7 +24,7 @@ _[8 caractaires minimums pour le mot de passe](https://www.auditboard.com/blog/n
 
 Cette norme a été déterminée par NIST (Nationnal Institute of Standart and Technology). Nous prendrons ça comme mesure minimum pour la réalisation de notre projet.
 
-En continuant nos recherches, nous nous sommes rendu compte qu'en fonction de notre application web, les normes n'étaient pas les mêmes [source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3--2).
+En continuant nos recherches, nous nous sommes rendu compte qu'en fonction de notre application web, les normes n'étaient pas les mêmes ([source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-3--2)).
 
 Dans notre cas, ce dernier doit contenir une majuscule minimum, 12 caractères minimum, min une minuscule, et min un caractère spécial
 
