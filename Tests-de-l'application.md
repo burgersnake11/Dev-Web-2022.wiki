@@ -82,6 +82,11 @@ Paramètres envoyés :
 
 ![fiches médicales](https://user-images.githubusercontent.com/64102236/169794818-d56e6559-be76-4cfb-8c8d-785a479102f1.png)
 
+Si le test passe : Ceci est affiché en console : 
+
+![test account res](https://user-images.githubusercontent.com/64102236/169795334-8242c404-b822-4220-910c-35ca870a6cc5.png)
+
+
 
 ## Tests end-to-end : Bilan 
 
