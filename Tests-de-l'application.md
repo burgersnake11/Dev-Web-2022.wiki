@@ -12,10 +12,11 @@ Il s'installe très rapidement grâce à la commande `npm install --save-dev jes
 
 Cette libraire possède une vitesse d'exécution ultra rapide et est super facile d'utilisation.
 
-``
+
 La structure d'un test avec Jest est la suivante:
 
-describe('Nom du Test', () => {
+
+``describe('Nom du Test', () => {
 
     it('Description du Test',  () => {
 
@@ -25,9 +26,7 @@ describe('Nom du Test', () => {
 
     });
 
-});
-
-``
+});``
 
 _[source](https://github.com/burgersnake11/Dev-Web-2022/wiki/Bibliographie#article-1--4)_
 
