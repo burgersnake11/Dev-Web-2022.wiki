@@ -24,7 +24,7 @@ _[8 caractaires minimums pour le mot de passe](https://www.auditboard.com/blog/n
 
 Cette norme a été déterminée par NIST (Nationnal Institute of Standart and Technology). Nous prendrons ça comme mesure minimum pour la réalisation de notre projet.
 
-Ce critaire va nous permettre de limiter les attaques * brut force * contre notre site.
+Ce critaire va nous permettre de limiter les attaques *brut force* contre notre site.
 
 Une autre attaque a laquelle il faut faire attention est une attaque de [détournement de session](https://www.globalsign.com/fr/blog/session-detournement-comment-l-eviter)
 
