@@ -16,17 +16,23 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 #### 1) post : enregistre sur la DB un nouveau compte (inscription) 
  > * /user/signup
 
-Requète : POST
+Requête : POST
 
 Url : http://127.0.0.1:3000/api/user/signup
+
+Réponse :  "Utilisateur créé"
 
 #### 2) post : compare les informations rentrées avec celles de la DB pour permettre la connexion
 > * /user/login
 
-Requète : POST 
+Requête : POST 
 
 URL : http://127.0.0.1:3000/api/user/login
 
+Réponse : 
+* En cas de bon fonctionnement : "Connexion réussie"
+* Dans le cas d'un mauvais email rentré : "Utilisateur non trouvé"
+* Dans le cas d'un mauvais mot de passe rentré : "Mot de passe incorrect" 
 ## Permet la gestion des fiches médicales ( enregistrement sur la DB et affichage)
 
 #### 3) post : enregistre les informations du formulaire rempli sur la DB
@@ -91,12 +97,11 @@ Name | Type| Se trouve dans| Obligatoire ou pas | Description|
 
 Url : http://127.0.0.1:3000/api/staff/fiches
 
+Réponse : "Enfant créé"
 #### 4) get : permet l'affichage et le filtrage des informations des enfants présents sur la DB
 > * /staff/fiches
 
 Requète : get
-
-Url : http://127.0.0.1:3000/api/staff/fiches
 
 Paramètres :
  Name | Type| Se trouve dans| Description|
@@ -104,6 +109,8 @@ Paramètres :
 "nom_de_la_maladie_choisie" | booléan | query| le paramètre prend le nom de la maladie sur laquelle filtrer la db
 "nom_de_l'allergie_choisie" | booléan | query| le paramètre prend le nom de l'allergie sur laquelle filtrer la db
 "recherche" | string | query | le paramètre est un string correspondant à la valeur rentrée dans la barre de recherche
+
+Url : http://127.0.0.1:3000/api/staff/fiches
 
 Réponse :
 ```
@@ -170,6 +177,8 @@ Requète : POST
 
 URL : http://127.0.0.1:3000/api/staff/paiement
 
+Réponse : "Statut du paiment changé"
+
 ## Permet la gestion des comptes (changement de status et affichage)
 
  #### 6) get : permet l'affichage des comptes ainsi que la recherche d'un compte précis
@@ -206,5 +215,5 @@ Requète : POST
 
 URL : http://127.0.0.1:3000/api/gestion/update
 
-
+Réponse : "Utilisateur modifié !"
 
