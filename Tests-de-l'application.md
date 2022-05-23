@@ -128,9 +128,18 @@ End to end : frontend backend
 
 Afin de réaliser mes tests, je les ai découper en étape : 
 
-1) Le premier test consiste à tester la connexion à la base de données. 
+Le premier test consiste en la vérification de l'adresse email. 
 
-Pour la suite, une fois cette connexion réussie, nous devons tester l'enregistrement de la fiche dans la base de données, afin de voir si cette dernière y est bien présente.
+Ce test est relativement basique. Je l'ai implémenté afin de tester Jest, comprendre l'outil afin de trouver comment l'utiliser. Une fois ce dernier fait, je me suis lancé dans celui de la connexion à la base de données, étant la base du projet (Tout découle de cette connexion)
+
+Grâce à l'outil `mongoose`, cette implémentation fut très facile à réalisée. Le code produit est la même que celui fournit pour l'implémentation de cette dernière.
+
+Le troisième test que j'ai implémenté est celui de l'authentification d'un utilisateur sur la base de données. En effet, pour ce test ci, on s'attends à avoir un statu de réponse http, et c'est dans ce cadre la qu'intervient la librairie `supertest`
+
+La rédaction d'un teste ne divers pas, juste le code à exécuter n'est pas le même : nous utilisons les outils proposés pas supertest afin de pouvoir faire des requêtes de test.
+
+Le test concernant la User Story 1 me semblait important, c'est la base du projet et est élémentaire d'être testée. Pour ce faire, il suffit de créer une fiche médicale d'un enfant, et de constater si le valeur de retour http est bien 201 (contenu crée) comme on s'attend a recevoir lors de la création d'un élément.
+
 
 [Lien vers le code de test produit par l'étudiant]
 [Tableau de valeurs input/output utilisés pour chaque test]
