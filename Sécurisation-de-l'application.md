@@ -7,16 +7,16 @@
 - la DB
 - et le serveur. ]
 
-Menace de sécuritée :
+# Menace de sécuritée :
 
-Au niveau de la base de données :
+## Au niveau de la base de données :
 
-limite l'accès à cette dernière : 
+* limite l'accès à cette dernière : 
 
 Notre base de données est MongoDB. Elle est sécurisé par MongoDB lui même. Ce que nous devons mettre en place est la limitation des accès pour les utilisateurs.
 De plus, les données doivent être crypté afin d'éviter qu'elles soient en brut sur la base de données, ce qui est une très mauvais chose pour le site internet.
 
-Au niveau du backend :
+## Au niveau du backend :
 
 Les mots de passe que l'on autorise doivent contenir :
 
@@ -30,13 +30,13 @@ Une autre attaque a laquelle il faut faire attention est une attaque de [détour
 
 Cette attaque vise à, comme son nom l'indique, détourné la session d'un utilisateur pour qu'un attaquant ai la session de l'utilisateur sous son contrôle. Ainsi, le pirate peut dérober un tas d'informations sur la victime.
 
-Il existe différente façon de réaliser des attaque de détournement de session : 
+* Il existe différente façon de réaliser des attaque de détournement de session : 
 
-Injection de code (frontend) : consiste à injecter du code coté client afin de récupérer la clé de session de l'utilisateur : solution => Httponly dans les cookies de la session
+1) Injection de code (frontend) : consiste à injecter du code coté client afin de récupérer la clé de session de l'utilisateur : solution => Httponly dans les cookies de la session
 
-Session side jacking : consiste à l'inspection des packets utilisateurs afin d'intercepter les cookies de session d'un utilisateur. Une fois ces derniers interceptés, le pirate peut se faire passer pour la victime et effectuer des actions dans les applications web.
+2) Session side jacking : consiste à l'inspection des packets utilisateurs afin d'intercepter les cookies de session d'un utilisateur. Une fois ces derniers interceptés, le pirate peut se faire passer pour la victime et effectuer des actions dans les applications web.
 
-Attaque par fixation de session : 
+3) Attaque par fixation de session : les attaquants fournissent une clé de session au client, et ce dernier l'utilise le rendant invulnérable aux attaques des attaquants.
 
 Nous avons également configurer le CROS (Cross Origin Resource Sharing) pour ne répondre qu'aux requêtes spécifique du frontend, limitant ainsi la possibilitée de requêtes sur des ports non voulu.
 
