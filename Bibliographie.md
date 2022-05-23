@@ -207,3 +207,12 @@ Si document publié :
 ### API:
 
 [Axios](https://www.journaldunet.fr/web-tech/developpement/1441159-axios-concevoir-une-requete-post-pour-renvoyer-les-donnees-d-un-formulaire/#:~:text=Axios%20est%20une%20bibliothèque%20JavaScript,requêtes%20avec%20la%20méthode%20POST.)
+
+# TESTING: Jest
+
+### Article 1 : 
+
+* [Présentation de Jest](https://practicalprogramming.fr/jest/#:~:text=Sa%20documentation%20complète%20et%20bien,incontournables%20pour%20un%20développeur%20Javascript.)
+* écrit par : "Rayed Benbrahim"
+* Titre : "Jest: tout savoir du framework de test JavaScript"
+* consulté le : 23 mai 2022
