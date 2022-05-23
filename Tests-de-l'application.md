@@ -94,7 +94,9 @@ Si le test passe : Ceci est affiché en console :
 
 ![test account res](https://user-images.githubusercontent.com/64102236/169795334-8242c404-b822-4220-910c-35ca870a6cc5.png)
 
+3) 
 
+4)
 
 ## Tests end-to-end : Bilan 
 
