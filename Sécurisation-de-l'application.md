@@ -14,7 +14,7 @@
 * limite l'accès à cette dernière : 
 
 Notre base de données est MongoDB. Elle est sécurisé par MongoDB lui même. Ce que nous devons mettre en place est la limitation des accès pour les utilisateurs.
-De plus, les données doivent être crypté afin d'éviter qu'elles soient en brut sur la base de données, ce qui est une très mauvais chose pour le site internet.
+De plus, les données doivent être crypté afin d'éviter qu'elles soient en brute sur la base de données, ce qui est une très mauvais chose pour le site internet.
 
 ## Au niveau du backend :
 
@@ -42,12 +42,11 @@ Cette attaque vise à, comme son nom l'indique, détourné la session d'un utili
 
 3) Attaque par fixation de session 
 
-Nous avons également configurer le CROS (Cross Origin Resource Sharing) pour ne répondre qu'aux requêtes spécifique du frontend, limitant ainsi la possibilitée de requêtes sur des ports non voulu.
+Nous avons également configurer le CORS (Cross Origin Resource Sharing) pour ne répondre qu'aux requêtes spécifique du frontend, limitant ainsi la possibilité de requêtes sur des ports non voulus.
 
 ## Au niveau du frontend :
 
-* Comme citée plus haut, une attaque XSS (Cross-site scripting)
-
+* Comme cité plus haut, une attaque XSS (Cross-site scripting)
 
 
 ## Risques
@@ -61,11 +60,11 @@ Nous avons également configurer le CROS (Cross Origin Resource Sharing) pour ne
 
 * Attaque par force brute: 
 
-Pour une attaque par force brut, le risque est que l'attaquant trouve le mot de passe de la victime à l'aide d'un script. C'est pourquoi il faut imposer un nombre minimum de caractères, ainsi que des caractères spéciaux afin de faire en sorte que le script ne trouve pas/plus difficilement le mot de passe de l'utilisateur.
+Pour une attaque par force brute, le risque est que l'attaquant trouve le mot de passe de la victime à l'aide d'un script. C'est pourquoi il faut imposer un nombre minimum de caractères, ainsi que des caractères spéciaux afin de faire en sorte que le script ne trouve pas/plus difficilement le mot de passe de l'utilisateur.
 
 * Session side jacking : 
 
-Cette attaque consiste à l'inspection des paquets utilisateurs afin d'intercepter les cookies de session d'un utilisateur. Une fois ces derniers interceptés, le pirate peut se faire passer pour la victime et effectuer des actions dans les applications web. Elle est relativement facile arrive. Cette dernière arrive quand le site ne communique pas en ssl (site non en https)
+Cette attaque consiste à l'inspection des paquets utilisateurs afin d'intercepter les cookies de session d'un utilisateur. Une fois ces derniers interceptés, le pirate peut se faire passer pour la victime et effectuer des actions dans les applications web. Elle est relativement facile arrivée. Cette dernière arrive quand le site ne communique pas en ssl (site non en https)
 
 * Attaque par fixation de session : 
 
