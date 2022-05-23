@@ -70,6 +70,13 @@ Cette attaque consiste à l'inspection des paquets utilisateurs afin d'intercept
 
 les attaquants fournissent une clé de session au client, et ce dernier l'utilise le rendant invulnérable aux attaques des attaquants.
 
+
+### Attaque Frontend : 
+
+* Attaque XSS : 
+
+Cette attaque repose dans le fait d'injecter du code coté client afin de récupérer la clé de session de l'utilisateur. Les victimes exécutent le code sans s'en rendre compte et les pirates contournent les contrôles d'accès et usurpent l'identité des utilisateurs.
+
 Classez ces menaces en fonction du risque.]
 
 ## Contre-mesures
