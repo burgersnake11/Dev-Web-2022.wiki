@@ -19,7 +19,28 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 Requête : POST /user/signup
 
 Url : http://127.0.0.1:3000/api/user/signup
-
+##### Frontend : 
+``` js               
+axios
+     .post("http://localhost:3000/api/auth/signup", user)
+     .then((response) => {
+     let id_parent = response.data.userId
+     if (response.status == 201) {
+     this.$router.push('/formulaire'); 
+     }
+})
+```
+``` js
+curl --location --request POST 'http://127.0.0.1:3000/api/auth/signup' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "nom": "test",
+    "prenom" : "test",
+    "email": "test@test.com",
+    "password": "test",
+    "status": "Utilisateur"
+}'
+```
 Réponse :  
 * "Utilisateur créé"
 * Status: 200 OK
@@ -30,6 +51,31 @@ Réponse :
 Requête : POST /user/login
 
 URL : http://127.0.0.1:3000/api/user/login
+##### Frontend : 
+``` js
+axios
+     .post("http://127.0.0.1:3000/api/auth/login", user)
+     .then((response) => {
+          let id_parent = response.data.userId;
+          let status = response.data.status;
+          if (response.status == 200) {
+             this.$router.push({
+                  name: 'compte',
+         })
+    }
+})
+```
+``` js
+curl --location --request POST 'http://127.0.0.1:3000/api/auth/login' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "nom": "test",
+    "prenom" : "test",
+    "email": "test",
+    "password": "test",
+    "status": "Utilisateur"
+}'
+```
 
 Réponse : 
 * En cas de bon fonctionnement : "Connexion réussie"
@@ -101,10 +147,84 @@ Name | Type| Se trouve dans| Obligatoire ou pas | Description|
 
 Url : http://127.0.0.1:3000/api/staff/fiches
 
+##### Frontend : 
+``` js  
+axios
+     .post("http://localhost:3000/api/staff/fiches", item)
+     .then((res) => {
+     if(res.status == 201){
+          this.$router.push({
+              name :'compte',
+              params : {'id_parent' : id_parent, 'status' : status}
+            })
+     }
+})
+```
+``` js 
+curl --location --request POST 'http://localhost:3000/api/staff/fiches' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "_id": "4",
+    "nom_enfant": "test_créer_fiches",
+    "prenom_enfant": "test",
+    "adresse_enfant": "test",
+    "ddn_enfant": "1999-09-06T00:00:00.000Z",
+    "numero_registre_enfant": "1234",
+    "facebook_autorisation": true,
+    "nom_resp_1": "T",
+    "adresse_resp_1": "T",
+    "tel_resp_1": 1234,
+    "email_resp_1": "T",
+    "nom_resp_2": "T",
+    "adresse_resp_2": "T",
+    "tel_resp_2": 1234,
+    "email_resp_2": "T",
+    "tel_urgence": 1234,
+    "tetanos": "2022-04-21T00:00:00.000Z",
+    "groupe_sanguin": "T",
+    "protection_nuit": false,
+    "peur_nuit": true,
+    "appareil_dentaire": false,
+    "appareil_auditif": false,
+    "diabete": false,
+    "maladie_cardiaque": false,
+    "affection_peau": true,
+    "somnambulisme": false,
+    "insomnie": false,
+    "incontinence": false,
+    "eczema": false,
+    "asthme": true,
+    "sinusite": false,
+    "bronchite": false,
+    "saignement_nez": false,
+    "maux_tete": false,
+    "maux_ventre": false,
+    "constipation": false,
+    "diarrhee": false,
+    "vomissements": false,
+    "mal_route": false,
+    "acariens": true,
+    "pollen": false,
+    "soleil": false,
+    "maquillage": true,
+    "savon": false,
+    "poils_animaux": false,
+    "allergie_supplementaire": "T",
+    "sais_nager": "Pas du tout",
+    "sport_difficile": "T",
+    "remarque_supplementaire": "T",
+    "__v": 0,
+    "id_groupe": 1,
+    "payer": true,
+    "id_parent" : 121346
+  }'
+```
 Réponse : 
 * "Enfant créé"
 * Status: 200 OK
+
 #### 4) get : permet l'affichage et le filtrage des informations des enfants présents sur la DB
+
 > * /staff/fiches
 
 Requète : get /staff/fiches
@@ -118,8 +238,19 @@ Paramètres :
 
 Url : http://127.0.0.1:3000/api/staff/fiches
 
-Réponse :
+##### Frontend : 
+
+``` js 
+axios
+        .get('http://localhost:3000/api/staff/fiches')
+        .then((response) => {
+            this.content = response.data;
 ```
+``` js 
+curl --location --request GET 'http://127.0.0.1:3000/api/staff/fiches'
+```
+Réponse :
+``` json
 {
 "_id": "626143f5c0944734414e2ffa",
 "nom_enfant": "Carlier",
@@ -183,6 +314,22 @@ Requète : POST /staff/paiement
 
 URL : http://127.0.0.1:3000/api/staff/paiement
 
+##### Frontend : 
+
+``` js
+axios
+     .post("http://localhost:3000/api/staff/paiement", editedItem);
+},
+``` 
+``` js
+curl --location --request POST 'http://localhost:3000/api/staff/paiement' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "id": "628b5fe075fc0c96123d7976",
+    "payer" : true
+}
+```
+
 Réponse : 
 * "Statut du paiment changé"
 * Status: 200 OK
@@ -201,9 +348,29 @@ Name | Type| Se trouve dans| Description|
 ---|---|---|---|
 "recherche" | string | query | le paramètre est un string correspondant à la valeur rentrée dans la barre de recherche
 
+##### Frontend : 
+```` js
+        axios
+        .get('http://localhost:3000/api/gestion/users')
+        .then((response) => {
+            this.content = response.data;
+            for (let i in this.content){
+                let j={
+                    nom : this.content[i].nom,
+                    prenom : this.content[i].prenom,
+                    email: this.content[i].email,
+                    status: this.content[i].status,
+                }
+                this.comptes.push(j)
+            }
+        });
+````
+```` js
+curl --location --request GET 'http://localhost:3000/api/gestion/users?Recherche=string&Filtre=string' \
+````
 Réponse : 
 
-```
+``` json
 {
 "_id": "627fa825e1d44d6d81b92299",
 "nom": "Carlier",
@@ -223,6 +390,19 @@ Requète : POST /gestion/update
 
 URL : http://127.0.0.1:3000/api/gestion/update
 
+##### Frontend : 
+```` js
+axios
+     .post("http://localhost:3000/api/gestion/update", compte_json);
+````
+```` js
+curl --location --request POST 'http://localhost:3000/api/gestion/update' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "email":"lgc.carlier@gmail.com",
+    "status":"Admin"
+}'
+````
 Réponse : 
 * "Utilisateur modifié !"
 * Status: 200 OK
