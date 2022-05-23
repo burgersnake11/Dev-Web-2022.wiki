@@ -86,6 +86,22 @@ Cette attaque repose dans le fait d'injecter du code coté client afin de récup
 
 L'une des contre-mesures que nous pouvons mettre en place est un outil similaire à `FailToBan`. En se renseignant un petit peu, nous nous sommes rendu comptes que du [code](https://medium.com/@animirr/brute-force-protection-node-js-examples-cd58e8bd9b8d) existait afin de se protéger de ce genre d'attaques désagréables.
 
+
+* Attaque Session side jacking : 
+
+Le but de ces attaques consistent à intercepter les cookies utilisateurs dans l'échange de paquet lors de l'authentification. Le moyen de contourner cette attaque réside dans l'utilisation de connexion SSL (secure sockets layer) ou TLS (Transport Layer Security). Il faut donc mettre le site en https afin de sécuriser les communications.
+
+* Attaque par Fixation de session : 
+
+Pour contrer cette attaque, nous pouvons intégrer des [frameworks](https://fr.acervolima.com/gestion-de-session-a-l-aide-du-module-de-session-express-dans-node-js/), au lieu d'inventer notre propre système de gestion.
+
+### Contre-mesures Frontend : 
+
+* Attaques XSS : 
+
+Pour se protéger des attaques XSS, nous pouvons restreindre la communication du serveur en HttpOnly, afin d'empêcher de pouvoir avoir accès aux cookies par des scripts côté client. Empêche l'injection de scripts Java dans le navigateur.
+
+
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ## Suivi de la sécurisation
