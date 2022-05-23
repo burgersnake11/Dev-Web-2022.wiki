@@ -80,6 +80,12 @@ Cette attaque repose dans le fait d'injecter du code coté client afin de récup
 
 ## Contre-mesures
 
+### Contre-mesures Backend : 
+
+* Attaques par force brutes : 
+
+L'une des contre-mesures que nous pouvons mettre en place est un outil similaire à `FailToBan`. En se renseignant un petit peu, nous nous sommes rendu comptes que du [code](https://medium.com/@animirr/brute-force-protection-node-js-examples-cd58e8bd9b8d) existait afin de se protéger de ce genre d'attaques désagréables.
+
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
 
 ## Suivi de la sécurisation
