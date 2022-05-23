@@ -6,15 +6,10 @@ Axios est une bibliothèque JavaScript fonctionnant comme un client HTTP. Elle p
 
 La structure du code est le suivant :
 
-`
-axios({
-
+`axios({
     method: 'post',
-
     url: 'url',
-
     data: mesDonnees
-
 })
 
 .then(function (reponse) {
