@@ -226,3 +226,17 @@ Si document publié :
 * Titre : "Qu'est-ce que le détournement de session et comment l'éviter ?"
 * consulté le : 23 mai 2022
 
+### Article 2 : 
+
+* [Complexité mot de passe](https://www.cnil.fr/fr/mot-de-passe)
+* écrit par : "?"
+* Titre : "Authentification par mot de passe : les mesures de sécurité élémentaires"
+* consulté le : 23 mai 2022
+
+### Article 3 : 
+
+* [Complexité mot de passe](https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords.)
+* écrit par : "?"
+* Titre : "NIST Password Guidelines: The New Requirements You Need to Know"
+* consulté le : 23 mai 2022
+
