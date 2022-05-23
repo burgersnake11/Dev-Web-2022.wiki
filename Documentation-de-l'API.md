@@ -12,42 +12,36 @@ Voir par exemple l'[API Github (ici, la partie concernant les issues)](https://d
 
 N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postman.  
 
-## Permet l'inscription et la connexion des utilisateurs
-* /user/signup
- > * post : enregistre sur la DB un nouveau compte
+## Permet l'inscription  des utilisateurs
+#### 1) post : enregistre sur la DB un nouveau compte (inscription) 
+ > * /user/signup
 
 Requète : POST
 
 Url : http://127.0.0.1:3000/api/user/signup
 
-* /user/login
+#### 2) post : compare les informations rentrées avec celles de la DB pour permettre la connexion
+> * /user/login
 
 Requète : POST 
 
-Url : http://127.0.0.1:3000/api/user/signup
-
- > * post : compare les informations rentrées avec celles présentes sur la DB pour permettre la connexion
+URL : http://127.0.0.1:3000/api/user/login
 
 ## Permet la gestion des fiches médicales ( enregistrement sur la DB et affichage)
 
-* /staff/fiches
-
-Requète : POST
-
-URL : http://127.0.0.1:3000/api/user/login
-
-
- > * post : enregistre les informations du formulaire rempli sur la DB
+#### 3) post : enregistre les informations du formulaire rempli sur la DB
+> * /staff/fiches
 
 Requète : POST
 
 Url : http://127.0.0.1:3000/api/staff/fiches
 
- > * get : permet l'affichage et le filtrage des informations des enfants présents sur la DB
+#### 4) get : permet l'affichage et le filtrage des informations des enfants présents sur la DB
+> * /staff/fiches
 
-Requète : 
+Requète : get
 
-Get URL : http://127.0.0.1:3000/api/staff/fiches
+Url : http://127.0.0.1:3000/api/staff/fiches
 
 Réponse :
 ```
@@ -105,8 +99,10 @@ Réponse :
 "payer": true
 }
 ```
-* /staff/paiement
- > * post : change la valeur de "Payer" dans la DB
+
+#### 5) post : change la valeur de "Payer" dans la DB
+
+> * /staff/paiement
 
 Requète : POST
 
@@ -114,8 +110,9 @@ URL : http://127.0.0.1:3000/api/staff/paiement
 
 ## Permet la gestion des comptes (changement de status et affichage)
 
-* /gestion/user
- > * get : permet l'affichage des comptes ainsi que la recherche d'un compte précis
+ #### 6) get : permet l'affichage des comptes ainsi que la recherche d'un compte précis
+
+> * /gestion/user
 
 Requète : GET 
 
@@ -134,8 +131,10 @@ Réponse :
 "__v": 0
 }
 ```
-* /gestion/update
- > * post : permet le changement de la valeur de "status" sur la DB
+
+ #### 7) post : permet le changement de la valeur de "status" sur la DB
+
+> * /gestion/update
 
 Requète : POST 
 
