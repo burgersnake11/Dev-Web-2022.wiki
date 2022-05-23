@@ -8,9 +8,11 @@ Jest a été créé en 2014 par Facebook et a été rendu open source. Ce dernie
 
 Il fonctionne aussi bien pour des tests backends que pour des test frontend. 
 
-Il s'installe très rapidement grâce à la commande ``npm install --save-dev jest``.
+Il s'installe très rapidement grâce à la commande `npm install --save-dev jest`.
 
 Cette libraire possède une vitesse d'exécution ultra rapide et est super facile d'utilisation.
+
+_[source]()_
 
 Cette librairie est relativement simple pour l'implémentation des tests. De plus, de nombreux autres modules sont ajoutable, afin de compléter ces derniers (exemple : [supertest](https://www.npmjs.com/package/supertest) qui permet de faire des tests sur l'url)
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
