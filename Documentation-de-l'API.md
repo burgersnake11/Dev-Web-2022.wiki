@@ -34,6 +34,61 @@ URL : http://127.0.0.1:3000/api/user/login
 
 Requète : POST
 
+Paramètres : 
+Name | Type| Se trouve dans| Obligatoire ou pas | Description|
+---|---|---|---|---|
+"nom_enfant" | string | body | obligatoire| Contient le nom de l'enfant
+"prenom_enfant" | string | body | obligatoire| Contient le prénom de l'enfant
+"adresse_enfant" | string | body | obligatoire| Contient l'adresse de l'enfant
+"ddn_enfant" | date  | body | obligatoire| Contient la date de naissance de l'enfant
+"numero_registre_enfant" | number | body | obligatoire| Contient le numéro de registre de l'enfant
+"facebook_autorisation" | boolean | body | obligatoire| Contient un booléen indiquant l'approbation concernant la publication de photo sur facebook
+"nom_resp_1" | string | body | Obligatoire| Contient le nom du premier responsable
+"adresse_resp_1" | string | body | Obligatoire| Contient l'adresse du premier responsable 
+"tel_resp_1" | number | body | obligatoire |Contient le numéro de téléphone du premier responsable
+"email_resp_1" | string | body | obligatoire |Contient l'email du premier responsable
+"nom_resp_2" | string | body | pas obligatoire |Contient le nom du deuxième responsable
+"adresse_resp_2" | string | body| pas obligatoire |Contient l'adresse du deuxième responsable
+"tel_resp_2" | number | body | pas  obligatoire | Contient le numéro de téléphone du deuxième responsable
+"email_resp_2" | string | body | pas  obligatoire |Contient l'émail du du deuxième responsable
+"tel_urgence" | number | body | obligatoire | Contient le numéro de téléphone d'urgence
+"tetanos" | boolean | body |  obligatoire | Contient un booléen indiquant si l'enfant s le tétanos ou non
+"groupe_sanguin" | boolean | body | obligatoire | Contient un string indiquant le groupe sanguin de l'enfant
+"protection_nuit" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant porte des protections de nuit ou non
+"peur_nuit" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a peur la nuit ou non
+"appareil_dentaire" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant porte un appareil dentaire ou non
+"appareil_auditif" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant porte un appareil auditif ou non
+"diabete" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant s le diabète ou non
+"maladie_cardiaque" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a une maladie cardiaque ou non
+"affection_peau" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a une affection de la peau ou non
+"somnambulisme" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant est atteint de somnambulisme ou non
+"insomnie" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a de l'insomnie ou non
+"incontinence" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a des incontinence ou non
+"eczema" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a de l'eczema ou non
+"asthme" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a de l'asthme ou non
+"sinusite" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a des sinusites ou non
+"bronchite" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a des bronchites ou non
+"saignement_nez" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a des saignements de nez ou non
+"maux_tete" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant à des maux de tête ou non
+"maux_ventre" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant à des maux de ventre ou non
+"constipation" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a des constipation ou non
+"diarrhee" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a des diarrhée ou non
+"vomissements" | boolean  | body | obligatoire | Contient un booléen indiquant si l'enfant a des vomissements ou non
+"mal_route" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a la mal de route ou non
+"acariens" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a des acariens ou non
+"pollen" | boolean | body |  obligatoire | Contient un booléen indiquant si l'enfant est allergique au pollen ou non
+"soleil" | boolean | body  | obligatoire | Contient un booléen indiquant si l'enfant est allergique au soleil ou non
+"maquillage" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant est allergique au maquillage ou non
+"savon" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant est allergique au savon ou non
+"poils_animaux" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant est allergique au poils d'animaux non
+"allergie_supplementaire" | boolean  | body | obligatoire | Contient un booléen indiquant si l'enfant a des allergies supplémentaires ou non
+"sais_nager" | string | body | obligatoire | Contient un string indiquant si le niveau de nage de l'enfant
+"sport_difficile" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant à le tétanos ou non
+"remarque_supplementaire" | string | body | obligatoire | Contient un string indiquant s'il y a des remarques supplémentaires
+"id_groupe" | number | body | obligatoire | Contient l'id du groupe de l'enfant
+"payer" | boolean | body | obligatoire | Contient un booléen indiquant si l'enfant a payé l'affiliation au patro ou non
+"id_parent" | string | body | obligatoire | Contient l'id du compte parent auquel il est relié
+
 Url : http://127.0.0.1:3000/api/staff/fiches
 
 #### 4) get : permet l'affichage et le filtrage des informations des enfants présents sur la DB
@@ -42,6 +97,13 @@ Url : http://127.0.0.1:3000/api/staff/fiches
 Requète : get
 
 Url : http://127.0.0.1:3000/api/staff/fiches
+
+Paramètres :
+ Name | Type| Se trouve dans| Description|
+---|---|---|---|
+"nom_de_la_maladie_choisie" | booléan | query| le paramètre prend le nom de la maladie sur laquelle filtrer la db
+"nom_de_l'allergie_choisie" | booléan | query| le paramètre prend le nom de l'allergie sur laquelle filtrer la db
+"recherche" | string | query | le paramètre est un string correspondant à la valeur rentrée dans la barre de recherche
 
 Réponse :
 ```
@@ -117,6 +179,10 @@ URL : http://127.0.0.1:3000/api/staff/paiement
 Requète : GET 
 
 Url : http://127.0.0.1:3000/api/gestion/users
+Paramètre : 
+Name | Type| Se trouve dans| Description|
+---|---|---|---|
+"recherche" | string | query | le paramètre est un string correspondant à la valeur rentrée dans la barre de recherche
 
 Réponse : 
 
