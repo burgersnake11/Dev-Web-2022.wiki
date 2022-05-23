@@ -20,11 +20,11 @@ De plus, les données doivent être crypté afin d'éviter qu'elles soient en br
 
 Les mots de passe que l'on autorise doivent contenir :
 
-_[8 caractaires minimums pour le mot de passe]_(https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords.)
+_[8 caractaires minimums pour le mot de passe](https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords.)_
 
 Cette norme a été déterminée par NIST (Nationnal Institute of Standart and Technology). Nous prendrons ça comme mesure minimum pour la réalisation de notre projet.
 
-Ce critaire va nous permettre de limiter les attaques **brut force ** contre notre site.
+Ce critaire va nous permettre de limiter les attaques * brut force * contre notre site.
 
 Une autre attaque a laquelle il faut faire attention est une attaque de [détournement de session](https://www.globalsign.com/fr/blog/session-detournement-comment-l-eviter)
 
