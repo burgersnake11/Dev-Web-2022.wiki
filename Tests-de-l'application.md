@@ -18,7 +18,10 @@ La structure d'un test avec Jest est la suivante:
 
 
 
-``describe('Nom du Test', () => {
+`
+
+
+describe('Nom du Test', () => {
 
     it('Description du Test',  () => {
 
@@ -28,7 +31,11 @@ La structure d'un test avec Jest est la suivante:
 
     });
 
-});``
+});
+
+
+
+`
 
 
 
