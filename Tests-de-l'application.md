@@ -104,10 +104,15 @@ Dans le second cas, nous utilisons une adresse email qui n'est pas enregistrée 
 
 ![resp auth](https://user-images.githubusercontent.com/64102236/169797872-05e22391-f5b0-4da7-a46d-e1413c619a7d.png)
 
+4) Connection réussi à la base de données : 
 
-Dans le second 
+![connection a la db test](https://user-images.githubusercontent.com/64102236/169798333-dfc9898f-e60d-4f44-b639-daca6c2d183f.png)
 
-4)
+Dans ce test ci, nous essayons de voir si avec les identifiants placer dans l'url menant à la base de données, nous avons un accès autorisé à cette dernière.
+
+![test result db connection](https://user-images.githubusercontent.com/64102236/169798583-9f4943d7-938b-4822-8056-57af6da9f599.png)
+
+  
 
 ## Tests end-to-end : Bilan 
 
