@@ -2,7 +2,7 @@
 
 Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/) afin de réaliser nos tests. 
 
-Qu'est ce que Jest?
+## Qu'est ce que Jest?
 
 Jest a été créé en 2014 par Facebook et a été rendu open source. Ce dernier est un librairie de test javascript dont la popularité ne fait que s'accroitre.
 
