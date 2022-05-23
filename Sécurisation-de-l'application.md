@@ -20,7 +20,7 @@ De plus, les données doivent être crypté afin d'éviter qu'elles soient en br
 
 Les mots de passe que l'on autorise doivent contenir :
 
-_[8 caractaires minimums pour le mot de passe](https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords.)_
+_[8 caractères minimums pour le mot de passe](https://www.auditboard.com/blog/nist-password-guidelines/#:~:text=Complex%20passwords%20are%20harder%20to,8-character%20minimum%20for%20passwords.)_
 
 Cette norme a été déterminée par NIST (Nationnal Institute of Standart and Technology). Nous prendrons ça comme mesure minimum pour la réalisation de notre projet.
 
@@ -30,9 +30,9 @@ Dans notre cas, ce dernier doit contenir une majuscule minimum, 12 caractères m
 
 Ce critère va nous permettre de limiter les attaques *force brute* contre notre site.
 
-Une autre attaque a laquelle il faut faire attention est une attaque de [détournement de session](https://www.globalsign.com/fr/blog/session-detournement-comment-l-eviter)
+Une autre attaque à laquelle il faut faire attention est une attaque de [détournement de session](https://www.globalsign.com/fr/blog/session-detournement-comment-l-eviter)
 
-Cette attaque vise à, comme son nom l'indique, détourné la session d'un utilisateur pour qu'un attaquant ai la session de l'utilisateur sous son contrôle. Ainsi, le pirate peut dérober un tas d'informations sur la victime.
+Cette attaque vise à, comme son nom l'indique, détourné la session d'un utilisateur pour qu'un attaquant ait la session de l'utilisateur sous son contrôle. Ainsi, le pirate peut dérober un tas d'informations sur la victime.
 
 * Il existe différente façon de réaliser des attaque de détournement de session : 
 
