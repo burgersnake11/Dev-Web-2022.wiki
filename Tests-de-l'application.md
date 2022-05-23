@@ -2,12 +2,25 @@
 
 Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/) afin de réaliser nos tests. 
 
+Qu'est ce que Jest?
+
+Jest a été créé en 2014 par Facebook et a été rendu open source. Ce dernier est un librairie de test javascript dont la popularité ne fait que s'accroitre.
+
+Il fonctionne aussi bien pour des tests backends que pour des test frontend. 
+
+Il s'installe très rapidement grâce à la commande ``npm install --save-dev jest``.
+
+Cette libraire possède une vitesse d'exécution ultra rapide et est super facile d'utilisation.
 
 Cette librairie est relativement simple pour l'implémentation des tests. De plus, de nombreux autres modules sont ajoutable, afin de compléter ces derniers (exemple : [supertest](https://www.npmjs.com/package/supertest) qui permet de faire des tests sur l'url)
 [Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
 
 
-Lors de l'implémentation du testing, nous avons établis un ordre de codage: Tester les fonctionnalités les plus importantes en prioritée.
+Lors de l'implémentation du testing, nous avons établis un ordre de codage: Tester les fonctionnalités les plus importantes se rapportant à des Users Story.
+
+Nous avons donc commencé par le User Story 1, étant la plus importante (Envoie de la fiche médicale à la base de données).
+
+Pour ce test d'intégration 
 
 
 # Tests unitaires : Bilan
