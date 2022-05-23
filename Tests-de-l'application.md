@@ -12,6 +12,14 @@ Il s'installe très rapidement grâce à la commande `npm install --save-dev jes
 
 Cette libraire possède une vitesse d'exécution ultra rapide et est super facile d'utilisation.
 
+la structure du fichier de test est la suivante : 
+
+![structure test](https://user-images.githubusercontent.com/64102236/169795533-0636749e-b2d5-445a-bb30-14098e53e39d.png)
+
+
+Pour lancer nos tests, nous tapons simplement la commande : `npm test` 
+
+Avec cette dernière, tous les tests dans ce dossier seront lancé, et les résultat affichés en console (photo dans la partie `api/staff/fiches`)
 
 La structure d'un test avec Jest est la suivante:
 
