@@ -16,16 +16,18 @@ N'hésitez pas à faire le lien entre votre documentation et vos tests sur Postm
 #### 1) post : enregistre sur la DB un nouveau compte (inscription) 
  > * /user/signup
 
-Requête : POST
+Requête : POST /user/signup
 
 Url : http://127.0.0.1:3000/api/user/signup
 
-Réponse :  "Utilisateur créé"
+Réponse :  
+* "Utilisateur créé"
+* Status: 200 OK
 
 #### 2) post : compare les informations rentrées avec celles de la DB pour permettre la connexion
 > * /user/login
 
-Requête : POST 
+Requête : POST /user/login
 
 URL : http://127.0.0.1:3000/api/user/login
 
@@ -33,12 +35,14 @@ Réponse :
 * En cas de bon fonctionnement : "Connexion réussie"
 * Dans le cas d'un mauvais email rentré : "Utilisateur non trouvé"
 * Dans le cas d'un mauvais mot de passe rentré : "Mot de passe incorrect" 
+* Status: 200 OK
+* Status: 404 Not Found
 ## Permet la gestion des fiches médicales ( enregistrement sur la DB et affichage)
 
 #### 3) post : enregistre les informations du formulaire rempli sur la DB
 > * /staff/fiches
 
-Requète : POST
+Requète : POST /staff/fiches
 
 Paramètres : 
 Name | Type| Se trouve dans| Obligatoire ou pas | Description|
@@ -97,11 +101,13 @@ Name | Type| Se trouve dans| Obligatoire ou pas | Description|
 
 Url : http://127.0.0.1:3000/api/staff/fiches
 
-Réponse : "Enfant créé"
+Réponse : 
+* "Enfant créé"
+* Status: 200 OK
 #### 4) get : permet l'affichage et le filtrage des informations des enfants présents sur la DB
 > * /staff/fiches
 
-Requète : get
+Requète : get /staff/fiches
 
 Paramètres :
  Name | Type| Se trouve dans| Description|
@@ -168,24 +174,26 @@ Réponse :
 "payer": true
 }
 ```
-
+* Status: 200 OK
 #### 5) post : change la valeur de "Payer" dans la DB
 
 > * /staff/paiement
 
-Requète : POST
+Requète : POST /staff/paiement
 
 URL : http://127.0.0.1:3000/api/staff/paiement
 
-Réponse : "Statut du paiment changé"
-
+Réponse : 
+* "Statut du paiment changé"
+* Status: 200 OK
+* Status: 404 Not Found
 ## Permet la gestion des comptes (changement de status et affichage)
 
  #### 6) get : permet l'affichage des comptes ainsi que la recherche d'un compte précis
 
 > * /gestion/user
 
-Requète : GET 
+Requète : GET /gestion/user
 
 Url : http://127.0.0.1:3000/api/gestion/users
 Paramètre : 
@@ -206,14 +214,17 @@ Réponse :
 "__v": 0
 }
 ```
-
+* Status: 200 OK
  #### 7) post : permet le changement de la valeur de "status" sur la DB
 
 > * /gestion/update
 
-Requète : POST 
+Requète : POST /gestion/update
 
 URL : http://127.0.0.1:3000/api/gestion/update
 
-Réponse : "Utilisateur modifié !"
+Réponse : 
+* "Utilisateur modifié !"
+* Status: 200 OK
+* Status: 404 Not Found
 
