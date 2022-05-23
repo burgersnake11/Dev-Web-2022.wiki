@@ -21,7 +21,7 @@ La structure d'un test avec Jest est la suivante:
 
             'Code du test
 
-            expect('Résultat du Test');
+            expect('Résultat attendu du Test');
 
         });
 
