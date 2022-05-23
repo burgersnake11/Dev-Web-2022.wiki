@@ -62,9 +62,25 @@ Intégration : backend et database
 ## Le test "staff.test.js" : 
 - Ce fichier de test teste :
 
-que l'adresse email soit bien une adresse email valide, avec un @ et un nom de domaine après le '.'
+1) que l'adresse email soit bien une adresse email valide, avec un @ et un nom de domaine après le '.'
 
 ![test email](https://user-images.githubusercontent.com/64102236/169709854-c84454e7-b7e7-49e1-9fc7-b5fe8fa5ad9e.png)
+
+Pour se faire, nous avons utilisé la librairie rejexEmail qui analyse la string placée en paramètre et nous informe si la string est un email ou non (avec les conditions sitées plus haut.)
+
+
+2) que nous parvenons bien à nous connecter à la base de données sur base d'une adresse email possédant un compte et avec son mot de passe s'y rapportant. 
+
+Requête pour la route `POST api/staff/fiches` : 
+
+On désire ajouter une fiche médicale complétée sur la base de données : 
+
+![test account](https://user-images.githubusercontent.com/64102236/169794580-0cc12cd1-6346-4881-8d2f-a921c9787ff2.png)
+
+
+Paramètres envoyés : 
+
+![fiches médicales](https://user-images.githubusercontent.com/64102236/169794818-d56e6559-be76-4cfb-8c8d-785a479102f1.png)
 
 
 ## Tests end-to-end : Bilan 
