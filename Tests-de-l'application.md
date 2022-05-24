@@ -1,6 +1,6 @@
 # Présentation globale des tests
 
-Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/) afin de réaliser nos tests. 
+Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/). 
 
 ## Qu'est ce que Jest?
 
