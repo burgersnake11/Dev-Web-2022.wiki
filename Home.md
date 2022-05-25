@@ -135,6 +135,14 @@ Pour voir le status des fichiers dans le repo :
 
 `git status`
 
+Le worckflow utilisé dans le cadre de ce projet est le suivant : 
+
+![workflow github](https://user-images.githubusercontent.com/64102236/170213208-c11c8673-84a3-406a-9a6d-99f260a6f96f.png)
+
+Chaque semaine, le groupe prend le code disponible sur la branche production du github et le pull sur son pc. Ainsi, chaque membre du groupe à la même base pour commencer l'implémentation des fonctionnalitées du site. Chaque dimanche, le code est mis en commun sur la branche production afin de repartir sur une même base.
+
+Durant les scéances de travail et d'avancement, chaque membre du groupe dispose d'une branche personnelle, servant à pouvoir push son travail ayant été effectué avant la mise en commun.
+
 ## Gestionnaire de tâches
 
 On a commencé le projet en utilisant Trello pour s'organiser, on avait écrit toutes nos User Stories dedans et nous les avons trier selon les utilisateurs pour qui la User Story (US) était utile. 
