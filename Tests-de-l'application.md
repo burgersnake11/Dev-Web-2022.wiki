@@ -212,7 +212,7 @@ Je me suis occupé à tester de nombreuses routes backend de l'api. J'ai testé 
 | --- | --- |
 | ![image](https://user-images.githubusercontent.com/75644069/170500036-0ecbeeb3-d39b-41c8-8722-6946dbc45b4b.png)| ![image](https://user-images.githubusercontent.com/75644069/170500083-0c9ebcf6-0808-48dd-9dfe-2692cf1d8b1c.png)|
 
-### Postapi/auth/login : 
+### Post /api/auth/login : 
 
 | input | output |
 | --- | --- |
