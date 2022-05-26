@@ -183,36 +183,36 @@ Le test concernant la User Story 1 me semblait important, c'est la base du proje
 
 Je me suis occupé à tester de nombreuses routes backend de l'api. J'ai testé les routes suivantes : 
 
-* Get http://127.0.0.1:3000/api/staff/fiches
-* Get http://localhost:3000/api/gestion/users
-* Post http://localhost:3000/api/gestion/update
-* Post http://127.0.0.1:3000/api/auth/signup
-* Post http://127.0.0.1:3000/api/auth/login
+* Get /api/staff/fiches
+* Get /api/gestion/users
+* Post /api/gestion/update
+* Post /api/auth/signup
+* Post /api/auth/login
 
-### Get http://127.0.0.1:3000/api/staff/fiches : 
+### Get /api/staff/fiches : 
 | input | output |
 | --- | --- |
 | none | ![image](https://user-images.githubusercontent.com/75644069/170499261-d1851c2c-b9a7-4526-8a39-818eda6531a7.png) |
 
-### Get http://localhost:3000/api/gestion/users : 
+### Get /api/gestion/users : 
 
 | input | output |
 | --- | --- |
 | none | ![image](https://user-images.githubusercontent.com/75644069/170499466-1f9d1c48-b031-4b1e-bb08-f0dbffbeac4b.png)|
 
-### Post http://localhost:3000/api/gestion/update : 
+### Post /api/gestion/update : 
 
 | input | output |
 | --- | --- |
 | ![image](https://user-images.githubusercontent.com/75644069/170499796-c68ab1cb-6b47-4728-9977-880511910792.png) | ![image](https://user-images.githubusercontent.com/75644069/170499857-f19cd6f8-db16-4f0b-bd3b-8ae992fe5047.png)|
 
-### Post http://127.0.0.1:3000/api/auth/signup : 
+### Post /api/auth/signup : 
 
 | input | output |
 | --- | --- |
 | ![image](https://user-images.githubusercontent.com/75644069/170500036-0ecbeeb3-d39b-41c8-8722-6946dbc45b4b.png)| ![image](https://user-images.githubusercontent.com/75644069/170500083-0c9ebcf6-0808-48dd-9dfe-2692cf1d8b1c.png)|
 
-### Post http://127.0.0.1:3000/api/auth/login : 
+### Postapi/auth/login : 
 
 | input | output |
 | --- | --- |
