@@ -42,15 +42,15 @@ Github projet n'a pas été un outil réellement important. Ayant des membres du
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Logan Carlier | Leclercq Mathieu | ...| 
+| Type de tâche | Logan Carlier | Leclercq Mathieu | Guiot Louis |...| 
 |---------------|------------|------------|----|
-| Apprentissage |      15h   | 17 h       |    |
-| Rédaction US  |      2h    | 2 h       |    |
-| Implem US     |      67h   | 58 h       |    |
-| Tâche techn.  |      6h   | 8 h       |    |
-| Wiki          |      10h   | 19h         |    |
+| Apprentissage |      15h   | 17 h       |  14h  |
+| Rédaction US  |      2h    | 2 h       |  3h  |
+| Implem US     |      67h   | 58 h       |  49h  |
+| Tâche techn.  |      6h   | 8 h       |  7h  |
+| Wiki          |      10h   | 19h         | 20h   |
 | ...           |      ...   | ...        |    |
-| **Total**     |   **99h56** |**104h09**    |    |
+| **Total**     |   **99h56** |**104h09**    | **93h06**   |
 
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
