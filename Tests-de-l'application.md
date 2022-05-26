@@ -59,7 +59,7 @@ Pour ce test d'intégration
 
 ## Calculer l'âge
 
-1) Calculer l'âge que l'enfant avait en début d'année patro : 
+Calculer l'âge que l'enfant avait en début d'année patro : 
 
 ![image](https://user-images.githubusercontent.com/71380249/170506004-a64238bc-49b4-49ff-8e64-f9b962af00fc.png)
 
@@ -74,7 +74,7 @@ Input | Output
 
 ## Assigner un groupe
 
-2) Assigner un id de groupe à l'enfant sur base de son âge en début d'année patro : 
+Assigner un id de groupe à l'enfant sur base de son âge en début d'année patro : 
 
 ![image](https://user-images.githubusercontent.com/71380249/170506059-a25d0802-29fa-42c7-ad3c-690eb23af948.png)
 
@@ -302,5 +302,5 @@ recherche=test&insomnie=true | ![image](https://user-images.githubusercontent.co
 
 Pour les tests des fonctions je me suis servi de la librairie `supertest` qui offre des fonctionnalités de test
 
-* Fonction calculerAge()(https://github.com/burgersnake11/Dev-Web-2022/wiki/Tests-de-l'application#calculer-l%C3%A2ge) 
-* Fonction creerId()()
+* Fonction [calculerAge()](https://github.com/burgersnake11/Dev-Web-2022/wiki/Tests-de-l'application#calculer-l%C3%A2ge) 
+* Fonction [creerId()](https://github.com/burgersnake11/Dev-Web-2022/wiki/Tests-de-l'application#calculer-l%C3%A2ge)
