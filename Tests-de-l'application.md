@@ -57,6 +57,8 @@ Pour ce test d'intégration
 
 # Tests unitaires : Bilan
 
+## Calculer l'âge
+
 1) Calculer l'âge que l'enfant avait en début d'année patro : 
 
 ![image](https://user-images.githubusercontent.com/71380249/170506004-a64238bc-49b4-49ff-8e64-f9b962af00fc.png)
@@ -69,6 +71,8 @@ Input | Output
 2015-01-11 | 6
 
 ![image](https://user-images.githubusercontent.com/71380249/170505653-2a8aa4ba-36ff-462b-b6cb-8436b594569e.png)
+
+## Assigner un groupe
 
 2) Assigner un id de groupe à l'enfant sur base de son âge en début d'année patro : 
 
