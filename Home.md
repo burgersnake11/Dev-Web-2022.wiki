@@ -143,6 +143,9 @@ Chaque semaine, le groupe prend le code disponible sur la branche production du 
 
 Durant les scéances de travail et d'avancement, chaque membre du groupe dispose d'une branche personnelle, servant à pouvoir push son travail ayant été effectué avant la mise en commun.
 
+
+Nous avons définit notre workflow de la manière suivante : Nous sommes repartit du MVP en le mettant dans la branche `main`. Quand une personne développe une nouvelle fonctionnalité du projet, ce dernier crée une nouvelle branche pendant le développement, et sauve tous son code sur cette branche. Une fois que la fonctionnalité est développée, il l'ajoute à la branche main du projet, venant ainsi compléter le MVP en se rapprochant du projet final.
+
 ## Gestionnaire de tâches
 
 On a commencé le projet en utilisant Trello pour s'organiser, on avait écrit toutes nos User Stories dedans et nous les avons trier selon les utilisateurs pour qui la User Story (US) était utile. 
