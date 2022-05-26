@@ -295,3 +295,8 @@ recherche=test | ![image](https://user-images.githubusercontent.com/71380249/170
 Input | Output
 --- | ---
 recherche=test&insomnie=true | ![image](https://user-images.githubusercontent.com/71380249/170508819-2b03d696-2b1c-448f-9a53-2136ea5cfd80.png)
+
+Pour les tests des fonctions je me suis servi de la librairie `supertest` qui offre des fonctionnalités de test
+
+* Fonction calculerAge()() 
+* Fonction creerId()()
