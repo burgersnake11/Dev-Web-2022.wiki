@@ -61,3 +61,19 @@ Le début de réalisation de cette User Story était compliquée avec FastAPI. P
 ### Conclusion
 
 Cette User story est la base de notre projet. En travaillant dessus, j'ai pu me rendre compte de la complexité pour réaliser un site internet, et j'ai beaucoup appris en programmant.
+
+## Bilan [Louis Guiot]
+
+[US01](https://github.com/burgersnake11/Dev-Web-2022/wiki/US04-:-En-tant-que-trésorier,-j'aimerais-pouvoir-valider-le-compte-d'un-enfant-si-le-payement-a-été-effectué-afin-que-ce-dernier-soit-officiellement-membre-du-patro.)
+
+### Qualité de la réalisation
+
+L'implémentation de cette User story est complète et fonctionnelle. L'utilisation de la fonctionnalité permettant de changer le statut du champs payer est instinctive. Il suffit de cocher ou de décocher une case pour indiquer si l'enfant a payé l'affiliation ou non.
+
+### Difficultés rencontrées
+
+L'implémentation de cette User story n'a pas été très facile, j'ai eu des problèmes lors de l'envoie des données à changer sur la DB. Pour régler le problème, j'ai du inclure une colonne id dans mon tableau me permettant d'aller rechercher l'ID sur la DB de l'élément à changer. J'ai aussi eu du mal lors de l'actualisation de la page une fois le changement de statut effectué. Le problème a été résolu en appelant la fonction d'initialisation de la page à la fin de la manipulation.
+
+### Conclusion
+
+Cette User Story est importante pour les clients. Elle leur permettra de gérer facilement l'affiliation des enfants au patro. Malgré les quelques problèmes rencontrés, je suis satisfais du travail réalisé. 
