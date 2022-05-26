@@ -137,12 +137,7 @@ Pour voir le status des fichiers dans le repo :
 
 Le worckflow utilisé dans le cadre de ce projet est le suivant : 
 
-![workflow github](https://user-images.githubusercontent.com/64102236/170213208-c11c8673-84a3-406a-9a6d-99f260a6f96f.png)
-
-Chaque semaine, le groupe prend le code disponible sur la branche production du github et le pull sur son pc. Ainsi, chaque membre du groupe à la même base pour commencer l'implémentation des fonctionnalitées du site. Chaque dimanche, le code est mis en commun sur la branche production afin de repartir sur une même base.
-
-Durant les scéances de travail et d'avancement, chaque membre du groupe dispose d'une branche personnelle, servant à pouvoir push son travail ayant été effectué avant la mise en commun.
-
+![image](https://user-images.githubusercontent.com/75644069/170504145-0504ab50-4372-4ed7-b9cc-8d300cb5078e.png)
 
 Nous avons définit notre workflow de la manière suivante : Nous sommes repartit du MVP en le mettant dans la branche `main`. Quand une personne développe une nouvelle fonctionnalité du projet, ce dernier crée une nouvelle branche pendant le développement, et sauve tous son code sur cette branche. Une fois que la fonctionnalité est développée, il l'ajoute à la branche main du projet, venant ainsi compléter le MVP en se rapprochant du projet final.
 
