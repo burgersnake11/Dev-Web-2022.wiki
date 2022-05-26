@@ -1,6 +1,6 @@
 # Présentation globale des tests
 
-Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/). 
+Pour la réalisation des tests, nous utilisons la librairie [Jest](https://jestjs.io/fr/). Nous utilisons aussi Postman pour faire des test d'intégrations sur la DB.
 
 ## Qu'est ce que Jest?
 
@@ -44,7 +44,9 @@ Pour nos tests, nous avons également utilisé ThunderClient, qui fonctionne com
 
 ![thunderclient](https://user-images.githubusercontent.com/64102236/169792564-881c7ef2-4c41-4c02-b0d9-941a067947e3.png)
 
+## L'utilisation de Postman.
 
+Postman est une plateforme permettant de tester les api. Pour tester l'api, il nous suffit de cliquer sur l'onglet test. Une fois sur l'onglet test, on sait faire des requêtes sur l'api et ainsi tester les réponses de celle-ci. On a la possibilité de vérifier les valeurs des éléments composant la réponse, le statuts de la réponse. 
 
 Lors de l'implémentation du testing, nous avons établis un ordre de codage: Tester les fonctionnalités les plus importantes se rapportant aux Users Story principales.
 
@@ -65,7 +67,7 @@ Pour ce test d'intégration
 
 # Tests d'intégration : Bilan 
 
-Intégration : backend et database
+### Intégration : backend et database avec jest
 
 ## Le test "staff.test.js" : 
 - Ce fichier de test teste :
@@ -112,7 +114,44 @@ Dans ce test ci, nous essayons de voir si avec les identifiants placer dans l'ur
 
 ![test result db connection](https://user-images.githubusercontent.com/64102236/169798583-9f4943d7-938b-4822-8056-57af6da9f599.png)
 
-  
+### Intégration : backend et database avec Postman
+
+1) Récupérer les informations de toutes les fiches médicales présentes sur la DB :  
+
+Pour ce test, nous effectuons une requête GET à l'URL backend suivant : http://127.0.0.1:3000/api/staff/fiches et nous vérifions le statut et le contenu de la réponse. 
+
+![image](https://user-images.githubusercontent.com/75644069/170494692-850c0645-ca6a-417d-b93f-7af4dec34bcf.png)
+
+![image](https://user-images.githubusercontent.com/75644069/170494775-4c653a76-aa40-4c15-9e17-d39fca321a1a.png)
+
+![image](https://user-images.githubusercontent.com/75644069/170494669-343e7f73-d88a-4701-9495-f80e63fd9613.png)
+
+2) Récupérer les informations de tous les user présents sur la DB :
+
+Pour ce test, nous effectuons une requête GET à l'URL backend suivant : http://127.0.0.1:3000/api/staff/fiches et nous vérifions le statut et le contenu de la réponse. 
+
+![image](https://user-images.githubusercontent.com/75644069/170495182-8f342cbd-3143-4086-b471-fe8318429c59.png)
+
+![image](https://user-images.githubusercontent.com/75644069/170495210-c04c7721-a4bf-44aa-ae6f-24238362dbc0.png)
+
+3) Changer le statuts du champs payer dans la DB : 
+
+Pour ce test, nous effectuons une requête GET à l'URL backend suivant : http://localhost:3000/api/gestion/users afin de récupérer les informations sur les User stockées sur la DB. Ensuite, nous vérifions la valeur du champs payer et le statut de la réponse.
+
+![image](https://user-images.githubusercontent.com/75644069/170495600-1648a8d3-1e0a-4828-859b-e6a313ab765f.png)
+
+4) Inscrire un user sur la DB : 
+
+Pour ce test, nous effectuons une requête GET à l'URL backend suivant : http://localhost:3000/api/gestion/users afin de récupérer les informations sur les User stockées sur la DB. Ensuite, nous vérifions la valeur du champs email du dernier user rentré sur la DB et le statut de la réponse.
+
+![image](https://user-images.githubusercontent.com/75644069/170496597-76baaa7b-cfca-4513-b86f-d861d10695e3.png)
+
+5) Se connecter en tant que user : 
+
+Pour ce test, nous effectuons une requête GET à l'URL backend suivant : http://localhost:3000/api/gestion/users afin de récupérer les informations sur les User stockées sur la DB. Ensuite, nous vérifions la valeur du champs email sur la DB et le statut de la réponse.
+
+![image](https://user-images.githubusercontent.com/75644069/170497207-4c1e2a59-e1a2-4865-a89b-55f5e1f750e1.png)
+
 
 ## Tests end-to-end : Bilan 
 
@@ -140,6 +179,44 @@ La rédaction d'un teste ne divers pas, juste le code à exécuter n'est pas le 
 
 Le test concernant la User Story 1 me semblait important, c'est la base du projet et est élémentaire d'être testée. Pour ce faire, il suffit de créer une fiche médicale d'un enfant, et de constater si le valeur de retour http est bien 201 (contenu crée) comme on s'attend a recevoir lors de la création d'un élément.
 
+## Louis
+
+Je me suis occupé à tester de nombreuses routes backend de l'api. J'ai testé les routes suivantes : 
+
+* Get http://127.0.0.1:3000/api/staff/fiches
+* Get http://localhost:3000/api/gestion/users
+* Post http://localhost:3000/api/gestion/update
+* Post http://127.0.0.1:3000/api/auth/signup
+* Post http://127.0.0.1:3000/api/auth/login
+
+### Get http://127.0.0.1:3000/api/staff/fiches : 
+| input | output |
+| --- | --- |
+| none | ![image](https://user-images.githubusercontent.com/75644069/170499261-d1851c2c-b9a7-4526-8a39-818eda6531a7.png) |
+
+## Get http://localhost:3000/api/gestion/users : 
+
+| input | output |
+| --- | --- |
+| none | ![image](https://user-images.githubusercontent.com/75644069/170499466-1f9d1c48-b031-4b1e-bb08-f0dbffbeac4b.png)|
+
+## Post http://localhost:3000/api/gestion/update : 
+
+| input | output |
+| --- | --- |
+| ![image](https://user-images.githubusercontent.com/75644069/170499796-c68ab1cb-6b47-4728-9977-880511910792.png) | ![image](https://user-images.githubusercontent.com/75644069/170499857-f19cd6f8-db16-4f0b-bd3b-8ae992fe5047.png)|
+
+## Post http://127.0.0.1:3000/api/auth/signup : 
+
+| input | output |
+| --- | --- |
+| ![image](https://user-images.githubusercontent.com/75644069/170500036-0ecbeeb3-d39b-41c8-8722-6946dbc45b4b.png)| ![image](https://user-images.githubusercontent.com/75644069/170500083-0c9ebcf6-0808-48dd-9dfe-2692cf1d8b1c.png)|
+
+## Post http://127.0.0.1:3000/api/auth/login : 
+
+| input | output |
+| --- | --- |
+| ![image](https://user-images.githubusercontent.com/75644069/170500242-f5d10aad-42c0-4849-a644-2dee7254a67a.png)| ![image](https://user-images.githubusercontent.com/75644069/170500286-74761e72-69e3-4034-8e42-4fda473f557b.png)|
 
 [Lien vers le code de test produit par l'étudiant]
 [Tableau de valeurs input/output utilisés pour chaque test]
