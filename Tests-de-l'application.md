@@ -57,6 +57,34 @@ Pour ce test d'intégration
 
 # Tests unitaires : Bilan
 
+1) Calculer l'âge que l'enfant avait en début d'année patro : 
+
+![image](https://user-images.githubusercontent.com/71380249/170506004-a64238bc-49b4-49ff-8e64-f9b962af00fc.png)
+
+Pour ce test, nous effectuons un calcul de l'âge qu'avait l'enfant en début d'année patro sur base de ce que rentre l'utilisateur sur le formulaire.
+
+Input | Output
+--- | ---
+2005-08-09 | 16
+2015-01-11 | 6
+
+![image](https://user-images.githubusercontent.com/71380249/170505653-2a8aa4ba-36ff-462b-b6cb-8436b594569e.png)
+
+2) Assigner un id de groupe à l'enfant sur base de son âge en début d'année patro : 
+
+![image](https://user-images.githubusercontent.com/71380249/170506059-a25d0802-29fa-42c7-ad3c-690eb23af948.png)
+
+Pour ce test, nous créons un id_groupe sur base de l'âge que nous a renvoyé la fonction CalculerAge()
+
+Input | Output
+--- | ---
+16 | id_groupe = 4
+6 | id_groupe = 0
+
+![image](https://user-images.githubusercontent.com/71380249/170506614-4527984f-10cb-4bc6-85d7-33797d72d3fc.png)
+
+![image](https://user-images.githubusercontent.com/71380249/170506764-8eb6f5d3-05f7-42e3-b9cb-6895d9f6f7ff.png)
+
 [A indiquer : 
 - le nombre de test, 
 - la méthodologie pour le choix des valeurs d'input, 
@@ -152,6 +180,23 @@ Pour ce test, nous effectuons une requête GET à l'URL backend suivant : http:/
 
 ![image](https://user-images.githubusercontent.com/75644069/170497207-4c1e2a59-e1a2-4865-a89b-55f5e1f750e1.png)
 
+6) Récupérer les fiches médicales sur base d'une maladie/allergie : 
+
+Pour ce test, nous effectuons un requête GET à l'URL suivante : http://localhost:3000/api/staff/fiches?(param)=true afin de récupérer les informations sur les fiches ayant une maladie/allergie(param) donnée. Ensuite, nous vérifions si les fiches récupérées présentent bien le paramètre donné.
+
+![image](https://user-images.githubusercontent.com/71380249/170501967-6c1163d3-5034-4330-bd7f-9f2c4f43893b.png)
+
+7) Récupérer les fiches médicales sur base d'une recherche : 
+
+Pour ce test, nous effectuons un requête GET à l'URL suivante : http://localhost:3000/api/staff/fiches?recherche=(param) afin de récupérer les informations sur les fiches ayant le nom ou le prénom contenant la recherche. Ensuite, nous vérifions si les fiches récupérées présentent bien la recherche donnée.
+
+![image](https://user-images.githubusercontent.com/71380249/170503034-4855cdef-a2d3-4cfc-a16f-d6cf7c5197e4.png)
+
+8) Récupérer les fiches médicales sur base d'une recherche et d'une maladie/allergie : 
+
+Pour ce test, nous effectuons un requête GET à l'URL suivante : http://localhost:3000/api/staff/fiches?recherche=(param1)&(param2)=true afin de récupérer les informations sur les fiches ayant le nom ou le prénom contenant la recherche et une maladie/allergie(param2) donnée. Ensuite, nous vérifions si les fiches récupérées présentent bien la recherche et la maladie/allergie donnée.
+
+![image](https://user-images.githubusercontent.com/71380249/170503123-038fb1eb-50f1-4faf-bb3e-afe10b265683.png)
 
 ## Tests end-to-end : Bilan 
 
@@ -221,3 +266,32 @@ Je me suis occupé à tester de nombreuses routes backend de l'api. J'ai testé 
 [Lien vers le code de test produit par l'étudiant]
 [Tableau de valeurs input/output utilisés pour chaque test]
 
+##Mathieu
+
+Je me suis occupé de tester des routes backend et des fonctions importantes : 
+
+*Get /api/staff/fiches?(maladie/allergie)=true
+*Get /api/staff/fiches?recherche=(param)
+*Get /api/staff/fiches?recherche=(param)&(maladie/allergie)=true
+* Fonction calculerAge()
+* Fonction creerId()
+
+Pour les tests des routes, je me suis servi de Postman qui me permet de faire des requêtes sur l'API + DB et permet aussi de faire des tests sur base de la réponse : 
+
+### Get /api/staff/fiches?(maladie/allergie)=true
+
+Input | Output
+--- | ---
+somnambulisme=true | ![image](https://user-images.githubusercontent.com/71380249/170508228-15dcea9e-6513-4314-91d2-b5f27da3860f.png)
+
+### Get /api/staff/fiches?recherche=(param)
+
+Input | Output
+--- | ---
+recherche=test | ![image](https://user-images.githubusercontent.com/71380249/170508510-f79a60b3-44fc-49f5-a2f5-dbe3e833fae4.png)
+
+### Get /api/staff/fiches?recherche=(param)&(maladie/allergie)=true
+
+Input | Output
+--- | ---
+recherche=test&insomnie=true | ![image](https://user-images.githubusercontent.com/71380249/170508819-2b03d696-2b1c-448f-9a53-2136ea5cfd80.png)
