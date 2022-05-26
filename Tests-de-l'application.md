@@ -48,7 +48,7 @@ Pour nos tests, nous avons également utilisé ThunderClient, qui fonctionne com
 
 Lors de l'implémentation du testing, nous avons établis un ordre de codage: Tester les fonctionnalités les plus importantes se rapportant aux Users Story principales.
 
-Nous avons donc commencé par le User Story 1, étant la plus importante (Envoie de la fiche médicale à la base de données).
+Nous avons donc commencé par le User Story 1, étant la plus importante (Envoi de la fiche médicale à la base de données).
 
 Pour ce test d'intégration 
 
