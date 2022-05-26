@@ -64,7 +64,7 @@ Cette User story est la base de notre projet. En travaillant dessus, j'ai pu me 
 
 ## Bilan [Louis Guiot]
 
-[US01](https://github.com/burgersnake11/Dev-Web-2022/wiki/US04-:-En-tant-que-trésorier,-j'aimerais-pouvoir-valider-le-compte-d'un-enfant-si-le-payement-a-été-effectué-afin-que-ce-dernier-soit-officiellement-membre-du-patro.)
+[US04](https://github.com/burgersnake11/Dev-Web-2022/wiki/US04-:-En-tant-que-trésorier,-j'aimerais-pouvoir-valider-le-compte-d'un-enfant-si-le-payement-a-été-effectué-afin-que-ce-dernier-soit-officiellement-membre-du-patro.)
 
 ### Qualité de la réalisation
 
