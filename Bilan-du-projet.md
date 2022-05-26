@@ -44,13 +44,13 @@ Github projet n'a pas été un outil réellement important. Ayant des membres du
 
 | Type de tâche | Logan Carlier | Etudiant 2 | ...| 
 |---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
+| Apprentissage |      15h   | 35 h       |    |
+| Rédaction US  |      2h    | 10 h       |    |
+| Implem US     |      77h   | 20 h       |    |
+| Tâche techn.  |      6h   | 30 h       |    |
 | Wiki          |      10h   | 5h         |    |
 | ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| **Total**     |   **99h56** |**130h**    |    |
 
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
