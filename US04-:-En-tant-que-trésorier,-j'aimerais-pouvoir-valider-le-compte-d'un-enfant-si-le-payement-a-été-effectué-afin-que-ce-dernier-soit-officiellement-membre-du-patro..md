@@ -17,17 +17,9 @@ Cette US donne un outil au trésorier pour contrôler les demandes d'affiliation
 
 ## Validations fonctionnelles spécifiques à la US
 
-* Le trésorier à un onglet "En attente" sur son workboard
-
-* Le trésorier à accès aux noms des enfants (dont l'inscription est en attente)
+* Le trésorier à accès aux noms des enfants 
 
 * Le trésorier peut cocher chaque "étiquette" (cfr image plus bas)
-
-* Le trésorier peut valider à l'aide d'un bouton en bas de page pour retirer les noms de ceux qui sont en ordre
-
-* Le trésorier verra continuellement les différents onglets de son workboard en en-tête et pourra donc accéder à tout moment à l'onglet "En Attente".
-
-* Lorsque le trésorier aura cliqué sur le bouton de validation et que l'enregistrement en base de donnée s'est bien passé, un pop-up avec un fond vert apparaitra en bas de page pour lui dire que les enfants ont changé de statut en base de donnée (ex: Vos choix ont été enregistrés !).
 
 ## Validations génériques
 
