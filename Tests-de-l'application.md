@@ -303,4 +303,4 @@ recherche=test&insomnie=true | ![image](https://user-images.githubusercontent.co
 Pour les tests des fonctions je me suis servi de la librairie `supertest` qui offre des fonctionnalités de test
 
 * Fonction [calculerAge()](https://github.com/burgersnake11/Dev-Web-2022/wiki/Tests-de-l'application#calculer-l%C3%A2ge) 
-* Fonction [creerId()](https://github.com/burgersnake11/Dev-Web-2022/wiki/Tests-de-l'application#calculer-l%C3%A2ge)
+* Fonction [creerId()](https://github.com/burgersnake11/Dev-Web-2022/wiki/Tests-de-l'application#assigner-un-groupe)
