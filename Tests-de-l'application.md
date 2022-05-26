@@ -270,9 +270,9 @@ Je me suis occupé à tester de nombreuses routes backend de l'api. J'ai testé 
 
 Je me suis occupé de tester des routes backend et des fonctions importantes : 
 
-*Get /api/staff/fiches?(maladie/allergie)=true
-*Get /api/staff/fiches?recherche=(param)
-*Get /api/staff/fiches?recherche=(param)&(maladie/allergie)=true
+* Get /api/staff/fiches?(maladie/allergie)=true
+* Get /api/staff/fiches?recherche=(param)
+* Get /api/staff/fiches?recherche=(param)&(maladie/allergie)=true
 * Fonction calculerAge()
 * Fonction creerId()
 
