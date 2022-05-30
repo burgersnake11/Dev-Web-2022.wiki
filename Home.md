@@ -22,7 +22,7 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill) (pour l'instant indisponible)
+[Accès au site du projet](http://176.96.231.165)
 
 
 
