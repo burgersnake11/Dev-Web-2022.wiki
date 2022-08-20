@@ -6,21 +6,21 @@
 
  
 
-Le backend : 
+* Le backend : 
 
-Le backend est un élément important pour notre site. C'est lui qui fait le relais entre le frontend et la base de données. Dès lors, si ce dernier n’est pas sécurisé, beaucoup d’intrusions sont possibles. Cette partie du site est invisible par les utilisateurs mais ce sera cette partie qui aura le plus de vérification des entrées et des sorties. CORS est également une autre chose pour laquelle nous devons faire attention lors de la sécurisation de notre site web. 
+**Le backend est un élément important pour notre site. C'est lui qui fait le relais entre le frontend et la base de données. Dès lors, si ce dernier n’est pas sécurisé, beaucoup d’intrusions sont possibles. Cette partie du site est invisible par les utilisateurs mais ce sera cette partie qui aura le plus de vérification des entrées et des sorties. CORS est également une autre chose pour laquelle nous devons faire attention lors de la sécurisation de notre site web. 
 
-Le frontend : 
+* Le frontend : 
 
-Le frontend s’occupe de la partie visuelle du site. Au niveau du frontend, nous devons protéger notre site des attaques XSS, des Broken authentification et des attaques CSRF. 
+** Le frontend s’occupe de la partie visuelle du site. Au niveau du frontend, nous devons protéger notre site des attaques XSS, des Broken authentification et des attaques CSRF. 
 
-La DB : 
+*  La DB : 
 
-Elle contient toute nos informations importantes par rapport à notre site web. Elle est constituée des profils utilisateurs, mais également les fiches médicales des enfants qui est l’élément important de la base de données. Dans cette fiche, tous les détails des enfants y sont repris, ainsi que les informations des comptes parents. Il est donc important que cette base de données soit la plus sécurisée possible. 
+** Elle contient toute nos informations importantes par rapport à notre site web. Elle est constituée des profils utilisateurs, mais également les fiches médicales des enfants qui est l’élément important de la base de données. Dans cette fiche, tous les détails des enfants y sont repris, ainsi que les informations des comptes parents. Il est donc important que cette base de données soit la plus sécurisée possible. 
 
-Le serveur : 
+* Le serveur : 
 
-Notre frontend et notre backend sont déployé sur le serveur. Dès lors, nous devons nous assurer d’avoir un serveur sécurisé afin d’éviter toutes intrusions, et tous types de problèmes (vol de données, DDOS). Il s'agit d’un élément important dans notre sécurisation. 
+** Notre frontend et notre backend sont déployé sur le serveur. Dès lors, nous devons nous assurer d’avoir un serveur sécurisé afin d’éviter toutes intrusions, et tous types de problèmes (vol de données, DDOS). Il s'agit d’un élément important dans notre sécurisation. 
 
 # Menace de sécurité : 
 
@@ -288,9 +288,9 @@ Nous avons également testé différents outils de sécurisation nous permettant
 
  
 
-* Immuniweb a été un outil très important afin d’en apprendre plus sur les problèmes liés à notre site web. Ce site analyse l’adresse que l’on lui donne et nous renvoie le nombre de vulnérabilités qu’il a détecté et comment les corrigées. 
+Immuniweb a été un outil très important afin d’en apprendre plus sur les problèmes liés à notre site web. Ce site analyse l’adresse que l’on lui donne et nous renvoie le nombre de vulnérabilités qu’il a détecté et comment les corrigées. 
 
-* HostedScan Security est un outil en ligne qui scan les vulnérabilités d’un site internet. Il suffit d’entrer l’URL de notre site internet pur que HostedScan analyse les vulnérabilités du site. Un rapport détaillé nous est ensuite envoyé nous indiquant les éventuelles vulnérabilités détectées.    
+HostedScan Security est un outil en ligne qui scan les vulnérabilités d’un site internet. Il suffit d’entrer l’URL de notre site internet pur que HostedScan analyse les vulnérabilités du site. Un rapport détaillé nous est ensuite envoyé nous indiquant les éventuelles vulnérabilités détectées.    
 
 # Cadre légal 
 
