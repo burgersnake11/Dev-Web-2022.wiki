@@ -1,6 +1,6 @@
-Analyse de la sécurité 
+# Analyse de la sécurité 
 
-Biens à protéger 
+## Biens à protéger 
 
 [Quels sont les éléments importants qu'il faut absolument sécuriser ? Pourquoi ? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité. Vous devriez au minimum aborder : 
 
@@ -22,9 +22,9 @@ Le serveur :
 
 Notre frontend et notre backend sont déployé sur le serveur. Dès lors, nous devons nous assurer d’avoir un serveur sécurisé afin d’éviter toutes intrusions, et tous types de problèmes (vol de données, DDOS). Il s'agit d’un élément important dans notre sécurisation. 
 
-Menace de sécurité : 
+# Menace de sécurité : 
 
-Risques 
+## Risques 
 
 [Pour chaque élément, indiquez : 
 
@@ -36,7 +36,7 @@ Et quel impact de l'attaque qui résulterait de cette menace.
 
  
 
-Au niveau du backend : 
+### Au niveau du backend : 
 
 Les attaques DDOS : 
 
@@ -100,7 +100,7 @@ Dans une attaque de détournement de session, l’attaquant tente de voler l’I
 
  
 
-Au niveau frontend : 
+### Au niveau frontend : 
 
  
 
@@ -146,7 +146,7 @@ Probabilité : La probabilité d’une telle attaque est de 30%. Si nous faisons
 
  
 
-Au niveau de la base de données : 
+### Au niveau de la base de données : 
 
  
 
@@ -190,9 +190,9 @@ Probabilité : Nous avons estimé que ce genre de risques étaient faciles à co
 
  
 
-Contre-mesures 
+## Contre-mesures 
 
-Contre-mesures Backend : 
+### Contre-mesures Backend : 
 
 Attaque force brute : 
 
@@ -220,7 +220,7 @@ Lorsque la personne se déconnecte de sa session son Token est immédiatement in
 
  
 
-Contre-mesures Frontend : 
+### Contre-mesures Frontend : 
 
 Attaque XSS : 
 
@@ -244,7 +244,7 @@ Implémenter un système de fail to ban
 
  
 
-Contre-mesures Base de données : 
+### Contre-mesures Base de données : 
 
  
 
@@ -270,7 +270,7 @@ Chiffrer les données
 
  
 
-Suivi de la sécurisation 
+### Suivi de la sécurisation 
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise ? Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance ?] 
 
@@ -278,7 +278,7 @@ Suivi de la sécurisation
 
 Pour la sécurisation, en cas de problème sur vps, nous avons pris une option de backup, afin d’être en capacitée de revenir à une version précédente, afin de ne pas perdre tout le travail effectué.  
 
-Validation de la sécurité 
+# Validation de la sécurité 
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application ? Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe ? ] 
 
@@ -292,9 +292,9 @@ Immuniweb a été un outil très important afin d’en apprendre plus sur les pr
 
 HostedScan Security est un outil en ligne qui scan les vulnérabilités d’un site internet. Il suffit d’entrer l’URL de notre site internet pur que HostedScan analyse les vulnérabilités du site. Un rapport détaillé nous est ensuite envoyé nous indiquant les éventuelles vulnérabilités détectées.    
 
-Cadre légal 
+# Cadre légal 
 
-Contraintes légales 
+## Contraintes légales 
 
 RGPD : 
 
@@ -326,7 +326,7 @@ Des coordonnées (numéro de téléphone, adresse email)
 
 Les cookies collectés doivent aussi être indiqués et pourquoi ils sont collectés.	 
 
-Mise en œuvre de ces contraintes 
+## Mise en œuvre de ces contraintes 
 
 Nous ne collectons pas de cookies pour faire fonctionner notre site du coup nous n’avons pas de problème de confidentialité à ce niveau-là.  
 
@@ -338,7 +338,7 @@ Nous avons aussi la possibilité de faire un backup de la base de données (nous
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet] 
 
-Bilan 
+# Bilan 
 
  
 
