@@ -38,15 +38,14 @@ Et quel impact de l'attaque qui résulterait de cette menace.
 
 ### Au niveau du backend : 
 
-Les attaques DDOS : 
+* Les attaques DDOS : 
+
+
+- Consiste à envoyer tellement de requête que le service n’est pas capable d’y répondre, et provoque le crash du service. 
 
  
 
-Consiste à envoyer tellement de requête que le service n’est pas capable d’y répondre, et provoque le crash du service. 
-
- 
-
-Probabilité : Cette attaque est très connue. Elle existe depuis très longtemps et est répandue chez beaucoup de pirates. Sa probabilité est donc très élevée :  
+- Probabilité : Cette attaque est très connue. Elle existe depuis très longtemps et est répandue chez beaucoup de pirates. Sa probabilité est donc très élevée :  
 
 80% 
 
