@@ -165,7 +165,7 @@ Probabilité : Nous trouvons ce risque très élevé. Nous nous renseignons beau
 
  
 
-Déni de service : 
+* Déni de service : 
 
  
 
@@ -175,7 +175,7 @@ Probabilité : Nous estimons sa probabilité comme étant haute : 80%. En effet,
 
  
 
-Limiter l’accès aux données : 
+* Limiter l’accès aux données : 
 
  
 
@@ -193,7 +193,7 @@ Probabilité : Nous avons estimé que ce genre de risques étaient faciles à co
 
 ### Contre-mesures Backend : 
 
-Attaque force brute : 
+* Attaque force brute : 
 
 Obliger une structure complexe pour les mots de passe rendant les possibilités de mots de passe différents très élevées  
 
@@ -201,7 +201,7 @@ Mise en place d’un système de fail to ban (fail2ban) :
 
 Fail2ban est un utilitaire qui permet de configurer l’accès à un serveur. Nous pouvons configurer combien d’authentification raté nous autorisons, et le temps de bannissement de l’IP une fois ce montant attend. 
 
-Détournement de session : 
+* Détournement de session : 
 
 Des tokens à durées limitées permettent de faire expirer la session. 
 
@@ -211,7 +211,7 @@ Passer les tokens via une connexion HTTPS. Une connexion HTTPS crypte la communi
 
 Utiliser une clé de session avec un nom complexe/long. 
 
-Fixation de session : 
+* Fixation de session : 
 
 Des tokens à durées limitées permettent de faire expirer la session 
 
@@ -221,19 +221,19 @@ Lorsque la personne se déconnecte de sa session son Token est immédiatement in
 
 ### Contre-mesures Frontend : 
 
-Attaque XSS : 
+* Attaque XSS : 
 
 Veiller à ce que toutes les pages de leur site Web acceptant les entrées utilisateur filtrent les entrées de code, comme le HTML et le JavaScript. 
 
 Mettre à jour le logiciel de leur site Web et de leur serveur, pour éviter toute exploitation future des vulnérabilités susceptibles d'être visées par une attaque XSS. 
 
-CSRF : 
+* CSRF : 
 
    
 
 Il est important que le serveur vérifie l’action. Celle-ci doit bien être réalisée par la personne souhaitant le faire. Lorsqu’un utilisateur doit réaliser une action sensible, il est d’usage de générer un jeton/token unique et périssable. Le jeton sera utile pour s’assurer que le responsable de la session soit le bon.     	 
 
-Broken authentification : 
+* Broken authentification : 
 
 Implémenter une authentification à plusieurs facteurs 
 
@@ -247,13 +247,13 @@ Implémenter un système de fail to ban
 
  
 
-Attaque DDOS : 
+* Attaque DDOS : 
 
 Avoir une architecture composée de plusieurs serveurs offrant le même service au client afin de répartir les points d’accès aux services et offres. En cas d’attaque, les clients subissent un ralentissement, plus acceptable qu’un arrêt de service. 
 
 Mettre en place un serveur tampon, appelé « cleaning center » pour filtrer et nettoyer le trafic de manière que les menaces n’affectent pas le serveur. 
 
-Limiter la possibilité d’accès aux données : 
+* Limiter la possibilité d’accès aux données : 
 
 Port de la DB ne doit pas être accessible depuis internet (uniquement via l’api) 
 
@@ -287,21 +287,21 @@ Nous avons également testé différents outils de sécurisation nous permettant
 
  
 
-Immuniweb a été un outil très important afin d’en apprendre plus sur les problèmes liés à notre site web. Ce site analyse l’adresse que l’on lui donne et nous renvoie le nombre de vulnérabilités qu’il a détecté et comment les corrigées. 
+* Immuniweb a été un outil très important afin d’en apprendre plus sur les problèmes liés à notre site web. Ce site analyse l’adresse que l’on lui donne et nous renvoie le nombre de vulnérabilités qu’il a détecté et comment les corrigées. 
 
-HostedScan Security est un outil en ligne qui scan les vulnérabilités d’un site internet. Il suffit d’entrer l’URL de notre site internet pur que HostedScan analyse les vulnérabilités du site. Un rapport détaillé nous est ensuite envoyé nous indiquant les éventuelles vulnérabilités détectées.    
+* HostedScan Security est un outil en ligne qui scan les vulnérabilités d’un site internet. Il suffit d’entrer l’URL de notre site internet pur que HostedScan analyse les vulnérabilités du site. Un rapport détaillé nous est ensuite envoyé nous indiquant les éventuelles vulnérabilités détectées.    
 
 # Cadre légal 
 
 ## Contraintes légales 
 
-RGPD : 
+* RGPD : 
 
 RGPD est l’une des contrainte les plus importante d’Europe.  
 
 Cette contrainte contient des lois concernant l’utilisation des données privées des utilisateurs d’un site web. Elle est appliquée depuis 2018 partout en Europe. 
 
-Il y a trois principales règles : 
+* Il y a trois principales règles : 
 
 Les sites web ne peuvent collecter que les données personnelles utiles à leurs activités professionnelles. 
 
@@ -309,7 +309,7 @@ Le client doit être informer que ces dites données sont collectées et il doit
 
 Il faut aussi mettre en place une reconnaissance d’un droit à l’oubli. Effectivement, l’utilisateur doit pouvoir retirer ses données personnelles des bases de données en cas d’atteinte à la vie privée. 
 
-Mentions légales : 
+* Mentions légales : 
 
 Les sites web d’entreprise doivent contenir certaines informations obligatoirement : 
 
