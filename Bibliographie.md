@@ -240,3 +240,9 @@ Si document publié :
 * Titre : "NIST Password Guidelines: The New Requirements You Need to Know"
 * consulté le : 23 mai 2022
 
+### Article 4 (différentes attaques frontend) :
+
+* [Différentes attaques frontend possible](https://www.foxtrace.io/posts/dangereuses-failles-web-cors-1-4)
+* écrit par : "?"
+* Titre : "Les failles les plus dangereuses sur une application web: XSS, CSRF, SQL injection, CORS"
+* consulté le : 7 Aout 2022
