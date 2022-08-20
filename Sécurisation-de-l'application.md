@@ -41,11 +41,11 @@ Et quel impact de l'attaque qui résulterait de cette menace.
 * Les attaques DDOS : 
 
 
-- Consiste à envoyer tellement de requête que le service n’est pas capable d’y répondre, et provoque le crash du service. 
+Consiste à envoyer tellement de requête que le service n’est pas capable d’y répondre, et provoque le crash du service. 
 
  
 
-- Probabilité : Cette attaque est très connue. Elle existe depuis très longtemps et est répandue chez beaucoup de pirates. Sa probabilité est donc très élevée :  
+Probabilité : Cette attaque est très connue. Elle existe depuis très longtemps et est répandue chez beaucoup de pirates. Sa probabilité est donc très élevée :  
 
 80% 
 
@@ -53,7 +53,7 @@ Et quel impact de l'attaque qui résulterait de cette menace.
 
  
 
-Attaque par force brute :  
+* Attaque par force brute :  
 
  
 
@@ -71,7 +71,7 @@ En effet, grâce à notre demande de mot de passe robuste et à “fail2ban”. 
 
  
 
-Détournement de session : 
+* Détournement de session : 
 
 Ça se produit lorsqu’un attaquant obtient l’accès à une session valide. L’utilisateur perd donc tout contrôle de sa session et l’attaquant à accès aux données de l’utilisateur. 
 
@@ -81,7 +81,7 @@ Probabilité : Les chances qu’une telle attaque réussissent seront drastiquem
 
  
 
-Attaque par fixation de session : 
+* Attaque par fixation de session : 
 
  La fixation de session est une attaque qui permet à un attaquant de détourner une session utilisateur valide. L’attaque explore une limitation dans la façon dont l’application Web gère l’ID de session, plus spécifiquement l’application web vulnérable. 
 
@@ -91,7 +91,7 @@ Probabilité : semblable au détournement de session, pour les mêmes raisons : 
 
  
 
-Quelle est la différence entre le détournement de session et la fixation de session ? 
+* Quelle est la différence entre le détournement de session et la fixation de session ? 
 
  
 
@@ -103,7 +103,7 @@ Dans une attaque de détournement de session, l’attaquant tente de voler l’I
 
  
 
-Attaque XSS :  
+* Attaque XSS :  
 
 Les attaques XSS consistent à insérer un code malveillant dans des sites Web par ailleurs fiables. Ces attaques consistent à injecter un script malveillant dans le contenu du site web modifiant ainsi le contenu dynamique reçu par le navigateur de la victime.  
 
@@ -113,7 +113,7 @@ Probabilité : La probabilité d’une attaque XSS est faible. Il existe de nomb
 
  
 
-CSRF :  
+* CSRF :  
 
 Avant chaque transaction sensible en ligne (achat en ligne, connexion à sa session utilisateur), l’utilisateur va effectuer une requête HTTP/POST afin d’initier la connexion. Malheureusement, aucun moyen pour le serveur de savoir qu’il s’agit bien de l’utilisateur la responsable de la demande. L’attaquant se base sur ce principe pour réaliser cette attaque. Les attaquants identifient en amont de l’attaque les liens et requêtes à forger pour forcer les utilisateurs légitimes à réaliser des actions sensibles. Par la suite, ils envoient simplement aux utilisateurs de notre site ces liens particuliers afin que les utilisateurs les exécutent malgré eux et en toute discrétion.  
 
@@ -129,7 +129,7 @@ Probabilité : La probabilité qu’une telle attaque se produise sont faible. L
 
  
 
-Broken authentification : 
+* Broken authentification : 
 
 Ces attaques visent à prendre le contrôle d’un compte en donnant les mêmes privilèges à l’attaquant qu’au compte ciblé.  
 
@@ -149,7 +149,7 @@ Probabilité : La probabilité d’une telle attaque est de 30%. Si nous faisons
 
  
 
-Abus de privilège excessif : 
+* Abus de privilège excessif : 
 
  
 
