@@ -8,7 +8,7 @@
 
 * Le backend : 
 
-**Le backend est un élément important pour notre site. C'est lui qui fait le relais entre le frontend et la base de données. Dès lors, si ce dernier n’est pas sécurisé, beaucoup d’intrusions sont possibles. Cette partie du site est invisible par les utilisateurs mais ce sera cette partie qui aura le plus de vérification des entrées et des sorties. CORS est également une autre chose pour laquelle nous devons faire attention lors de la sécurisation de notre site web. 
+** Le backend est un élément important pour notre site. C'est lui qui fait le relais entre le frontend et la base de données. Dès lors, si ce dernier n’est pas sécurisé, beaucoup d’intrusions sont possibles. Cette partie du site est invisible par les utilisateurs mais ce sera cette partie qui aura le plus de vérification des entrées et des sorties. CORS est également une autre chose pour laquelle nous devons faire attention lors de la sécurisation de notre site web. 
 
 * Le frontend : 
 
