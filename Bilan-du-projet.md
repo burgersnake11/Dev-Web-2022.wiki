@@ -57,7 +57,7 @@ La communication au début était compliquée, mais en fin de projet , les appel
 * **Aout 2022**
 
 
-Lors de cette session, aucun problème pour l’organisation du groupe. La communication était parfaite, chacun membre du groupe était conscient du travail nécessaire et se donnait à 100% afin de finaliser ce projet. Pas de tension, du travail sérieux et le soutient était règle d’or pour cette seconde session
+Lors de cette session, aucun problème pour l’organisation du groupe. La communication était parfaite, chacun membre du groupe était conscient du travail nécessaire et se donnait à 100% afin de finaliser ce projet. Pas de tension, du travail sérieux et le soutient était règle d’or pour cette seconde session.
 
 ## Bilan de l'utilisation de Git
 
