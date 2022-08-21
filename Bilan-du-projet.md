@@ -12,7 +12,7 @@ Nous ne sommes malheureusement pas arrivé à bout du projet, mais nous estimons
 Nous sommes très fiers de cette seconde session. En effet, grâce au temps supplémentaires, nous avons su nous documenter sur la sécurité ainsi que sur le déploiement de notre site web. Nous avons pu tester différents moyens de déploiement pour notre site. De plus, nous avons beaucoup appris sur les enjeux de la sécurité et compris nos erreurs de la session précédente. 
 Nous avons réussi à finaliser le projet cette fois ci.
 
-[Lien de la vidéo de présentation du projet](https://ephec-my.sharepoint.com/:v:/r/personal/he201889_students_ephec_be/Documents/Dev3/Pr%C3%A9sentation%20du%20projet%20dev3.mp4?csf=1&web=1&e=Jfj2It)
+[Lien de la vidéo de présentation du projet](https://ephec-my.sharepoint.com/:v:/g/personal/he201889_students_ephec_be/EZbpdcHWivVAn_ha6GfMZeMB3bkztxrbMsekAKxHMMps2g)
 
 ## Points fort du projet
 
