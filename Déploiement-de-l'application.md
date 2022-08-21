@@ -10,7 +10,7 @@
 
 Nous avions d’abord choisis de déployer notre site sur un vps. Nous en avons donc pris un chez OVH, mais nous avons eu des soucis au niveau de l’HTTPS, pour sécuriser les communications.  
 
-Après plusieurs recherches, nous sommes tombés sur [FIreBase](https://firebase.google.com/?gclid=Cj0KCQjwr4eYBhDrARIsANPywCiz4hXWWkswNbICcqtkUUmkupLMK0k7-TEHr1U6DEIpcWv1qYMFnY0aAg2EEALw_wcB&gclsrc=aw.ds), qui un service fournit par google. 
+Après plusieurs recherches, nous sommes tombés sur [FireBase](https://firebase.google.com/?gclid=Cj0KCQjwr4eYBhDrARIsANPywCiz4hXWWkswNbICcqtkUUmkupLMK0k7-TEHr1U6DEIpcWv1qYMFnY0aAg2EEALw_wcB&gclsrc=aw.ds), qui un service fournit par google. 
 
  
 
