@@ -288,8 +288,12 @@ Nous avons également testé différents outils de sécurisation nous permettant
  
 
 * Immuniweb a été un outil très important afin d’en apprendre plus sur les problèmes liés à notre site web. Ce site analyse l’adresse que l’on lui donne et nous renvoie le nombre de vulnérabilités qu’il a détecté et comment les corrigées. 
+![image](https://user-images.githubusercontent.com/75644069/185784068-112fc007-ace9-4460-be79-711d2946968f.png)
 
-* HostedScan Security est un outil en ligne qui scan les vulnérabilités d’un site internet. Il suffit d’entrer l’URL de notre site internet pur que HostedScan analyse les vulnérabilités du site. Un rapport détaillé nous est ensuite envoyé nous indiquant les éventuelles vulnérabilités détectées.    
+
+* HostedScan Security est un outil en ligne qui scan les vulnérabilités d’un site internet. Il suffit d’entrer l’URL de notre site internet pur que HostedScan analyse les vulnérabilités du site. Un rapport détaillé nous est ensuite envoyé nous indiquant les éventuelles vulnérabilités détectées. 
+![image](https://user-images.githubusercontent.com/75644069/185784079-343d0cc1-f278-4b98-acc2-4b0fd04cf890.png)
+   
 
 # Cadre légal 
 
