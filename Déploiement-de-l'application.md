@@ -6,7 +6,7 @@
 
  
 
-*  Présentation du serveur d’hébergement 
+*  Présentation du serveur d’hébergement :
 
 Nous avions d’abord choisis de déployer notre site sur un vps. Nous en avons donc pris un chez OVH, mais nous avons eu des soucis au niveau de l’HTTPS, pour sécuriser les communications.  
 
