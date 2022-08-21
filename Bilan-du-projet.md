@@ -95,7 +95,7 @@ Le bilan de ce coté le reste malheureusement peut changer… En effet, après l
 | Tâche techn.  |      13h   | 14 h       |  18h  |
 | Wiki          |      17h   | 21h         | 30h   |
 | ...           |      ...   | ...        |  ...  | |
-| **Total**     |   **127h56** |**125h32**    | **116**   | |
+| **Total**     |   **127h56** |**125h32**    | **116h59**   | |
 
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
