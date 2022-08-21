@@ -31,6 +31,7 @@ Concernant le code, nous sommes fier d'avoir compris la matière, la complexité
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
 
+* **Juin**
 
 Clockify est un outil pratique afin de nous rendre compte de notre investissement pour la réalisation de notre projet. Ainsi, chacun était capable de savoir dire si oui ou non il avait assez travaillé la semaine venant de s'écouler.
 
@@ -40,7 +41,7 @@ Si c'était à refaire, nous nous renseignerions plus sur la technologie choisie
 * **Aout 2022**
 
 
-Par rapport à notre session de juin, les fiertés restent les mêmes. Nous avons bien compris la matière et nos différents problèmes de compréhension. Nous pensons bien maitriser l’ensemble des éléments pour la réalisation d’un site web, passant par la phase d’analyse jusqu’à la sécurisation.
+Par rapport à notre session de juin, les fiertés restent les mêmes, et l'utilisation de Clockify reste la même. Nous avons bien compris la matière et nos différents problèmes de compréhension. Nous pensons bien maitriser l’ensemble des éléments pour la réalisation d’un site web, passant par la phase d’analyse jusqu’à la sécurisation.
 La chose dont nous sommes fiers pour cette session d’Aout est la rigueur que nous avons mis dans le wiki github, ainsi que la sécurisation de notre site en HTTPS. En effet, il nous manquait cet élément important pour Juin, et nous y sommes arrivé cette fois ci non sans peine.
 ## Bilan de l'organisation du groupe
 
