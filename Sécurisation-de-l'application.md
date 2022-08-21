@@ -540,7 +540,7 @@ Nous avons essayé de configurer ce pool dans MongoDB, dans l’acces-list liée
 
   
 
- #### Pour le déploiement de notre site, nous avons opter en frontend pour (FireBase) [https://firebase.google.com/?gclid=Cj0KCQjwr4eYBhDrARIsANPywCiz4hXWWkswNbICcqtkUUmkupLMK0k7-TEHr1U6DEIpcWv1qYMFnY0aAg2EEALw_wcB&gclsrc=aw.ds] et (Heroku)[https://www.heroku.com/free] pour la partie Backend. 
+ #### Pour le déploiement de notre site, nous avons opter en frontend pour [FireBase] (https://firebase.google.com/?gclid=Cj0KCQjwr4eYBhDrARIsANPywCiz4hXWWkswNbICcqtkUUmkupLMK0k7-TEHr1U6DEIpcWv1qYMFnY0aAg2EEALw_wcB&gclsrc=aw.ds) et [Heroku](https://www.heroku.com/free) pour la partie Backend. 
 
  
 
@@ -576,7 +576,7 @@ Heroku est un service fournit par Amazon. L'infrastructure physique d'Heroku est
 
 Amazon gère en permanence les risques et se soumet à des évaluations récurrentes pour garantir la conformité aux normes de l'industrie.  
 
-Pour en savoir plus la sécurité d’Heroku, voici le lien de leur documentation à propos de leur sécurité : (Lien)[https://www.heroku.com/policy/security] 
+Pour en savoir plus la sécurité d’Heroku, voici le lien de leur documentation à propos de leur sécurité : [Lien](https://www.heroku.com/policy/security) 
 
   
 
