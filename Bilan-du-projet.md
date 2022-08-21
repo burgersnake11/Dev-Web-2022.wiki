@@ -90,12 +90,12 @@ Le bilan de ce coté le reste malheureusement peut changer… En effet, après l
 | Type de tâche | Logan Carlier | Leclercq Mathieu | Guiot Louis |...| 
 |---------------|------------|------------|----|---|
 | Apprentissage |      20h   | 19 h       |  14h  |
-| Rédaction US  |      4h    | 2 h       |  3h  |
+| Rédaction US  |      4h    | 2 h       |  4h  |
 | Implem US     |      74h   | 69 h       |  49h  |
-| Tâche techn.  |      13h   | 14 h       |  7h  |
-| Wiki          |      17h   | 21h         | 20h   |
+| Tâche techn.  |      13h   | 14 h       |  18h  |
+| Wiki          |      17h   | 21h         | 30h   |
 | ...           |      ...   | ...        |  ...  | |
-| **Total**     |   **127h56** |**125h32**    | **93h06**   | |
+| **Total**     |   **127h56** |**125h32**    | **116**   | |
 
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
