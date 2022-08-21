@@ -548,7 +548,7 @@ Nous avons essayé de configurer ce pool dans MongoDB, dans l’acces-list liée
 
  
 
-FireBase est une plateforme de développement d’applications web de Google dotée de puissantes fonctionnalitées pour le développment, la manipulation et l’amélioration ce dernier. 
+_**FireBase**_ est une plateforme de développement d’applications web de Google dotée de puissantes fonctionnalitées pour le développment, la manipulation et l’amélioration ce dernier. 
 
  
 
@@ -576,7 +576,7 @@ FireBase assure une sécurité est une disponibilité optimale des données grâ
 
  
 
-Heroku est un service fournit par Amazon. L'infrastructure physique d'Heroku est hébergée et gérée dans les centres de données sécurisés d'Amazon et utilise la technologie Amazon Web Service (AWS). 
+_**Heroku**_ est un service fournit par Amazon. L'infrastructure physique d'Heroku est hébergée et gérée dans les centres de données sécurisés d'Amazon et utilise la technologie Amazon Web Service (AWS). 
 
 Amazon gère en permanence les risques et se soumet à des évaluations récurrentes pour garantir la conformité aux normes de l'industrie.  
 
