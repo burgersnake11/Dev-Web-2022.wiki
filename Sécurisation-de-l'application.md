@@ -540,7 +540,7 @@ Nous avons essayé de configurer ce pool dans MongoDB, dans l’acces-list liée
 
   
 
- #### Pour le déploiement de notre site, nous avons opter en frontend pour [FireBase] (https://firebase.google.com/?gclid=Cj0KCQjwr4eYBhDrARIsANPywCiz4hXWWkswNbICcqtkUUmkupLMK0k7-TEHr1U6DEIpcWv1qYMFnY0aAg2EEALw_wcB&gclsrc=aw.ds) et [Heroku](https://www.heroku.com/free) pour la partie Backend. 
+ #### Pour le déploiement de notre site, nous avons opter en frontend pour [FireBase](https://firebase.google.com/?gclid=Cj0KCQjwr4eYBhDrARIsANPywCiz4hXWWkswNbICcqtkUUmkupLMK0k7-TEHr1U6DEIpcWv1qYMFnY0aAg2EEALw_wcB&gclsrc=aw.ds) et [Heroku](https://www.heroku.com/free) pour la partie Backend. 
 
  
 
