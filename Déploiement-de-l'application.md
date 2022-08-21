@@ -42,10 +42,15 @@ Pour mettre à jour le frontend, nous devons refaire un build des fichiers de no
 
 ## Backend 
 
-Pour déployer le backend, nous avons commandé un VPS chez OVH cependant nous nous sommes heurtés à des problèmes aux niveaux des contrats SSL payants (en moyenne 10€ pour 1 contrat). Nous avons donc continué nos recherches et sommes tombés sur Heroku, un moyen d’hébergement d’application en ligne. Ce dernier nous a tout de suite plus car il est relativement intuitif et la documentation est très claire. En outre, il est très sécurisé car il utilise les systèmes de sécurité d’Amazon et nous permettait aussi d’avoir un contrat SSL gratuitement donc le protocole HTTPS. Heroku est lié avec git ce qui fait qu’il est assez simple de mettre à jour nos fichiers comme bon nous semble. 
+*  Présentation du serveur d’hébergement :
+
+Pour déployer le backend, nous avons commandé un VPS chez OVH cependant nous nous sommes heurtés à des problèmes aux niveaux des contrats SSL payants (en moyenne 10€ pour 1 contrat). Nous avons donc continué nos recherches et sommes tombés sur Heroku, un moyen d’hébergement d’application en ligne.
+
+*  Justification du serveur choisi :  
+
+Ce dernier nous a tout de suite plus car il est relativement intuitif et la documentation est très claire. En outre, il est très sécurisé car il utilise les systèmes de sécurité d’Amazon et nous permettait aussi d’avoir un contrat SSL gratuitement donc le protocole HTTPS. Heroku est lié avec git ce qui fait qu’il est assez simple de mettre à jour nos fichiers comme bon nous semble. 
+
+*  Technique de déploiement du backend :
 
 Il nous fallait au préalable installer Heroku CLI pour le bon fonctionnement de la procédure. 
-
-Pour déployer le site, il était nécessaire d’avoir un repository git vide qu’on devait cloner pour pouvoir avoir un lien vers le git repository. Ensuite il nous fallait créer un projet sur heroku et mettre tous les fichiers de notre backend dans le repository git. Pour finir, il fallait push tout le code du backend sur le projet heroku et ce dernier met en ligne notre site automatiquement. 
-
-Pour mettre à jour le code du backend il faut uniquement add, commit et push les fichiers et heroku fait toutes les modifications sur le site automatiquement.
+Pour déployer le site, il était nécessaire d’avoir un repository git vide qu’on devait cloner pour pouvoir avoir un lien vers le git repository. Ensuite il nous fallait créer un projet sur heroku et mettre tous les fichiers de notre backend dans le repository git. Pour finir, il fallait push tout le code du backend sur le projet heroku et ce dernier met en ligne notre site automatiquement.
