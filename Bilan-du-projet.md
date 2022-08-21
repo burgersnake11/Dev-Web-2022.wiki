@@ -26,6 +26,9 @@ L'adaptation et la motivation dont nous avons fait preuve durant ce projet nous 
 
 Concernant le code, nous sommes fier d'avoir compris la matière, la complexité du développement web à travers ce projet, même si tous n'est pas parfait.
 
+* **Aout**
+
+Nos plus grande fierté est la rigueur que nous avons essayé d'appliquer sur nos pages wiki du github ainsi que la sécurisation en HTTPS de notre site internet. Nous sommes également content de la communication et l'organisation dont nous avons fait preuve pour le finalisation du projet. Cette session s'est déroulé sans accros. 
 
 # Collaboration
 
