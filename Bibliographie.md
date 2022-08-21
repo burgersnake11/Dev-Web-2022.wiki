@@ -246,3 +246,86 @@ Si document publié :
 * écrit par : "?"
 * Titre : "Les failles les plus dangereuses sur une application web: XSS, CSRF, SQL injection, CORS"
 * consulté le : 7 Aout 2022
+
+### Article 5 (différentes attaques frontend) :
+
+* [what is broken authentication](https://www.loginradius.com/blog/identity/what-is-broken-authentication/ )
+* écrit par : "Deepak Gupta"
+* Titre : "what is broken authentication"
+* consulté le : 10 Aout 2022
+
+
+### Article 6 (différentes attaques frontend) :
+
+* [Session Hijacking](https://developer.mozilla.org/fr/docs/Glossary/Session_Hijacking )
+* écrit par : "?"
+* Titre : "Session Hijacking"
+* consulté le : 12 Aout 2022
+
+### Article 7 (différentes attaques frontend) :
+
+* [session detournement comment l'eviter](https://www.globalsign.com/fr/blog/session-detournement-comment-l-eviter )
+* écrit par : "Anas Baig"
+* Titre : "session detournement comment l'eviter"
+* consulté le : 13 Aout 2022
+
+### Article 8 (différentes attaques frontend) :
+
+* [votre entreprise en ligne comment etre en regle](https://www.securex.be/fr/blog/entrepreneurs/votre-entreprise-en-ligne-comment-etre-en-regle )
+* écrit par : "?"
+* Titre : "votre entreprise en ligne comment etre en regle"
+* consulté le : 13 Aout 2022
+
+### Article 9 (différentes attaques frontend) :
+
+* [obligations legales sites web entreprises belgique](https://viaverbia.be/fr/actualites/obligations-legales-sites-web-entreprises-belgique )
+* écrit par : "Frédéric Ibanez"
+* Titre : "obligations legales sites web entreprises belgique"
+* consulté le : 13 Aout 2022
+
+### Article 10 (différentes attaques frontend) :
+
+* [what is a cross site scripting attack](https://www.kaspersky.fr/resource-center/definitions/what-is-a-cross-site-scripting-attack )
+* écrit par : "?"
+* Titre : "what is a cross site scripting attack"
+* consulté le : 15 Aout 2022
+
+### Article 11 (différentes attaques frontend) :
+
+* [what is an example of a session fixation attack](https://fr.linuxteaching.com/article/session_fixation#what_is_an_example_of_a_session_fixation_attack )
+* écrit par : "Manon Paul"
+* Titre : "what is an example of a session fixation attack"
+* consulté le : 15 Aout 2022
+
+### Article 12 (différentes attaques frontend) :
+
+* [les 10 types de cyberattaques les plus courants](https://blog.netwrix.fr/2018/07/04/les-10-types-de-cyberattaques-les-plus-courants/ )
+* écrit par : "Pierre-Louis Lussan"
+* Titre : "les 10 types de cyberattaques les plus courants"
+* consulté le : 18 Aout 2022
+
+### Article 13 (différentes attaques frontend) :
+
+* [force brute attaque informatique](https://www.cnil.fr/fr/definition/force-brute-attaque-informatique)
+* écrit par : "?"
+* Titre : "force brute attaque informatique"
+* consulté le : 18 Aout 2022
+
+### Article 14 (différentes attaques frontend) :
+
+* [session fixation](https://fr.linuxteaching.com/article/session_fixation)
+* écrit par : "Manon Paul"
+* Titre : "session fixation"
+* consulté le : 20 Aout 2022
+
+### Article 15 (différentes attaques frontend) :
+
+* [l'abus de privilege un risque sous estime](https://www.journaldunet.com/solutions/dsi/1207676-l-abus-de-privilege-un-risque-sous-estime/)
+* écrit par : "Pierre-Louis Lussan"
+* Titre : "l abus de privilege un risque sous-estime"
+* consulté le : 20Aout 2022
+
+
+
+
+
