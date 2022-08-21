@@ -1,11 +1,19 @@
 # Bilan de la web app réalisée
 
 [Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
-**Juin 2022**
+
+* **Juin 2022**
+
+
 Nous ne sommes malheureusement pas arrivé à bout du projet, mais nous estimons nous être pas mal débrouillé dans les dernières semaines. En effet, beaucoup de doutes planait quand à la réussite de notre projet, causé par le changement soudain de technologie après Pâques. Malgré cela, nous avons réussi à produire un code fonctionnel, et nous en sommes très fière. Nous avons réussi à nous montrer à nous même que nous en étions capable.
-**Aout 2022**
-Nous sommes très fiers de cette seconde session. En effet, grâce au temps supplémentaires, nous avons su nous documenter sur la sécurité ainsi que sur le déploiement de notre site web. Nous avons pu tester différents moyens de déploiement pour notre site. De plus, nous avons beaucoup appris sur les enjeux de la sécurité et compris nos erreurs de la session précédente. 
+
+* **Aout 2022**
+
+
+* Nous sommes très fiers de cette seconde session. En effet, grâce au temps supplémentaires, nous avons su nous documenter sur la sécurité ainsi que sur le déploiement de notre site web. Nous avons pu tester différents moyens de déploiement pour notre site. De plus, nous avons beaucoup appris sur les enjeux de la sécurité et compris nos erreurs de la session précédente. 
 Nous avons réussi à finaliser le projet cette fois ci.
+
+
 ## Points fort du projet
 
 [Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
@@ -20,6 +28,7 @@ Concernant le code, nous sommes fier d'avoir compris la matière, la complexité
 # Collaboration
 
 [Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+
 
 Clockify est un outil pratique afin de nous rendre compte de notre investissement pour la réalisation de notre projet. Ainsi, chacun était capable de savoir dire si oui ou non il avait assez travaillé la semaine venant de s'écouler.
 
