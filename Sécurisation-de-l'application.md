@@ -530,9 +530,13 @@ Chiffrer les données
 
 Nous avons déployé le backend via le service Heroku. Nous avons cherché à n’autoriser uniquement le serveur backend de (notre site) [https://dev3patro.firebaseapp.com/]. Après plusieurs recherches, nous nous sommes rendu compte que notre Backend possédait un pool de 4 adresses IP différentes : 
 
+![ip heroku](https://user-images.githubusercontent.com/64102236/185786217-2cceba29-0bcf-4cd3-b247-20c68dd1bffa.png)
+
+
 Nous avons essayé de configurer ce pool dans MongoDB, dans l’acces-list liée aux adresses IP. Malheureusement, malgré nos efforts, nous ne sommes pas parvenus à n’autoriser uniquement ces adresses IP la, pour des raisons qui nous sont inconnues. 
 
-  
+
+![ipmongo](https://user-images.githubusercontent.com/64102236/185786236-d816f16e-a02f-4cbe-af52-cbbc1e00b34c.png)
 
   
 
