@@ -32,7 +32,7 @@ Le projet sera une site internet pour la gestion d’un patro, il servira pour l
 * [Clockify](https://app.clockify.me/projects/62019aef8f50bd286917df4c/edit)
 
 
-* [Vidéo de présentation du projet final](https://ephec-my.sharepoint.com/:v:/r/personal/he201889_students_ephec_be/Documents/Dev3/Pr%C3%A9sentation%20du%20projet%20dev3.mp4?csf=1&web=1&e=Jfj2It)
+* [Vidéo de présentation du projet final](https://ephec-my.sharepoint.com/:v:/g/personal/he201889_students_ephec_be/EZbpdcHWivVAn_ha6GfMZeMB3bkztxrbMsekAKxHMMps2g)
 * ... 
 
 # Organisation du groupe
