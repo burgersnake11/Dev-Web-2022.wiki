@@ -674,27 +674,27 @@ Les sites web d’entreprise doivent contenir certaines informations obligatoire
 
   
 
-Le nom de l’entreprise  
+* Le nom de l’entreprise  
 
   
 
-L’adresse du siège social de votre entreprise  
+* L’adresse du siège social de votre entreprise  
 
   
 
-Le numéro d’entreprise  
+* Le numéro d’entreprise  
 
   
 
-Le numéro de TVA (si l’activité de l’entreprise est soumise à la TVA)  
+* Le numéro de TVA (si l’activité de l’entreprise est soumise à la TVA)  
 
   
 
-Des coordonnées (numéro de téléphone, adresse email)  
+* Des coordonnées (numéro de téléphone, adresse email)  
 
   
 
-Les cookies collectés doivent aussi être indiqués et pourquoi ils sont collectés.	  
+* Les cookies collectés doivent aussi être indiqués et pourquoi ils sont collectés.	  
 
   
 
