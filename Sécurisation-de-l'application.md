@@ -618,7 +618,7 @@ Nous avons également testé différents outils de sécurisation nous permettant
 
   
 
-* Immuniweb a été un outil très important afin d’en apprendre plus sur les problèmes liés à notre site web. Ce site analyse l’adresse que l’on lui donne et nous renvoie le nombre de vulnérabilités qu’il a détecté et comment les corriger.  
+* Immuniweb a été un outil très important afin d’en apprendre plus sur les problèmes liés à notre site web. Ce site analyse l’adresse que l’on lui donne et nous renvoie le nombre de vulnérabilités qu’il a détecté et comment les corriger. Nous avons observé les résultats du scan pour nous permettre d'améliorer la sécurité du site. En effet, nous avons remarqué que certain de nos modules n'étaient pas à jour, nous avons donc fais le nécessaire pour qu'il le soit.  
 
 ![louis1](https://user-images.githubusercontent.com/64102236/185786361-39cdadd1-e3a2-4ed4-8bf8-52a7b2cf3302.png)
 
